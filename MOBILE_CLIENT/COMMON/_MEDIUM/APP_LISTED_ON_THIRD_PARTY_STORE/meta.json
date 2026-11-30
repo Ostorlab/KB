@@ -1,0 +1,24 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The application is listed on a third-party mod site, APK/IPA mirror or sideloading store, where users can download a modified or repackaged build outside the official app stores.",
+  "references": {
+    "OWASP Mobile Top 10 2024: M7 Insufficient Binary Protection": "https://owasp.org/www-project-mobile-top-10/2023-risks/m7-insufficient-binary-protection",
+    "OWASP MASVS-RESILIENCE": "https://mas.owasp.org/MASVS/11-MASVS-RESILIENCE/",
+    "Android Play Integrity API": "https://developer.android.com/google/play/integrity/overview",
+    "Apple App Attest: Establishing your app's integrity": "https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity"
+  },
+  "title": "Application Listed on Third-Party Mod or Sideloading Site",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "OWASP_MASVS_v2_1": [
+      "MASVS_RESILIENCE_2"
+    ],
+    "OWASP_MASVS_RESILIENCE": [
+      "MSTG_RESILIENCE_3"
+    ],
+    "OWASP_MOBILE_TOP_10": [
+      "M7_2024"
+    ]
+  }
+}
