@@ -1,0 +1,31 @@
+{
+  "risk_rating": "low",
+  "short_description": "An activity is started by any NFC tag: its NFC intent filter does not restrict the tags it accepts, so a tag an attacker places or brings near the phone opens the activity with attacker-controlled data.",
+  "references": {
+    "NFC basics: the tag dispatch system (Android Developers)": "https://developer.android.com/develop/connectivity/nfc/nfc",
+    "Advanced NFC: foreground dispatch (Android Developers)": "https://developer.android.com/develop/connectivity/nfc/advanced-nfc",
+    "Verify Android App Links (Android Developers)": "https://developer.android.com/training/app-links/verify-android-applinks",
+    "CWE-20: Improper Input Validation": "https://cwe.mitre.org/data/definitions/20.html"
+  },
+  "title": "Unrestricted NFC intent filter",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "OWASP_MASVS_L1": [
+      "MSTG_PLATFORM_2"
+    ],
+    "OWASP_MASVS_L2": [
+      "MSTG_PLATFORM_2"
+    ],
+    "OWASP_MASVS_v2_1": [
+      "MASVS_PLATFORM_1",
+      "MASVS_CODE_4"
+    ],
+    "CWE_TOP_25": [
+      "CWE_20"
+    ],
+    "OWASP_MOBILE_TOP_10": [
+      "M4_2024"
+    ]
+  }
+}
