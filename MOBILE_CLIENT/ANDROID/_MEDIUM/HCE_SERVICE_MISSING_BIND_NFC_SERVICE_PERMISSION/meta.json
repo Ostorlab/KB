@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Host Card Emulation service is declared without requiring the BIND_NFC_SERVICE permission, so other apps on the device can bind to it and exchange APDUs with the emulated card.",
+  "references": {
+    "Host-based card emulation overview (Android Developers)": "https://developer.android.com/develop/connectivity/nfc/hce",
+    "HostApduService (Android Developers)": "https://developer.android.com/reference/android/nfc/cardemulation/HostApduService",
+    "Manifest.permission.BIND_NFC_SERVICE (Android Developers)": "https://developer.android.com/reference/android/Manifest.permission#BIND_NFC_SERVICE",
+    "CWE-926: Improper Export of Android Application Components": "https://cwe.mitre.org/data/definitions/926.html"
+  },
+  "title": "HCE service missing the BIND_NFC_SERVICE permission",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "OWASP_MASVS_L1": [
+      "MSTG_PLATFORM_4"
+    ],
+    "OWASP_MASVS_L2": [
+      "MSTG_PLATFORM_4"
+    ],
+    "OWASP_MASVS_v2_1": [
+      "MASVS_PLATFORM_1"
+    ],
+    "OWASP_MOBILE_TOP_10": [
+      "M8_2024"
+    ]
+  }
+}
