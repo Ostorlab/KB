@@ -1,0 +1,1412 @@
+{
+  "key": "SAMA_CSF",
+  "controls": [
+    "CSF_3_1_1_1",
+    "CSF_3_1_1_2",
+    "CSF_3_1_1_3",
+    "CSF_3_1_1_3_A",
+    "CSF_3_1_1_3_B",
+    "CSF_3_1_1_3_C",
+    "CSF_3_1_1_4",
+    "CSF_3_1_1_4_A",
+    "CSF_3_1_1_4_B",
+    "CSF_3_1_1_4_C",
+    "CSF_3_1_1_4_D",
+    "CSF_3_1_1_5",
+    "CSF_3_1_1_6",
+    "CSF_3_1_1_7",
+    "CSF_3_1_1_8",
+    "CSF_3_1_1_9",
+    "CSF_3_1_1_9_A",
+    "CSF_3_1_1_9_B",
+    "CSF_3_1_1_9_C",
+    "CSF_3_1_1_10",
+    "CSF_3_1_2_1",
+    "CSF_3_1_2_2",
+    "CSF_3_1_2_2_A",
+    "CSF_3_1_2_2_B",
+    "CSF_3_1_2_2_C",
+    "CSF_3_1_2_3",
+    "CSF_3_1_2_3_A",
+    "CSF_3_1_2_3_B",
+    "CSF_3_1_2_3_C",
+    "CSF_3_1_3_1",
+    "CSF_3_1_3_2",
+    "CSF_3_1_3_3",
+    "CSF_3_1_3_3_A",
+    "CSF_3_1_3_3_B",
+    "CSF_3_1_3_3_C",
+    "CSF_3_1_3_3_D",
+    "CSF_3_1_3_4",
+    "CSF_3_1_3_4_A",
+    "CSF_3_1_3_4_B",
+    "CSF_3_1_3_4_C",
+    "CSF_3_1_3_4_D",
+    "CSF_3_1_3_4_E",
+    "CSF_3_1_3_4_F",
+    "CSF_3_1_4_1",
+    "CSF_3_1_4_1_A",
+    "CSF_3_1_4_1_B",
+    "CSF_3_1_4_1_C",
+    "CSF_3_1_4_2",
+    "CSF_3_1_4_2_A",
+    "CSF_3_1_4_2_B",
+    "CSF_3_1_4_2_C",
+    "CSF_3_1_4_3",
+    "CSF_3_1_4_3_A",
+    "CSF_3_1_4_3_B",
+    "CSF_3_1_4_3_C",
+    "CSF_3_1_4_4",
+    "CSF_3_1_4_4_A",
+    "CSF_3_1_4_4_B",
+    "CSF_3_1_4_4_C",
+    "CSF_3_1_4_4_D",
+    "CSF_3_1_4_4_E",
+    "CSF_3_1_4_4_F",
+    "CSF_3_1_4_4_G",
+    "CSF_3_1_4_4_H",
+    "CSF_3_1_4_4_I",
+    "CSF_3_1_4_5",
+    "CSF_3_1_4_5_A",
+    "CSF_3_1_4_6",
+    "CSF_3_1_4_6_A",
+    "CSF_3_1_5_1",
+    "CSF_3_1_5_2",
+    "CSF_3_1_5_2_A",
+    "CSF_3_1_5_2_B",
+    "CSF_3_1_5_2_C",
+    "CSF_3_1_5_2_D",
+    "CSF_3_1_5_2_E",
+    "CSF_3_1_5_2_F",
+    "CSF_3_1_6_1",
+    "CSF_3_1_6_2",
+    "CSF_3_1_6_2_A",
+    "CSF_3_1_6_2_B",
+    "CSF_3_1_6_2_C",
+    "CSF_3_1_6_3",
+    "CSF_3_1_6_4",
+    "CSF_3_1_6_5",
+    "CSF_3_1_6_5_A",
+    "CSF_3_1_6_5_B",
+    "CSF_3_1_6_5_C",
+    "CSF_3_1_6_6",
+    "CSF_3_1_6_6_A",
+    "CSF_3_1_6_6_B",
+    "CSF_3_1_6_7",
+    "CSF_3_1_7_1",
+    "CSF_3_1_7_1_A",
+    "CSF_3_1_7_1_B",
+    "CSF_3_1_7_1_C",
+    "CSF_3_1_7_1_D",
+    "CSF_3_1_7_2",
+    "CSF_3_2_1_1",
+    "CSF_3_2_1_2",
+    "CSF_3_2_1_3",
+    "CSF_3_2_1_4",
+    "CSF_3_2_1_4_A",
+    "CSF_3_2_1_4_B",
+    "CSF_3_2_1_4_C",
+    "CSF_3_2_1_4_D",
+    "CSF_3_2_1_5",
+    "CSF_3_2_1_5_A",
+    "CSF_3_2_1_5_B",
+    "CSF_3_2_1_5_C",
+    "CSF_3_2_1_6",
+    "CSF_3_2_1_6_A",
+    "CSF_3_2_1_6_B",
+    "CSF_3_2_1_6_C",
+    "CSF_3_2_1_6_D",
+    "CSF_3_2_1_7",
+    "CSF_3_2_1_8",
+    "CSF_3_2_1_8_A",
+    "CSF_3_2_1_8_B",
+    "CSF_3_2_1_8_C",
+    "CSF_3_2_1_8_D",
+    "CSF_3_2_1_9",
+    "CSF_3_2_1_10",
+    "CSF_3_2_1_11",
+    "CSF_3_2_1_1_1",
+    "CSF_3_2_1_1_2",
+    "CSF_3_2_1_1_3",
+    "CSF_3_2_1_2_1",
+    "CSF_3_2_1_2_2",
+    "CSF_3_2_1_3_1",
+    "CSF_3_2_1_3_2",
+    "CSF_3_2_1_3_3",
+    "CSF_3_2_1_3_3_A",
+    "CSF_3_2_1_3_3_B",
+    "CSF_3_2_1_3_4",
+    "CSF_3_2_1_3_5",
+    "CSF_3_2_1_3_5_A",
+    "CSF_3_2_1_3_5_B",
+    "CSF_3_2_1_3_5_C",
+    "CSF_3_2_1_3_6",
+    "CSF_3_2_1_3_6_A",
+    "CSF_3_2_1_3_6_B",
+    "CSF_3_2_1_3_6_C",
+    "CSF_3_2_1_3_6_D",
+    "CSF_3_2_1_3_7",
+    "CSF_3_2_1_4_1",
+    "CSF_3_2_1_4_1_A",
+    "CSF_3_2_1_4_1_B",
+    "CSF_3_2_1_4_2",
+    "CSF_3_2_2_1",
+    "CSF_3_2_2_1_A",
+    "CSF_3_2_2_1_B",
+    "CSF_3_2_2_1_C",
+    "CSF_3_2_3_1",
+    "CSF_3_2_3_1_A",
+    "CSF_3_2_3_1_B",
+    "CSF_3_2_3_1_C",
+    "CSF_3_2_4_1",
+    "CSF_3_2_4_2",
+    "CSF_3_2_4_3",
+    "CSF_3_2_4_4",
+    "CSF_3_2_4_5",
+    "CSF_3_2_4_5_A",
+    "CSF_3_2_4_5_B",
+    "CSF_3_2_4_5_C",
+    "CSF_3_2_5_1",
+    "CSF_3_2_5_2",
+    "CSF_3_3_1_1",
+    "CSF_3_3_1_2",
+    "CSF_3_3_1_3",
+    "CSF_3_3_1_3_A",
+    "CSF_3_3_1_3_B",
+    "CSF_3_3_1_3_C",
+    "CSF_3_3_1_3_D",
+    "CSF_3_3_1_3_E",
+    "CSF_3_3_2_1",
+    "CSF_3_3_2_2",
+    "CSF_3_3_2_3",
+    "CSF_3_3_2_3_A",
+    "CSF_3_3_2_3_B",
+    "CSF_3_3_2_3_C",
+    "CSF_3_3_2_3_D",
+    "CSF_3_3_2_3_E",
+    "CSF_3_3_3_1",
+    "CSF_3_3_3_2",
+    "CSF_3_3_3_3",
+    "CSF_3_3_3_3_A",
+    "CSF_3_3_3_3_B",
+    "CSF_3_3_3_3_C",
+    "CSF_3_3_3_3_D",
+    "CSF_3_3_3_3_E",
+    "CSF_3_3_4_1",
+    "CSF_3_3_4_2",
+    "CSF_3_3_4_3",
+    "CSF_3_3_4_3_A",
+    "CSF_3_3_4_3_B",
+    "CSF_3_3_4_3_C",
+    "CSF_3_3_4_3_D",
+    "CSF_3_3_4_3_E",
+    "CSF_3_3_5_1",
+    "CSF_3_3_5_2",
+    "CSF_3_3_5_3",
+    "CSF_3_3_5_4",
+    "CSF_3_3_5_4_A",
+    "CSF_3_3_5_4_B",
+    "CSF_3_3_5_4_C",
+    "CSF_3_3_5_4_D",
+    "CSF_3_3_5_4_E",
+    "CSF_3_3_5_4_F",
+    "CSF_3_3_6_1",
+    "CSF_3_3_6_2",
+    "CSF_3_3_6_3",
+    "CSF_3_3_6_4",
+    "CSF_3_3_6_5",
+    "CSF_3_3_6_5_A",
+    "CSF_3_3_6_5_B",
+    "CSF_3_3_6_5_C",
+    "CSF_3_3_6_5_D",
+    "CSF_3_3_6_5_E",
+    "CSF_3_3_6_5_F",
+    "CSF_3_3_6_5_G",
+    "CSF_3_3_7_1",
+    "CSF_3_3_7_2",
+    "CSF_3_3_7_3",
+    "CSF_3_3_7_4",
+    "CSF_3_3_7_4_A",
+    "CSF_3_3_7_4_B",
+    "CSF_3_3_7_4_C",
+    "CSF_3_3_7_4_D",
+    "CSF_3_3_7_4_E",
+    "CSF_3_3_7_4_F",
+    "CSF_3_3_7_4_G",
+    "CSF_3_3_7_4_H",
+    "CSF_3_3_7_4_I",
+    "CSF_3_3_8_1",
+    "CSF_3_3_8_2",
+    "CSF_3_3_8_3",
+    "CSF_3_3_8_4",
+    "CSF_3_3_8_5",
+    "CSF_3_3_8_6",
+    "CSF_3_3_8_6_A",
+    "CSF_3_3_8_6_B",
+    "CSF_3_3_8_6_C",
+    "CSF_3_3_8_6_D",
+    "CSF_3_3_8_6_E",
+    "CSF_3_3_8_6_F",
+    "CSF_3_3_8_6_G",
+    "CSF_3_3_8_6_H",
+    "CSF_3_3_8_6_I",
+    "CSF_3_3_8_6_J",
+    "CSF_3_3_9_1",
+    "CSF_3_3_9_2",
+    "CSF_3_3_9_3",
+    "CSF_3_3_9_4",
+    "CSF_3_3_9_4_A",
+    "CSF_3_3_9_4_B",
+    "CSF_3_3_9_4_C",
+    "CSF_3_3_10_1",
+    "CSF_3_3_10_2",
+    "CSF_3_3_10_3",
+    "CSF_3_3_10_4",
+    "CSF_3_3_10_4_A",
+    "CSF_3_3_10_4_B",
+    "CSF_3_3_10_4_C",
+    "CSF_3_3_10_4_D",
+    "CSF_3_3_10_4_E",
+    "CSF_3_3_11_1",
+    "CSF_3_3_11_2",
+    "CSF_3_3_11_3",
+    "CSF_3_3_11_4",
+    "CSF_3_3_11_5",
+    "CSF_3_3_11_6",
+    "CSF_3_3_12",
+    "CSF_3_3_13_1",
+    "CSF_3_3_13_2",
+    "CSF_3_3_13_3",
+    "CSF_3_3_13_4",
+    "CSF_3_3_13_4_A",
+    "CSF_3_3_13_4_B",
+    "CSF_3_3_13_4_C",
+    "CSF_3_3_13_4_D",
+    "CSF_3_3_14_1",
+    "CSF_3_3_14_2",
+    "CSF_3_3_14_3",
+    "CSF_3_3_14_3_A",
+    "CSF_3_3_14_4",
+    "CSF_3_3_14_4_A",
+    "CSF_3_3_14_4_B",
+    "CSF_3_3_14_4_C",
+    "CSF_3_3_14_4_D",
+    "CSF_3_3_14_4_E",
+    "CSF_3_3_14_4_F",
+    "CSF_3_3_14_4_G",
+    "CSF_3_3_14_4_H",
+    "CSF_3_3_14_4_I",
+    "CSF_3_3_14_4_J",
+    "CSF_3_3_14_4_K",
+    "CSF_3_3_14_4_L",
+    "CSF_3_3_15_1",
+    "CSF_3_3_15_2",
+    "CSF_3_3_15_3",
+    "CSF_3_3_15_4",
+    "CSF_3_3_15_4_A",
+    "CSF_3_3_15_4_B",
+    "CSF_3_3_15_4_C",
+    "CSF_3_3_15_4_D",
+    "CSF_3_3_15_4_E",
+    "CSF_3_3_15_4_F",
+    "CSF_3_3_15_4_G",
+    "CSF_3_3_15_4_H",
+    "CSF_3_3_15_4_I",
+    "CSF_3_3_15_4_J",
+    "CSF_3_3_15_5",
+    "CSF_3_3_15_6",
+    "CSF_3_3_15_7",
+    "CSF_3_3_15_7_A",
+    "CSF_3_3_15_7_B",
+    "CSF_3_3_15_7_C",
+    "CSF_3_3_15_7_D",
+    "CSF_3_3_15_7_E",
+    "CSF_3_3_15_7_F",
+    "CSF_3_3_15_7_G",
+    "CSF_3_3_15_7_H",
+    "CSF_3_3_15_7_I",
+    "CSF_3_3_15_7_J",
+    "CSF_3_3_15_7_K",
+    "CSF_3_3_16_1",
+    "CSF_3_3_16_2",
+    "CSF_3_3_16_3",
+    "CSF_3_3_16_3_A",
+    "CSF_3_3_16_3_B",
+    "CSF_3_3_16_3_C",
+    "CSF_3_3_16_3_D",
+    "CSF_3_3_16_3_E",
+    "CSF_3_3_16_3_F",
+    "CSF_3_3_17_1",
+    "CSF_3_3_17_2",
+    "CSF_3_3_17_3",
+    "CSF_3_3_17_3_A",
+    "CSF_3_3_17_3_B",
+    "CSF_3_3_17_3_C",
+    "CSF_3_3_17_3_D",
+    "CSF_3_3_17_3_E",
+    "CSF_3_3_17_3_F",
+    "CSF_3_4_1_1",
+    "CSF_3_4_1_2",
+    "CSF_3_4_1_3",
+    "CSF_3_4_1_4",
+    "CSF_3_4_1_4_A",
+    "CSF_3_4_1_4_B",
+    "CSF_3_4_1_4_C",
+    "CSF_3_4_1_5",
+    "CSF_3_4_1_5_A",
+    "CSF_3_4_1_5_B",
+    "CSF_3_4_1_5_C",
+    "CSF_3_4_1_5_D",
+    "CSF_3_4_1_5_E",
+    "CSF_3_4_1_5_F",
+    "CSF_3_4_1_5_G",
+    "CSF_3_4_1_6",
+    "CSF_3_4_1_6_A",
+    "CSF_3_4_2_1",
+    "CSF_3_4_2_2",
+    "CSF_3_4_2_3",
+    "CSF_3_4_2_3_A",
+    "CSF_3_4_2_3_B",
+    "CSF_3_4_2_3_C",
+    "CSF_3_4_3_1",
+    "CSF_3_4_3_2",
+    "CSF_3_4_3_3",
+    "CSF_3_4_3_4",
+    "CSF_3_4_3_4_A",
+    "CSF_3_4_3_4_B",
+    "CSF_3_4_3_4_C",
+    "CSF_3_4_3_4_D",
+    "CSF_3_4_3_4_E",
+    "CSF_3_4_3_4_F",
+    "CSF_3_4_3_4_G",
+    "CSF_3_4_3_4_H"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_HAS_FRAGILE_USER_DATA_NOT_SET": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "CSF_3_3_7_4",
+      "CSF_3_3_7_4_G"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_E"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/REDIS_LIBRARY": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/SOURCE_TO_SINK": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "CSF_3_3_6_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_F",
+      "CSF_3_3_14_4",
+      "CSF_3_3_14_4_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_REPUTATION": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_F",
+      "CSF_3_3_14_4",
+      "CSF_3_3_14_4_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_F",
+      "CSF_3_3_14_4",
+      "CSF_3_3_14_4_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_E",
+      "CSF_3_3_17_3",
+      "CSF_3_3_17_3_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_REPUTATION": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_F",
+      "CSF_3_3_14_4",
+      "CSF_3_3_14_4_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_F",
+      "CSF_3_3_14_4",
+      "CSF_3_3_14_4_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "CSF_3_3_6_4"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_E"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_C"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "CSF_3_3_5_4",
+      "CSF_3_3_5_4_A",
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_C"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "CSF_3_3_5_4",
+      "CSF_3_3_5_4_A",
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_C"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "CSF_3_3_3_3",
+      "CSF_3_3_3_3_A",
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "CSF_3_3_3_3",
+      "CSF_3_3_3_3_A",
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_G",
+      "CSF_3_3_17_3",
+      "CSF_3_3_17_3_F"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A",
+      "CSF_3_3_8_6_D"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_G",
+      "CSF_3_3_17_3",
+      "CSF_3_3_17_3_F"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A",
+      "CSF_3_3_9_4_C"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_C"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_G",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_G",
+      "CSF_3_3_17_3",
+      "CSF_3_3_17_3_F"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "CSF_3_3_5_4",
+      "CSF_3_3_5_4_A",
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_C"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "CSF_3_3_5_4",
+      "CSF_3_3_5_4_A",
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_C"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "CSF_3_3_5_4",
+      "CSF_3_3_5_4_A",
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_G",
+      "CSF_3_3_17_3",
+      "CSF_3_3_17_3_F"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "CSF_3_3_8_6",
+      "CSF_3_3_8_6_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "CSF_3_3_5_4",
+      "CSF_3_3_5_4_A",
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_C"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "CSF_3_3_5_4",
+      "CSF_3_3_5_4_A",
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_C"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_D",
+      "CSF_3_3_9_4",
+      "CSF_3_3_9_4_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "CSF_3_3_6_5",
+      "CSF_3_3_6_5_A",
+      "CSF_3_3_13_4",
+      "CSF_3_3_13_4_B"
+    ]
+  }
+}
