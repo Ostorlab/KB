@@ -1,0 +1,1208 @@
+{
+  "key": "DORA",
+  "controls": [
+    "ART_5_1",
+    "ART_5_2",
+    "ART_5_3",
+    "ART_5_4",
+    "ART_6_1",
+    "ART_6_2",
+    "ART_6_3",
+    "ART_6_4",
+    "ART_6_5",
+    "ART_6_6",
+    "ART_6_7",
+    "ART_6_8",
+    "ART_6_9",
+    "ART_6_10",
+    "ART_7",
+    "ART_8_1",
+    "ART_8_2",
+    "ART_8_3",
+    "ART_8_4",
+    "ART_8_5",
+    "ART_8_6",
+    "ART_8_7",
+    "ART_9_1",
+    "ART_9_2",
+    "ART_9_3_A",
+    "ART_9_3_B",
+    "ART_9_3_C",
+    "ART_9_3_D",
+    "ART_9_4_A",
+    "ART_9_4_B",
+    "ART_9_4_C",
+    "ART_9_4_D",
+    "ART_9_4_E",
+    "ART_9_4_F",
+    "ART_10_1",
+    "ART_10_2",
+    "ART_10_3",
+    "ART_10_4",
+    "ART_11_1",
+    "ART_11_2",
+    "ART_11_3",
+    "ART_11_4",
+    "ART_11_5",
+    "ART_11_6",
+    "ART_11_7",
+    "ART_11_8",
+    "ART_11_9",
+    "ART_11_10",
+    "ART_12_1",
+    "ART_12_2",
+    "ART_12_3",
+    "ART_12_4",
+    "ART_12_5",
+    "ART_12_6",
+    "ART_12_7",
+    "ART_13_1",
+    "ART_13_2",
+    "ART_13_3",
+    "ART_13_4",
+    "ART_13_5",
+    "ART_13_6",
+    "ART_13_7",
+    "ART_14_1",
+    "ART_14_2",
+    "ART_14_3",
+    "ART_16_1",
+    "ART_16_2",
+    "ART_24_1",
+    "ART_24_2",
+    "ART_24_3",
+    "ART_24_4",
+    "ART_24_5",
+    "ART_24_6",
+    "ART_25_1",
+    "ART_25_2",
+    "ART_25_3",
+    "ART_26_1",
+    "ART_26_2",
+    "ART_26_3",
+    "ART_26_4",
+    "ART_26_5",
+    "ART_26_6",
+    "ART_26_7",
+    "ART_26_8",
+    "ART_27_1",
+    "ART_27_2",
+    "ART_27_3",
+    "RTS_ART_2",
+    "RTS_ART_3",
+    "RTS_ART_4",
+    "RTS_ART_5",
+    "RTS_ART_6_1",
+    "RTS_ART_6_2",
+    "RTS_ART_6_3",
+    "RTS_ART_6_4",
+    "RTS_ART_7_1",
+    "RTS_ART_7_2",
+    "RTS_ART_7_3",
+    "RTS_ART_7_4",
+    "RTS_ART_7_5",
+    "RTS_ART_8_2_A",
+    "RTS_ART_8_2_B",
+    "RTS_ART_8_2_C",
+    "RTS_ART_9",
+    "RTS_ART_10_2_A",
+    "RTS_ART_10_2_B",
+    "RTS_ART_10_2_C",
+    "RTS_ART_10_2_D",
+    "RTS_ART_10_2_E",
+    "RTS_ART_10_2_F",
+    "RTS_ART_10_2_G",
+    "RTS_ART_10_2_H",
+    "RTS_ART_10_4",
+    "RTS_ART_11_2_A",
+    "RTS_ART_11_2_B",
+    "RTS_ART_11_2_C",
+    "RTS_ART_11_2_D",
+    "RTS_ART_11_2_E",
+    "RTS_ART_11_2_F",
+    "RTS_ART_11_2_G",
+    "RTS_ART_11_2_H",
+    "RTS_ART_11_2_I",
+    "RTS_ART_11_2_J",
+    "RTS_ART_11_2_K",
+    "RTS_ART_12_2_A",
+    "RTS_ART_12_2_B",
+    "RTS_ART_12_2_C",
+    "RTS_ART_12_2_D",
+    "RTS_ART_12_2_E",
+    "RTS_ART_12_2_F",
+    "RTS_ART_13_A",
+    "RTS_ART_13_B",
+    "RTS_ART_13_C",
+    "RTS_ART_13_D",
+    "RTS_ART_13_E",
+    "RTS_ART_13_F",
+    "RTS_ART_13_G",
+    "RTS_ART_13_H",
+    "RTS_ART_13_I",
+    "RTS_ART_13_J",
+    "RTS_ART_13_K",
+    "RTS_ART_13_L",
+    "RTS_ART_13_M",
+    "RTS_ART_14_1_A",
+    "RTS_ART_14_1_B",
+    "RTS_ART_14_1_C",
+    "RTS_ART_15",
+    "RTS_ART_16_1",
+    "RTS_ART_16_2",
+    "RTS_ART_16_3",
+    "RTS_ART_16_4",
+    "RTS_ART_16_5",
+    "RTS_ART_16_7",
+    "RTS_ART_16_8",
+    "RTS_ART_16_9",
+    "RTS_ART_17_1",
+    "RTS_ART_17_2",
+    "RTS_ART_18",
+    "RTS_ART_19",
+    "RTS_ART_20",
+    "RTS_ART_21_A",
+    "RTS_ART_21_B",
+    "RTS_ART_21_C",
+    "RTS_ART_21_D",
+    "RTS_ART_21_E",
+    "RTS_ART_21_F",
+    "RTS_ART_21_G",
+    "RTS_ART_22",
+    "RTS_ART_23_1",
+    "RTS_ART_23_2",
+    "RTS_ART_23_3",
+    "RTS_ART_23_4",
+    "RTS_ART_23_5"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "RTS_ART_16_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "ART_9_3_A",
+      "RTS_ART_6_2",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "ART_9_3_B",
+      "RTS_ART_16_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "ART_9_3_B",
+      "RTS_ART_11_2_C",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "RTS_ART_8_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "ART_9_3_B",
+      "RTS_ART_16_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "ART_9_3_A",
+      "RTS_ART_6_2",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "ART_7",
+      "ART_9_4_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "RTS_ART_7_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "ART_9_3_B",
+      "RTS_ART_11_2_C",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "ART_9_3_A",
+      "RTS_ART_13_E"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "ART_9_3_B",
+      "RTS_ART_11_2_C",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/REDIS_LIBRARY": [
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/SOURCE_TO_SINK": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "ART_9_3_A",
+      "RTS_ART_6_2",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "RTS_ART_10_2_D",
+      "RTS_ART_16_1",
+      "RTS_ART_16_7",
+      "RTS_ART_16_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "RTS_ART_10_2_D",
+      "RTS_ART_11_2_C",
+      "RTS_ART_11_2_D",
+      "RTS_ART_16_1",
+      "RTS_ART_16_7",
+      "RTS_ART_16_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "ART_9_4_F",
+      "RTS_ART_4",
+      "RTS_ART_10_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "ART_9_3_C",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "ART_9_3_A",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "ART_9_4_D",
+      "RTS_ART_7_2",
+      "RTS_ART_21_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_REPUTATION": [
+      "RTS_ART_11_2_D",
+      "RTS_ART_14_1_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "RTS_ART_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "ART_9_3_B",
+      "RTS_ART_16_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "RTS_ART_6_3",
+      "RTS_ART_6_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "RTS_ART_6_3",
+      "RTS_ART_6_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "RTS_ART_6_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "RTS_ART_6_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "ART_9_4_F",
+      "RTS_ART_10_2_D",
+      "RTS_ART_10_4",
+      "RTS_ART_16_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "ART_9_3_C",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "ART_9_4_D",
+      "RTS_ART_7_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "ART_9_3_B",
+      "RTS_ART_11_2_C",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "ART_9_3_C",
+      "ART_9_4_D",
+      "RTS_ART_6_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "ART_9_3_C",
+      "RTS_ART_6_2",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "ART_9_3_A",
+      "RTS_ART_14_1_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "ART_9_3_A",
+      "RTS_ART_14_1_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "RTS_ART_6_3",
+      "RTS_ART_6_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/PORT_OPEN_LOCALHOST": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "ART_9_4_D",
+      "RTS_ART_7_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_REPUTATION": [
+      "RTS_ART_11_2_D",
+      "RTS_ART_14_1_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "RTS_ART_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "ART_9_3_A",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "RTS_ART_10_2_D",
+      "RTS_ART_16_1",
+      "RTS_ART_16_7",
+      "RTS_ART_16_8"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "RTS_ART_16_1"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "RTS_ART_16_1"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "ART_7",
+      "ART_9_4_F"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "RTS_ART_16_1"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/IOS/_INFO/IPA_FRAMEWORKS_LIST": [
+      "RTS_ART_10_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "ART_9_4_D",
+      "RTS_ART_7_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "ART_9_3_A",
+      "RTS_ART_6_2",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "ART_9_3_B",
+      "RTS_ART_21_D"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_I"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "ART_9_3_C",
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "ART_9_4_C",
+      "RTS_ART_11_2_B",
+      "RTS_ART_11_2_K",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "ART_9_4_C",
+      "RTS_ART_11_2_B",
+      "RTS_ART_11_2_K",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "ART_9_3_A",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "ART_8_4",
+      "ART_8_6",
+      "RTS_ART_4"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "RTS_ART_11_2_B",
+      "RTS_ART_13_K"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "RTS_ART_14_1_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "ART_9_4_B",
+      "RTS_ART_13_K"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "ART_9_3_A",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "ART_8_4",
+      "ART_8_6",
+      "RTS_ART_4"
+    ],
+    "WEB_SERVICE/DNS/_POTENTIALLY/EXTERNAL_DNS_INTERACTION": [
+      "ART_9_3_B",
+      "RTS_ART_13_G"
+    ],
+    "WEB_SERVICE/NETWORK/_INFO/NETWORK_PORT_SCAN": [
+      "ART_8_4",
+      "RTS_ART_4"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "ART_9_3_A",
+      "ART_9_4_F",
+      "RTS_ART_10_4",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "ART_9_3_A",
+      "RTS_ART_7_4",
+      "RTS_ART_7_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "ART_9_3_A",
+      "RTS_ART_7_4",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_11_2_B",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_11_2_B",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "ART_7",
+      "ART_9_3_C",
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_11_2_B",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "ART_9_3_A",
+      "ART_9_4_F",
+      "RTS_ART_10_4",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "ART_9_3_A",
+      "ART_9_4_F",
+      "RTS_ART_10_4",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "RTS_ART_7_4",
+      "RTS_ART_7_5"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "ART_9_3_A",
+      "ART_9_4_F",
+      "RTS_ART_10_4",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "ART_9_3_B",
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "ART_9_3_A",
+      "RTS_ART_11_2_B",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "ART_9_3_A",
+      "RTS_ART_11_2_B",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "ART_9_4_C",
+      "RTS_ART_11_2_B",
+      "RTS_ART_11_2_K",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "ART_9_3_B",
+      "ART_9_4_C",
+      "RTS_ART_21_A",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "ART_9_3_B",
+      "ART_9_4_C",
+      "RTS_ART_21_A",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "ART_9_3_A",
+      "ART_9_3_C",
+      "ART_9_4_F",
+      "RTS_ART_10_4",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "RTS_ART_21_F"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "RTS_ART_11_2_B",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "RTS_ART_11_2_B",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "ART_9_3_A",
+      "RTS_ART_6_2",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "ART_9_3_A",
+      "RTS_ART_6_3",
+      "RTS_ART_6_4",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "ART_9_3_B",
+      "ART_9_4_C",
+      "RTS_ART_21_A",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "ART_9_3_B",
+      "ART_9_4_C",
+      "RTS_ART_21_A",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "ART_9_3_A",
+      "RTS_ART_14_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "RTS_ART_11_2_B",
+      "RTS_ART_21_D"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "ART_9_4_D",
+      "RTS_ART_21_F"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "ART_9_3_B",
+      "RTS_ART_16_1",
+      "RTS_ART_16_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "ART_7",
+      "ART_9_3_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "RTS_ART_8_2_A",
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "ART_9_3_A",
+      "RTS_ART_11_2_B",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "RTS_ART_11_2_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "ART_9_3_A",
+      "RTS_ART_13_E",
+      "RTS_ART_14_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "RTS_ART_20",
+      "RTS_ART_21_C"
+    ]
+  }
+}
