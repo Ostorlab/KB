@@ -33,6 +33,10 @@
       "CSRF_3_3",
       "CSRF_3_3_2"
     ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
     "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
       "CSRF_3_3",
       "CSRF_3_3_2"
@@ -444,6 +448,10 @@
       "CSRF_3_3_2"
     ],
     "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
       "CSRF_3_3",
       "CSRF_3_3_2"
     ],
