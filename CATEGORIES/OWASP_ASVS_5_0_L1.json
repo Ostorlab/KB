@@ -1,0 +1,264 @@
+{
+  "key": "OWASP_ASVS_5_0_L1",
+  "controls": [
+    "V1_2_1",
+    "V1_2_2",
+    "V1_2_3",
+    "V1_2_4",
+    "V1_2_5",
+    "V1_3_1",
+    "V1_3_2",
+    "V1_5_1",
+    "V2_1_1",
+    "V2_2_1",
+    "V2_2_2",
+    "V2_3_1",
+    "V3_2_1",
+    "V3_2_2",
+    "V3_3_1",
+    "V3_4_1",
+    "V3_4_2",
+    "V3_5_1",
+    "V3_5_2",
+    "V3_5_3",
+    "V4_1_1",
+    "V4_4_1",
+    "V5_2_1",
+    "V5_2_2",
+    "V5_3_1",
+    "V5_3_2",
+    "V6_1_1",
+    "V6_2_1",
+    "V6_2_2",
+    "V6_2_3",
+    "V6_2_4",
+    "V6_2_5",
+    "V6_2_6",
+    "V6_2_7",
+    "V6_2_8",
+    "V6_3_1",
+    "V6_3_2",
+    "V6_4_1",
+    "V6_4_2",
+    "V7_2_1",
+    "V7_2_2",
+    "V7_2_3",
+    "V7_2_4",
+    "V7_4_1",
+    "V7_4_2",
+    "V8_1_1",
+    "V8_2_1",
+    "V8_2_2",
+    "V8_3_1",
+    "V9_1_1",
+    "V9_1_2",
+    "V9_1_3",
+    "V9_2_1",
+    "V10_4_1",
+    "V10_4_2",
+    "V10_4_3",
+    "V10_4_4",
+    "V10_4_5",
+    "V11_3_1",
+    "V11_3_2",
+    "V11_4_1",
+    "V12_1_1",
+    "V12_2_1",
+    "V12_2_2",
+    "V13_4_1",
+    "V14_2_1",
+    "V14_3_1",
+    "V15_1_1",
+    "V15_2_1",
+    "V15_3_1"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "V1_2_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "V12_2_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "V5_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "V15_2_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "V9_1_1",
+      "V9_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "V11_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "V11_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "V15_2_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "V1_2_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "V14_2_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "V1_2_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "V11_4_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "V1_2_1"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "V12_2_1"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "V1_2_1"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "V8_2_2"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "V12_1_1"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "V15_2_1"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "V12_1_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "V12_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "V12_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "V12_1_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "V12_1_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "V12_1_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "V15_2_1"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "V11_3_1"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "V15_2_1"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "V1_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "V1_2_5"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "V1_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "V5_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "V1_2_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "V1_2_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "V5_2_2",
+      "V5_3_1"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "V1_5_1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "V3_3_1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "V4_1_1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "V3_4_1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "V3_4_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "V1_2_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "V8_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "V8_2_1",
+      "V8_3_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "V8_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "V15_2_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "V5_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "V1_2_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "V1_2_1",
+      "V1_2_3",
+      "V3_2_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "V6_3_1"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "V3_5_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "V3_4_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "V3_4_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "V12_1_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "V12_2_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "V8_2_1",
+      "V8_2_2",
+      "V8_3_1"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "V8_2_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "V3_4_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "V6_3_1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "V3_5_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "V3_4_1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "V3_3_1"
+    ]
+  }
+}
