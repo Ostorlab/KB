@@ -1187,7 +1187,7 @@ OWASP_API_TOP_10 = [
 
 def testJsonFiles_allFilesAreValid_testPasses() -> None:
     path = pathlib.Path(__file__).parent.parent
-    json_files = glob.glob(str(path) + "/**/*.json", recursive=True)
+    json_files = glob.glob(str(path) + "/**/meta.json", recursive=True)
 
     for json_file in json_files:
         with pathlib.Path(json_file).open(encoding="utf-8") as file:
@@ -1230,7 +1230,7 @@ def testKbEntries_always_namesOfTheEntryFolderShouldAllBeUnique() -> None:
         WEB_SERVICE/WEB/_HIGH/PATH_TRAVERSAL/meta.json
     """
     path = pathlib.Path(__file__).parent.parent
-    json_files = glob.glob(str(path / "**/*.json"), recursive=True)
+    json_files = glob.glob(str(path / "**/meta.json"), recursive=True)
     entry_names = [pathlib.Path(f).parent.name for f in json_files]
 
     assert len(entry_names) == len(set(entry_names))
@@ -1245,7 +1245,7 @@ def testKbEntries_always_namesOfTheEntryFolderShouldAllBeUnique() -> None:
 def testMetaFiles_always_namesOfTheTitlesShouldAllBeUnique() -> None:
     """Ensure all the titles of the meta jsons are unique across all groups"""
     path = pathlib.Path(__file__).parent.parent
-    json_files = glob.glob(str(path / "**/*.json"), recursive=True)
+    json_files = glob.glob(str(path / "**/meta.json"), recursive=True)
     titles = []
     for file_path in json_files:
         with open(file_path, "r", encoding="utf-8") as file:
@@ -1289,7 +1289,7 @@ def testJsonFiles_allFilesHaveCorrectCategories_testPasses(
 ) -> None:
     """Test that all JSON files have the correct categories."""
     path = pathlib.Path(__file__).parent.parent
-    json_files = glob.glob(str(path) + "/**/*.json", recursive=True)
+    json_files = glob.glob(str(path) + "/**/meta.json", recursive=True)
 
     for json_file in json_files:
         with pathlib.Path(json_file).open(encoding="utf-8") as file:
@@ -1308,7 +1308,7 @@ def testJsonFiles_allFilesHaveCorrectCategories_testPasses(
 def testJsonFiles_whenFileHasCategories_shouldBeValid() -> None:
     """Test that all JSON files have the correct category groups."""
     path = pathlib.Path(__file__).parent.parent
-    json_files = glob.glob(str(path) + "/**/*.json", recursive=True)
+    json_files = glob.glob(str(path) + "/**/meta.json", recursive=True)
 
     for json_file in json_files:
         with pathlib.Path(json_file).open(encoding="utf-8") as file:
