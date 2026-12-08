@@ -1,0 +1,1416 @@
+{
+  "key": "NEPAL_NRB",
+  "controls": [
+    "ITG_1_1",
+    "ITG_1_2",
+    "ITG_1_3",
+    "ITG_1_4",
+    "ITG_1_5",
+    "ITG_1_6",
+    "ITG_1_7",
+    "ITG_1_8",
+    "ITG_1_9",
+    "ITG_1_10",
+    "ITG_2_1",
+    "ITG_2_2",
+    "ITG_2_3",
+    "ITG_2_4",
+    "ITG_2_5",
+    "ITG_2_6",
+    "ITG_2_7",
+    "ITG_2_8",
+    "ITG_2_9",
+    "ITG_2_10",
+    "ITG_2_11",
+    "ITG_2_12",
+    "ITG_2_13",
+    "ITG_2_14",
+    "ITG_2_15",
+    "ITG_2_16",
+    "ITG_2_17",
+    "ITG_2_18",
+    "ITG_2_19",
+    "ITG_2_20",
+    "ITG_2_21",
+    "ITG_2_22",
+    "ITG_2_23",
+    "ITG_2_24",
+    "ITG_2_25",
+    "ITG_2_26",
+    "ITG_2_27",
+    "ITG_2_28",
+    "ITG_2_29",
+    "ITG_2_30",
+    "ITG_3_1",
+    "ITG_3_2",
+    "ITG_3_3",
+    "ITG_4_1",
+    "ITG_4_2",
+    "ITG_4_3",
+    "ITG_4_4",
+    "ITG_4_5",
+    "ITG_4_6",
+    "ITG_5_1",
+    "ITG_5_2",
+    "ITG_5_3",
+    "ITG_5_4",
+    "ITG_5_5",
+    "ITG_5_6",
+    "ITG_5_7",
+    "ITG_5_8",
+    "ITG_5_9",
+    "ITG_5_10",
+    "ITG_6_1",
+    "ITG_6_2",
+    "ITG_6_3",
+    "ITG_6_4",
+    "ITG_6_5",
+    "ITG_6_6",
+    "ITG_6_7",
+    "ITG_6_8",
+    "ITG_7_1",
+    "ITG_7_2",
+    "ITG_7_3",
+    "ITG_7_4",
+    "ITG_8_1",
+    "ITG_8_2",
+    "ITG_8_3",
+    "ITG_8_4",
+    "ITG_8_5",
+    "ITG_8_6",
+    "ITG_8_7",
+    "ITG_8_8",
+    "ITG_8_9",
+    "ITG_8_10",
+    "ITG_8_11",
+    "ITG_8_12",
+    "ITG_9_1",
+    "ITG_9_2",
+    "ITG_10_1",
+    "ITG_10_2",
+    "CRG_1",
+    "CRG_2",
+    "CRG_3",
+    "CRG_4",
+    "CRG_5",
+    "CRG_6",
+    "CRG_7",
+    "CRG_8",
+    "CRG_9",
+    "CRG_10",
+    "CRG_11",
+    "CRG_12",
+    "CRG_13",
+    "CRG_14",
+    "CRG_15",
+    "CRG_16",
+    "CRG_17",
+    "CRG_18",
+    "CRG_19",
+    "CRG_20",
+    "CRG_21",
+    "CRG_22",
+    "CRG_23",
+    "CRG_24",
+    "CRG_25",
+    "CRG_26",
+    "CRG_27",
+    "CRG_28",
+    "CRG_29",
+    "CRG_30",
+    "CRG_31",
+    "CRG_32",
+    "CRG_33",
+    "CRG_34",
+    "CRG_35",
+    "CRG_36",
+    "CRG_37",
+    "CRG_38",
+    "CRG_39",
+    "CRG_40",
+    "CRG_41",
+    "CRG_42",
+    "CRG_43",
+    "CRG_44",
+    "CRG_45",
+    "CRG_46",
+    "CRG_47",
+    "CRG_48",
+    "CRG_49",
+    "CRG_50",
+    "CRG_51",
+    "CRG_52",
+    "CRG_53",
+    "CRG_54",
+    "CRG_55",
+    "CRG_56",
+    "CRG_57",
+    "CRG_58",
+    "CRG_59",
+    "CRG_60",
+    "CRG_61",
+    "CRG_62",
+    "CRG_63",
+    "CRG_64",
+    "CRG_65",
+    "CRG_66",
+    "CRG_67",
+    "CRG_68",
+    "CRG_69",
+    "CRG_70",
+    "CRG_71",
+    "CRG_72",
+    "CRG_73",
+    "CRG_74",
+    "CRG_75",
+    "CRG_76",
+    "CRG_77",
+    "CRG_78",
+    "CRG_79",
+    "CRG_80",
+    "CRG_81",
+    "CRG_82",
+    "CRG_83",
+    "CRG_84",
+    "CRG_85",
+    "CRG_86",
+    "CRG_87",
+    "CRG_88",
+    "CRG_89",
+    "CRG_90",
+    "CRG_91",
+    "CRG_92",
+    "CRG_93",
+    "CRG_94",
+    "CRG_95",
+    "CRG_96",
+    "CRG_97",
+    "CRG_98",
+    "CRG_99",
+    "CRG_100",
+    "CRG_101",
+    "CRG_102",
+    "CRG_103",
+    "CRG_104",
+    "CRG_105",
+    "CRG_106",
+    "CRG_107",
+    "CRG_108",
+    "CRG_109",
+    "CRG_110",
+    "CRG_111",
+    "CRG_112",
+    "CRG_113",
+    "CRG_114",
+    "CRG_115",
+    "CRG_116",
+    "CRG_117",
+    "CRG_118",
+    "CRG_119",
+    "CRG_120",
+    "CRG_121",
+    "CRG_122",
+    "CRG_123",
+    "CRG_124",
+    "CRG_125",
+    "CRG_126",
+    "CRG_127",
+    "CRG_128",
+    "CRG_129",
+    "CRG_130",
+    "CRG_131",
+    "CRG_132",
+    "CRG_133",
+    "CRG_134",
+    "CRG_135",
+    "CRG_136",
+    "CRG_137",
+    "CRG_138",
+    "CRG_139",
+    "CRG_140",
+    "CRG_141",
+    "CRG_142",
+    "CRG_143",
+    "CRG_144",
+    "CRG_145",
+    "CRG_146",
+    "CRG_147",
+    "CRG_148",
+    "CRG_149",
+    "CRG_150",
+    "CRG_151",
+    "CRG_152",
+    "CRG_153",
+    "CRG_154",
+    "CRG_155",
+    "CRG_156",
+    "CRG_157",
+    "CRG_158",
+    "CRG_159",
+    "CRG_160",
+    "CRG_161",
+    "CRG_162",
+    "CRG_163",
+    "CRG_164",
+    "CRG_165",
+    "CRG_166",
+    "CRG_167",
+    "CRG_168",
+    "CRG_169",
+    "CRG_170",
+    "CRG_171",
+    "CRG_172",
+    "CRG_173",
+    "CRG_174",
+    "CRG_175",
+    "CRG_176",
+    "CRG_177",
+    "CRG_178",
+    "CRG_179",
+    "CRG_180",
+    "CRG_181",
+    "CRG_182",
+    "CRG_183",
+    "CRG_184",
+    "CRG_185",
+    "CRG_186",
+    "CRG_187",
+    "CRG_188",
+    "CRG_189",
+    "CRG_190"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANDROID_OBFUSCATION_NOT_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_HAS_FRAGILE_USER_DATA_NOT_SET": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_NOT_OBFUSCATED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_DEBUGGABLE_PROTECTION_MISSING": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_RESIGN_PROTECTION_MISSING": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/ANDROID/_IMPORTANT/APK_EXPORTED": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_IMPORTANT/APK_SCREENSHOT_DISABLED": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_OVERLY_BROAD_PROGUARD_KEEP_RULES": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "ITG_2_28",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANDROID_OBFUSCATION_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_CHECK_ROOT": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_DEBUGGABLE_PROTECTION_PRESENT": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_RESIGN_PROTECTION_PRESENT": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "ITG_2_13",
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "ITG_2_8",
+      "ITG_2_13",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/ROOT_DETECTION_MISSING": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "ITG_2_28",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/STATIC_ANTI_TAMPERING_NOT_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "ITG_2_11",
+      "ITG_2_28",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "ITG_2_8",
+      "ITG_2_13",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_IMPORTANT/PACKAGE_OBFUSCATED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_54",
+      "CRG_143"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/PROCESS_CRASHES": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "ITG_2_28",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/WEAK_ROOT_DETECTION": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "ITG_2_11",
+      "ITG_2_28",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/MISSING_PRIVACY_POLICY_LINK": [
+      "ITG_2_28",
+      "ITG_4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "ITG_2_11",
+      "ITG_2_28",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/PORT_OPEN_LOCALHOST": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/PRIVACY_POLICY_LINK_PRESENT": [
+      "ITG_2_28",
+      "ITG_4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/ROOT_DETECTION_PRESENT": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "ITG_2_8",
+      "ITG_2_13",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "ITG_2_28",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/STATIC_ANTI_TAMPERING_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "ITG_2_13",
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_OBFUSCATION_NOT_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ANTI_TAMPERING_NOT_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "ITG_2_9",
+      "ITG_2_28",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_OBFUSCATION_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_DEBUG": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_TAMPERING_DETECTED": [
+      "ITG_2_28"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "ITG_2_9",
+      "ITG_2_20",
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "ITG_2_7",
+      "ITG_2_28",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "ITG_2_28",
+      "CRG_54"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "ITG_2_28",
+      "CRG_53"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "ITG_2_4",
+      "ITG_2_20",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "ITG_2_4",
+      "ITG_2_20",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "CRG_54"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "CRG_40",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "CRG_57"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "CRG_57"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "CRG_55"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "CRG_55"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "CRG_40",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "ITG_2_11",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "ITG_2_4",
+      "ITG_2_20",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "ITG_2_4",
+      "ITG_2_30",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "ITG_2_4",
+      "ITG_2_30",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "ITG_2_9",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "ITG_2_30",
+      "CRG_54"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "ITG_2_7",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "ITG_2_11",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "ITG_2_7",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "ITG_2_11",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "ITG_2_7",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "ITG_2_9",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_54",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "ITG_2_9",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "ITG_2_4",
+      "ITG_2_30",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "ITG_2_4",
+      "ITG_2_30",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "ITG_2_9",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "ITG_2_11",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "ITG_2_11",
+      "ITG_3_3",
+      "CRG_71"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "ITG_2_7",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "ITG_2_7",
+      "CRG_53",
+      "CRG_56"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "ITG_2_9",
+      "ITG_2_30",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "ITG_2_30",
+      "CRG_57"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "ITG_2_9",
+      "CRG_55"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "CRG_71"
+    ]
+  }
+}
