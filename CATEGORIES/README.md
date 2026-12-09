@@ -26,13 +26,27 @@ After the merge, the `categories` of `WEB_SERVICE/WEB/_HIGH/WEB_XSS` holds
 
 The standards that existed before this folder keep their mappings in `meta.json`.
 
-A mapping file takes effect in the reporting engine only once the build that merges
-these files (Ostorlab/ogle_reporting_engine#7751) is deployed and the KB is
-re-imported with `python -m kb.importer`, and in oxo only once its KB submodule is
-bumped to a commit that holds the file. Until then, entries expose only the
-`categories` of their `meta.json`.
+A mapping file takes effect:
 
-`tests/category_mappings_test.py` validates every file. Run it before opening a PR:
+- in the reporting engine, once the build that merges these files
+  (Ostorlab/ogle_reporting_engine#7751) is deployed and the KB is re-imported with
+  `python -m kb.importer`;
+- in oxo, once its KB submodule is bumped to a commit that holds the file.
+
+Until then, entries expose only the `categories` of their `meta.json`.
+
+`tests/category_mappings_test.py` validates every file. A file is valid when:
+
+- it holds exactly the fields `key`, `controls` and `mappings`;
+- `key` is a string that matches the file name, and is not a standard mapped in
+  `meta.json` files;
+- `controls` is a non-empty list of strings, without duplicates;
+- `mappings` is an object whose keys are existing KB entry folders (each holds a
+  `meta.json`);
+- each `mappings` value is a non-empty list of control strings, without duplicates,
+  each one of `controls`.
+
+Run the test before opening a PR:
 
 ```shell
 pytest tests/category_mappings_test.py
