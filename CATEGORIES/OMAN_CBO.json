@@ -1,0 +1,1041 @@
+{
+  "key": "OMAN_CBO",
+  "controls": [
+    "CSRF_3_1",
+    "CSRF_3_2",
+    "CSRF_3_3",
+    "CSRF_3_3_2",
+    "CSRF_3_3_4",
+    "CSRF_3_3_5",
+    "CSRF_3_3_6",
+    "CSRF_3_3_8",
+    "CSRF_3_3_10",
+    "CSRF_3_3_11",
+    "CSRF_3_3_11_1",
+    "CSRF_3_3_11_2",
+    "CSRF_3_3_16",
+    "CSRF_3_4",
+    "CSRF_3_4_2",
+    "CSRF_3_5",
+    "CSRF_3_5_1_7",
+    "CSRF_3_5_2",
+    "CSRF_3_5_2_1",
+    "CSRF_3_5_2_2",
+    "CSRF_3_5_2_14",
+    "CSRF_3_6"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_RESIGN_PROTECTION_MISSING": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_DOWNLOAD_MANAGER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/REDIS_LIBRARY": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/SOURCE_TO_SINK": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_RESIGN_PROTECTION_PRESENT": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/STATIC_ANTI_TAMPERING_NOT_DETECTED": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_2",
+      "CSRF_3_5_2_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_REPUTATION": [
+      "CSRF_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_8",
+      "CSRF_3_3_11",
+      "CSRF_3_3_11_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_2",
+      "CSRF_3_5_2_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/PORT_OPEN_LOCALHOST": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_10"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_REPUTATION": [
+      "CSRF_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/STATIC_ANTI_TAMPERING_DETECTED": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ANTI_TAMPERING_NOT_DETECTED": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_TAMPERING_DETECTED": [
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "CSRF_3_3",
+      "CSRF_3_3_10",
+      "CSRF_3_4",
+      "CSRF_3_4_2"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "CSRF_3_3",
+      "CSRF_3_3_10",
+      "CSRF_3_4",
+      "CSRF_3_4_2"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/DNS/_POTENTIALLY/EXTERNAL_DNS_INTERACTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_8",
+      "CSRF_3_3_11",
+      "CSRF_3_3_11_1",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "CSRF_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "CSRF_3_3",
+      "CSRF_3_3_8",
+      "CSRF_3_3_11",
+      "CSRF_3_3_11_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "CSRF_3_3",
+      "CSRF_3_3_8",
+      "CSRF_3_3_11",
+      "CSRF_3_3_11_1"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "CSRF_3_3",
+      "CSRF_3_3_10",
+      "CSRF_3_4",
+      "CSRF_3_4_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_10"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_10"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "CSRF_3_3",
+      "CSRF_3_3_8",
+      "CSRF_3_3_11",
+      "CSRF_3_3_11_1",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "CSRF_3_3",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_4",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_10"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_3_10"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "CSRF_3_3",
+      "CSRF_3_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "CSRF_3_3",
+      "CSRF_3_3_2",
+      "CSRF_3_5",
+      "CSRF_3_5_1_7"
+    ]
+  }
+}

@@ -1,0 +1,1342 @@
+{
+  "key": "SOUTH_AFRICA_JS2",
+  "controls": [
+    "JS2_3_2",
+    "JS2_3_3",
+    "JS2_3_4",
+    "JS2_4_1_1",
+    "JS2_4_1_2",
+    "JS2_4_2_1",
+    "JS2_4_2_2",
+    "JS2_4_2_3",
+    "JS2_5_1_1",
+    "JS2_5_1_2",
+    "JS2_5_1_3",
+    "JS2_5_2",
+    "JS2_6_1_1",
+    "JS2_6_1_2",
+    "JS2_6_1_3",
+    "JS2_6_1_4",
+    "JS2_6_1_5",
+    "JS2_6_1_6",
+    "JS2_6_1_7",
+    "JS2_6_2_1",
+    "JS2_6_2_2",
+    "JS2_6_2_3",
+    "JS2_7_1_1_A",
+    "JS2_7_1_1_B",
+    "JS2_7_1_1_C",
+    "JS2_7_1_1_D",
+    "JS2_7_1_2",
+    "JS2_7_2_1",
+    "JS2_7_2_2_A_I",
+    "JS2_7_2_2_A_II",
+    "JS2_7_2_2_A_III",
+    "JS2_7_2_2_A_IV",
+    "JS2_7_2_2_A_V",
+    "JS2_7_2_2_A_VI",
+    "JS2_7_2_3_A_I",
+    "JS2_7_2_3_A_II",
+    "JS2_7_2_3_A_III",
+    "JS2_7_2_3_A_IV",
+    "JS2_7_2_3_A_V",
+    "JS2_7_2_3_A_VI",
+    "JS2_7_2_3_A_VII",
+    "JS2_7_2_3_A_VIII",
+    "JS2_7_2_3_A_IX",
+    "JS2_7_2_3_A_X",
+    "JS2_7_2_3_A_XI",
+    "JS2_7_2_4_A_I",
+    "JS2_7_2_4_A_II",
+    "JS2_7_2_4_A_III",
+    "JS2_7_2_4_A_IV",
+    "JS2_7_2_5_A_I",
+    "JS2_7_2_5_A_II",
+    "JS2_7_2_5_A_III",
+    "JS2_7_2_5_A_IV",
+    "JS2_7_2_5_A_V",
+    "JS2_7_2_5_A_VI",
+    "JS2_7_2_5_A_VII",
+    "JS2_7_2_6_A_I",
+    "JS2_7_2_6_A_II",
+    "JS2_7_2_6_A_III",
+    "JS2_7_2_6_A_IV",
+    "JS2_7_2_6_A_V",
+    "JS2_7_2_6_A_VI",
+    "JS2_7_2_6_A_VII",
+    "JS2_7_2_7_A_I",
+    "JS2_7_2_7_A_II",
+    "JS2_7_2_7_A_III",
+    "JS2_7_2_7_A_IV",
+    "JS2_7_3_1_A",
+    "JS2_7_3_1_B",
+    "JS2_7_3_1_C",
+    "JS2_7_3_1_D",
+    "JS2_7_3_2_A",
+    "JS2_7_3_2_B",
+    "JS2_7_3_2_C",
+    "JS2_7_3_2_D",
+    "JS2_7_4_1_A",
+    "JS2_7_4_1_B",
+    "JS2_7_4_1_C",
+    "JS2_7_4_1_D",
+    "JS2_7_4_1_E",
+    "JS2_7_4_1_F",
+    "JS2_7_5_1_A",
+    "JS2_7_5_1_B",
+    "JS2_7_5_1_C",
+    "JS2_7_5_1_D",
+    "JS2_7_6_1",
+    "JS2_7_6_2_A_I",
+    "JS2_7_6_2_A_II",
+    "JS2_7_6_2_A_III",
+    "JS2_7_7_1_A",
+    "JS2_7_7_1_B",
+    "JS2_7_7_1_C_I",
+    "JS2_7_7_1_C_II",
+    "JS2_7_7_1_C_III",
+    "JS2_7_7_2_A_I",
+    "JS2_7_7_2_A_II",
+    "JS2_7_7_3_A_I",
+    "JS2_7_7_3_A_II",
+    "JS2_7_7_3_A_III",
+    "JS2_7_7_4_A_I",
+    "JS2_7_7_4_A_II",
+    "JS2_7_7_5_A_I",
+    "JS2_7_7_5_A_II",
+    "JS2_7_7_5_A_III",
+    "JS2_7_7_5_A_IV",
+    "JS2_7_7_6_A",
+    "JS2_7_7_6_B_I",
+    "JS2_7_7_6_B_II",
+    "JS2_7_7_6_B_III",
+    "JS2_7_8_1_A",
+    "JS2_7_8_1_B",
+    "JS2_7_8_1_C",
+    "JS2_8_1_1_A",
+    "JS2_8_1_1_B",
+    "JS2_8_1_1_C",
+    "JS2_8_1_1_D",
+    "JS2_8_1_1_E",
+    "JS2_8_1_1_F",
+    "JS2_8_2_1_A",
+    "JS2_8_2_1_B",
+    "JS2_8_2_1_C",
+    "JS2_8_3_1_A",
+    "JS2_8_3_1_B",
+    "JS2_8_3_1_C",
+    "JS2_8_4_1_A",
+    "JS2_8_4_1_B",
+    "JS2_8_4_1_C",
+    "JS2_8_5_1_A",
+    "JS2_8_5_1_B",
+    "JS2_8_5_1_C",
+    "JS2_8_5_1_D",
+    "JS2_8_6_1_A",
+    "JS2_8_6_1_B",
+    "JS2_8_6_1_C",
+    "JS2_8_6_1_D",
+    "JS2_8_6_1_E",
+    "JS2_8_7_1_A",
+    "JS2_8_7_1_B",
+    "JS2_8_7_1_C",
+    "JS2_9_1",
+    "JS2_9_2",
+    "JS1_7_3_E",
+    "JS1_7_3_I",
+    "JS1_9_3_A",
+    "JS1_9_3_C",
+    "JS1_9_3_D",
+    "JS1_9_3_E",
+    "JS1_9_3_F",
+    "JS1_9_3_G",
+    "JS1_9_3_H",
+    "JS1_9_5",
+    "JS1_9_6",
+    "JS1_10_1_A",
+    "JS1_10_1_B",
+    "JS1_10_2_A",
+    "JS1_10_2_B",
+    "JS1_10_2_C",
+    "JS1_10_2_D",
+    "JS1_10_2_E",
+    "JS1_11_1",
+    "JS1_11_2_A",
+    "JS1_11_2_B",
+    "JS1_11_2_C",
+    "JS1_11_2_D",
+    "JS1_12_2_B",
+    "JS1_12_2_D",
+    "JS1_12_2_E",
+    "JS1_12_2_F",
+    "JS1_12_2_H",
+    "JS1_14_2_C",
+    "JS1_15_1"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANDROID_OBFUSCATION_NOT_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "JS2_7_2_4_A_I",
+      "JS2_8_6_1_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "JS2_7_2_4_A_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_NOT_OBFUSCATED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_DEBUGGABLE_PROTECTION_MISSING": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_RESIGN_PROTECTION_MISSING": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_IMPORTANT/APK_EXPORTED": [
+      "JS2_7_2_2_A_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "JS2_8_6_1_B",
+      "JS1_12_2_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "JS2_8_6_1_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "JS2_7_2_6_A_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS2_8_6_1_B",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "JS2_7_2_3_A_II",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANDROID_OBFUSCATION_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "JS2_7_2_3_A_II",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_CHECK_ROOT": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "JS2_8_6_1_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_DEBUGGABLE_PROTECTION_PRESENT": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_RESIGN_PROTECTION_PRESENT": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "JS2_7_7_5_A_III",
+      "JS2_7_7_6_B_III"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "JS2_7_7_5_A_III",
+      "JS2_7_7_6_B_III",
+      "JS2_8_7_1_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "JS2_7_7_6_B_III",
+      "JS2_8_5_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "JS2_7_7_5_A_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/ROOT_DETECTION_MISSING": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/STATIC_ANTI_TAMPERING_NOT_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "JS2_7_2_2_A_III",
+      "JS1_10_2_A",
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "JS2_7_2_2_A_III",
+      "JS2_7_7_5_A_II",
+      "JS1_10_2_A",
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_REPUTATION": [
+      "JS2_8_7_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "JS2_8_7_1_B",
+      "JS2_8_7_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/WIFI_API_PII": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/COLLECTION_DEVICE_IDENTIFIER": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "JS2_7_2_6_A_II",
+      "JS2_7_2_6_A_VII"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "JS2_7_2_6_A_II",
+      "JS2_7_2_6_A_VII"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "JS2_7_2_6_A_III",
+      "JS2_7_2_6_A_VII"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "JS2_7_2_6_A_III",
+      "JS2_7_2_6_A_VII"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "JS2_7_7_2_A_I",
+      "JS2_7_7_6_B_III",
+      "JS2_8_5_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/PROCESS_CRASHES": [
+      "JS2_7_7_5_A_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/WEAK_ROOT_DETECTION": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "JS2_7_2_2_A_III",
+      "JS1_10_2_A",
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/COLLECTION_OF_USERS_CRASH_LOGS_WITHOUT_CONSENT": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/COLLECTION_OF_USERS_PURCHASE_HISTORY_WITHOUT_CONSENT": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/COLLECTION_OF_USERS_TEXT_MESSAGES_WITHOUT_CONSENT": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CONTACT_INFORMATION_MISSING_IN_PRIVACY_POLICY": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "JS2_7_2_6_A_III"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INAPP_SEARCH_HISTORY_COLLECTION_WITHOUT_CONSENT": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "JS2_7_2_2_A_III",
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS1_10_1_A",
+      "JS1_10_2_B",
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS1_10_1_A",
+      "JS1_10_2_B",
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/MISSING_MENTION_OF_USER_DATA_ACCESS_IN_PRIVACY_POLICY": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/MISSING_MENTION_OF_USER_DATA_CORRECTION_RIGHTS_IN_PRIVACY_POLICY": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/MISSING_MENTION_OF_USER_DATA_DELETION_IN_PRIVACY_POLICY": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/MISSING_PRIVACY_POLICY_LINK": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/MISSING_THIRDPARTY_SHARING_INFORMATION_IN_PRIVACY_POLICY": [
+      "JS1_10_2_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_2_A_III",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_2_A",
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "JS2_7_2_6_A_II",
+      "JS2_7_2_6_A_VII"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "JS2_7_2_6_A_III",
+      "JS2_7_7_5_A_II"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/ROOT_DETECTION_PRESENT": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_REPUTATION": [
+      "JS2_8_7_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "JS2_8_7_1_B",
+      "JS2_8_7_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/STATIC_ANTI_TAMPERING_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "JS2_7_7_5_A_III",
+      "JS2_7_7_6_B_III"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_OBFUSCATION_NOT_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ANTI_TAMPERING_NOT_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "JS2_8_6_1_B"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "JS2_7_2_4_A_I",
+      "JS2_8_6_1_B"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_VIII",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS2_7_2_6_A_III",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_IV",
+      "JS1_10_1_A",
+      "JS1_10_2_B"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_OBFUSCATION_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_DEBUG": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_TAMPERING_DETECTED": [
+      "JS1_11_2_D"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "JS2_7_2_4_A_I",
+      "JS2_8_6_1_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "JS2_7_2_4_A_I",
+      "JS2_8_6_1_B"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "JS2_7_2_4_A_I",
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_III",
+      "JS2_7_2_3_A_IV",
+      "JS2_8_6_1_B",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "JS2_7_2_3_A_IV"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "JS2_7_1_1_D",
+      "JS2_7_1_2",
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "JS2_8_7_1_C"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "JS2_8_4_1_A",
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "JS2_7_1_1_D",
+      "JS2_7_1_2",
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_5_1_A",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_V",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_7_2_6_A_VII",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_5_1_A",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_5_1_A",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_7_2_6_A_VII",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "JS2_7_2_6_A_V"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_5_1_A",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "JS2_7_2_2_A_III",
+      "JS1_10_1_A",
+      "JS1_10_2_A",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "JS2_7_2_2_A_III",
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_3_A_III",
+      "JS2_7_2_3_A_IV",
+      "JS2_8_6_1_B",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_2_A_III",
+      "JS2_7_2_3_A_II",
+      "JS2_8_1_1_D",
+      "JS1_10_1_A",
+      "JS1_10_2_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_2_A_III",
+      "JS2_7_2_3_A_II",
+      "JS2_8_1_1_D",
+      "JS1_10_1_A",
+      "JS1_10_2_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_5_1_A",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "JS2_7_2_3_A_II",
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_10_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "JS2_8_1_1_A",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "JS2_7_2_2_A_III",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "JS2_7_2_2_A_I",
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "JS2_7_2_2_A_I",
+      "JS2_8_6_1_B",
+      "JS1_11_2_D"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "JS2_7_7_6_B_II",
+      "JS2_8_6_1_B",
+      "JS2_8_6_1_D"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "JS2_8_6_1_B",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_II",
+      "JS2_8_6_1_B",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "JS2_7_2_4_A_I",
+      "JS2_7_7_5_A_II",
+      "JS2_7_7_6_B_II"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_2_A_III",
+      "JS2_7_2_3_A_II",
+      "JS2_8_1_1_D",
+      "JS1_10_1_A",
+      "JS1_10_2_A"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "JS2_7_2_2_A_I",
+      "JS2_7_2_2_A_III",
+      "JS2_8_1_1_D",
+      "JS1_10_2_A"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "JS2_7_2_5_A_VII",
+      "JS2_7_2_6_A_III"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "JS2_7_2_2_A_III"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "JS2_7_2_2_A_I"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "JS2_8_1_1_A",
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "JS1_11_2_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "JS2_7_2_5_A_VII",
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "JS2_8_6_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "JS2_7_2_5_A_VII",
+      "JS1_11_2_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "JS2_7_2_2_A_III"
+    ]
+  }
+}

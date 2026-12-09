@@ -1,0 +1,1217 @@
+{
+  "key": "MALAYSIA_BNM_RMIT",
+  "controls": [
+    "S_8_1",
+    "S_8_2",
+    "S_8_3",
+    "S_8_4",
+    "S_8_5",
+    "S_8_6",
+    "S_8_7",
+    "S_9_1",
+    "S_9_2",
+    "S_9_3",
+    "S_9_4",
+    "S_9_5",
+    "S_10_1",
+    "S_10_2",
+    "S_10_3",
+    "S_10_4",
+    "S_10_5",
+    "S_10_6",
+    "S_10_7",
+    "S_10_8",
+    "G_10_9",
+    "S_10_10",
+    "S_10_11",
+    "S_10_12",
+    "S_10_13",
+    "G_10_14",
+    "G_10_15",
+    "S_10_16",
+    "S_10_17",
+    "S_10_18",
+    "S_10_19",
+    "S_10_20",
+    "S_10_21",
+    "S_10_22",
+    "S_10_23",
+    "S_10_24",
+    "S_10_25",
+    "S_10_26",
+    "S_10_27",
+    "S_10_28",
+    "S_10_29",
+    "S_10_30",
+    "S_10_31",
+    "S_10_32",
+    "G_10_33",
+    "S_10_34",
+    "S_10_35",
+    "S_10_36",
+    "S_10_37",
+    "G_10_38",
+    "S_10_39",
+    "S_10_40",
+    "S_10_41",
+    "S_10_42",
+    "S_10_43",
+    "S_10_44",
+    "S_10_45",
+    "S_10_46",
+    "S_10_47",
+    "S_10_48",
+    "S_10_49",
+    "S_10_50",
+    "G_10_51",
+    "S_10_52",
+    "S_10_53",
+    "S_10_54",
+    "S_10_55",
+    "S_10_56",
+    "S_10_57",
+    "S_11_1",
+    "S_11_2",
+    "S_11_3",
+    "S_11_4",
+    "S_11_5",
+    "S_11_6",
+    "G_11_7",
+    "S_11_8",
+    "S_11_9",
+    "S_11_10",
+    "S_11_11",
+    "S_11_12",
+    "S_11_13",
+    "S_11_14",
+    "S_11_15",
+    "S_11_16",
+    "S_11_17",
+    "S_11_18",
+    "S_11_19",
+    "S_11_20",
+    "S_12_1",
+    "S_12_2",
+    "S_12_3",
+    "S_12_4",
+    "S_12_5",
+    "S_12_6",
+    "S_12_7",
+    "S_12_8",
+    "S_12_9",
+    "S_13_1",
+    "S_13_2",
+    "S_13_3",
+    "G_13_4",
+    "S_14_1",
+    "S_14_2",
+    "S_15_1",
+    "S_15_2",
+    "S_15_3",
+    "S_16_1",
+    "S_16_2",
+    "S_16_3",
+    "S_16_4",
+    "S_16_5",
+    "S_16_6",
+    "G_16_7",
+    "S_17_1",
+    "S_17_2",
+    "G_17_3",
+    "S_17_4",
+    "S_17_5",
+    "S_18_1",
+    "S_18_2",
+    "APP1",
+    "APP2_CASH",
+    "APP2_NON_CASH",
+    "APP3_1",
+    "APP3_2",
+    "APP3_3",
+    "APP3_4",
+    "APP3_5",
+    "APP3_6",
+    "APP3_7",
+    "APP3_8",
+    "APP3_9",
+    "APP4_1",
+    "APP4_2",
+    "APP4_3",
+    "APP5_A1",
+    "APP5_A2",
+    "APP5_A3",
+    "APP5_A4",
+    "APP5_A5",
+    "APP5_A6",
+    "APP5_B1",
+    "APP5_B2",
+    "APP5_B3",
+    "APP5_B4",
+    "APP5_B5",
+    "APP5_C1",
+    "APP5_C2",
+    "APP5_C3",
+    "APP5_C4",
+    "APP5_C5",
+    "APP5_D1",
+    "APP5_D2",
+    "APP5_D3",
+    "APP5_D4",
+    "APP5_D5",
+    "APP5_D6",
+    "APP5_E1",
+    "APP9_1",
+    "APP9_2",
+    "APP10_A1",
+    "APP10_A2",
+    "APP10_A3",
+    "APP10_A4",
+    "APP10_A5",
+    "APP10_A6",
+    "APP10_A7",
+    "APP10_B1",
+    "APP10_B2",
+    "APP10_B3",
+    "APP10_B4",
+    "APP10_B5",
+    "APP10_B6",
+    "APP10_B7",
+    "APP10_B8",
+    "APP10_B9",
+    "APP10_B10",
+    "APP10_B11",
+    "APP10_B12",
+    "APP10_B13",
+    "APP10_B14",
+    "APP11_1",
+    "APP11_2",
+    "APP11_3",
+    "APP11_4",
+    "APP11_5",
+    "APP11_6",
+    "APP11_7",
+    "APP11_8",
+    "APP12_4",
+    "APP12_5_1",
+    "APP12_5_2",
+    "APP12_6_1",
+    "APP12_6_2",
+    "APP12_6_3",
+    "APP12_7_1",
+    "APP12_7_2",
+    "APP12_7_3",
+    "APP12_8_1",
+    "APP12_8_2",
+    "APP12_9_1",
+    "APP12_9_2",
+    "APP12_10_1",
+    "APP12_11_1",
+    "APP12_11_2",
+    "APP12_11_3",
+    "APP12_11_4",
+    "APP12_12_1",
+    "APP12_13_1",
+    "APP12_13_2",
+    "APP12_14_1",
+    "APP12_14_2",
+    "APP12_14_3",
+    "APP12_14_4",
+    "APP12_15_1",
+    "APP12_15_2",
+    "APP12_15_3",
+    "APP12_16_1",
+    "APP12_16_2",
+    "APP12_17_1",
+    "APP12_18_1",
+    "APP12_19_1",
+    "APP12_19_2",
+    "APP12_20_1",
+    "APP12_20_2",
+    "APP12_21_1",
+    "APP12_21_2"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANDROID_OBFUSCATION_NOT_DETECTED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "S_12_3",
+      "APP4_2",
+      "APP11_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "S_12_3",
+      "APP12_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "S_12_3",
+      "APP12_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_HAS_FRAGILE_USER_DATA_NOT_SET": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "APP3_1",
+      "APP12_11_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "S_10_54",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_NOT_OBFUSCATED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_DEBUGGABLE_PROTECTION_MISSING": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_RESIGN_PROTECTION_MISSING": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_IMPORTANT/APK_SCREENSHOT_DISABLED": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_OVERLY_BROAD_PROGUARD_KEEP_RULES": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "S_10_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "S_10_54",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "APP3_1",
+      "APP12_11_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "S_10_17"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "S_10_23"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "APP4_2",
+      "APP5_B5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "S_12_3",
+      "APP12_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "S_10_54",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_DOWNLOAD_MANAGER": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "S_12_3",
+      "APP12_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "S_10_54",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANDROID_OBFUSCATION_DETECTED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "S_12_3",
+      "APP4_2",
+      "APP11_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_CHECK_ROOT": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "APP3_1",
+      "APP12_11_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_DEBUGGABLE_PROTECTION_PRESENT": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_RESIGN_PROTECTION_PRESENT": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "G_10_15"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "G_10_15"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "G_10_15",
+      "S_10_17",
+      "APP12_16_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/ROOT_DETECTION_MISSING": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "S_12_3",
+      "APP3_1",
+      "APP3_6"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/STATIC_ANTI_TAMPERING_NOT_DETECTED": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "APP3_2",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "APP3_1",
+      "APP3_2",
+      "APP5_E1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "G_10_15",
+      "APP12_14_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_IMPORTANT/PACKAGE_OBFUSCATED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "S_10_20"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "S_10_20"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "S_10_20"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "S_10_20"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "G_10_15",
+      "S_10_17",
+      "APP12_16_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/WEAK_ROOT_DETECTION": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "APP3_2",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "S_10_20",
+      "S_10_22",
+      "APP5_E1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "S_10_54",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "APP4_2",
+      "APP5_B5"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "APP3_1",
+      "APP5_B5"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "APP4_2",
+      "APP5_B5"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "APP3_1",
+      "APP5_B5"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "S_10_20"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/PORT_OPEN_LOCALHOST": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "S_10_20",
+      "S_10_22",
+      "APP5_E1"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/ROOT_DETECTION_PRESENT": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "G_10_15",
+      "APP12_14_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "S_12_3",
+      "APP3_1",
+      "APP3_6"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/STATIC_ANTI_TAMPERING_DETECTED": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "G_10_15"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "APP3_1",
+      "APP12_11_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_OBFUSCATION_NOT_DETECTED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ANTI_TAMPERING_NOT_DETECTED": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "S_10_17"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "S_12_3",
+      "APP12_11_4"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "S_10_54",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "APP3_1",
+      "APP12_11_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_OBFUSCATION_DETECTED": [
+      "S_12_3"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_DEBUG": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_TAMPERING_DETECTED": [
+      "S_12_3",
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "APP4_2",
+      "APP5_B1"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "APP4_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "S_12_3",
+      "APP12_11_4"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "S_12_3",
+      "APP12_11_4"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "S_10_10",
+      "APP4_2",
+      "APP12_11_3"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "APP4_2"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "S_10_52",
+      "APP5_B5",
+      "APP10_B9",
+      "APP10_B12"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "S_10_52",
+      "APP5_B5",
+      "APP10_B9",
+      "APP10_B12"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "S_12_5",
+      "APP5_A4"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "S_11_3",
+      "APP10_A2",
+      "APP12_8_1"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "S_11_8",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "S_12_5",
+      "APP5_A4"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "S_11_8",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "S_10_40"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "APP12_11_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "S_11_3",
+      "APP10_A2",
+      "APP12_8_1"
+    ],
+    "WEB_SERVICE/DNS/_POTENTIALLY/EXTERNAL_DNS_INTERACTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/NETWORK/_INFO/NETWORK_PORT_SCAN": [
+      "APP12_14_3"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "S_10_17",
+      "APP12_16_1"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "S_10_17",
+      "APP12_16_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "S_10_20",
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "S_10_17",
+      "APP12_16_1"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "APP3_1",
+      "APP3_2",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "S_10_52",
+      "APP5_B5",
+      "APP10_B9",
+      "APP10_B12"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "S_10_54",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "S_10_54",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "S_10_17",
+      "APP12_16_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "APP3_1",
+      "APP12_11_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "S_10_20",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "S_10_10",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "S_10_54",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "S_10_54",
+      "APP5_E1",
+      "APP12_11_3"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "APP3_1",
+      "APP5_B5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "APP3_1",
+      "APP3_2",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "APP5_E1",
+      "APP12_11_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "APP3_1",
+      "APP5_E1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "S_10_23",
+      "APP3_1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "S_10_54"
+    ]
+  }
+}

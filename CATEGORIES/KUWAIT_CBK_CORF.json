@@ -1,0 +1,1500 @@
+{
+  "key": "KUWAIT_CBK_CORF",
+  "controls": [
+    "CORF_4_1_1_1",
+    "CORF_4_1_1_2",
+    "CORF_4_1_1_3",
+    "CORF_4_1_1_4",
+    "CORF_4_1_1_5",
+    "CORF_4_1_2_1",
+    "CORF_4_1_2_2",
+    "CORF_4_1_2_3",
+    "CORF_4_1_2_4",
+    "CORF_4_1_2_5",
+    "CORF_4_1_3_1",
+    "CORF_4_1_3_2",
+    "CORF_4_1_3_3",
+    "CORF_4_1_3_4",
+    "CORF_4_1_3_5",
+    "CORF_4_1_3_6",
+    "CORF_4_1_3_7",
+    "CORF_4_1_4_1",
+    "CORF_4_1_4_2",
+    "CORF_4_1_4_3",
+    "CORF_4_1_4_4",
+    "CORF_4_1_4_5",
+    "CORF_4_1_4_6",
+    "CORF_4_1_4_7",
+    "CORF_4_1_4_8",
+    "CORF_4_1_5_1",
+    "CORF_4_1_5_2",
+    "CORF_4_1_5_3",
+    "CORF_4_1_6_1",
+    "CORF_4_1_6_2",
+    "CORF_4_1_6_3",
+    "CORF_4_1_6_4",
+    "CORF_4_1_6_5",
+    "CORF_4_1_6_6",
+    "CORF_4_1_6_7",
+    "CORF_4_2_1_1",
+    "CORF_4_2_1_2",
+    "CORF_4_2_1_3",
+    "CORF_4_2_1_4",
+    "CORF_4_2_1_5",
+    "CORF_4_2_2_1",
+    "CORF_4_2_2_2",
+    "CORF_4_2_2_3",
+    "CORF_4_2_2_4",
+    "CORF_4_2_2_5",
+    "CORF_4_2_2_6",
+    "CORF_4_2_3_1",
+    "CORF_4_2_3_2",
+    "CORF_4_2_3_3",
+    "CORF_4_2_3_4",
+    "CORF_4_2_4_1",
+    "CORF_4_2_4_2",
+    "CORF_4_2_4_3",
+    "CORF_4_2_5_1",
+    "CORF_4_2_5_2",
+    "CORF_4_3_1_1",
+    "CORF_4_3_1_2",
+    "CORF_4_3_1_3",
+    "CORF_4_3_1_4",
+    "CORF_4_4_1_1",
+    "CORF_4_4_2_1",
+    "CORF_4_4_2_2",
+    "CORF_4_4_2_3",
+    "CORF_4_4_3_1",
+    "CORF_4_4_3_2",
+    "CORF_4_4_4_1",
+    "CORF_4_4_4_2",
+    "CORF_4_5_1_1",
+    "CORF_4_5_1_2",
+    "CORF_4_5_1_3",
+    "CORF_4_5_1_4",
+    "CORF_4_5_1_5",
+    "CORF_4_5_2_1",
+    "CORF_4_5_2_2",
+    "CORF_4_5_2_3",
+    "CORF_4_5_2_4",
+    "CORF_4_5_2_5",
+    "CORF_4_5_2_6",
+    "CORF_4_5_2_7",
+    "CORF_4_5_2_8",
+    "CORF_4_5_2_9",
+    "CORF_4_5_2_10",
+    "CORF_4_5_3_1",
+    "CORF_4_5_3_2",
+    "CORF_4_5_3_3",
+    "CORF_4_5_3_4",
+    "CORF_4_5_3_5",
+    "CORF_4_5_3_6",
+    "CORF_4_5_3_7",
+    "CORF_4_5_3_8",
+    "CORF_4_5_3_9",
+    "CORF_4_5_3_10",
+    "CORF_5_1_1_1",
+    "CORF_5_1_1_2",
+    "CORF_5_1_2_1",
+    "CORF_5_1_3_1",
+    "CORF_5_2_1_1",
+    "CORF_5_2_1_2",
+    "CORF_5_2_1_3",
+    "CORF_5_2_1_4",
+    "CORF_5_2_1_5",
+    "CORF_5_2_2_1",
+    "CORF_5_2_2_2",
+    "CORF_5_2_2_3",
+    "CORF_5_2_2_4",
+    "CORF_5_2_2_5",
+    "CORF_5_2_2_6",
+    "CORF_5_2_3_1",
+    "CORF_5_2_3_2",
+    "CORF_5_2_3_3",
+    "CORF_5_2_4_1",
+    "CORF_5_2_4_2",
+    "CORF_5_2_4_3",
+    "CORF_5_2_4_4",
+    "CORF_5_2_4_5",
+    "CORF_5_2_4_6",
+    "CORF_5_2_5_1",
+    "CORF_5_2_5_2",
+    "CORF_5_3_1_1",
+    "CORF_5_3_1_2",
+    "CORF_5_3_1_3",
+    "CORF_5_3_1_4",
+    "CORF_5_3_1_5",
+    "CORF_5_3_2_1",
+    "CORF_5_3_2_2",
+    "CORF_5_3_2_3",
+    "CORF_5_3_2_4",
+    "CORF_5_3_2_5",
+    "CORF_5_3_2_6",
+    "CORF_5_3_2_7",
+    "CORF_5_3_2_8",
+    "CORF_5_3_3_1",
+    "CORF_5_3_3_2",
+    "CORF_5_3_3_3",
+    "CORF_5_3_3_4",
+    "CORF_5_4_1_1",
+    "CORF_5_4_1_2",
+    "CORF_5_4_1_3",
+    "CORF_5_4_1_4",
+    "CORF_5_4_1_5",
+    "CORF_5_4_1_6",
+    "CORF_5_4_1_7",
+    "CORF_5_4_1_8",
+    "CORF_5_4_1_9",
+    "CORF_5_4_1_10",
+    "CORF_5_4_1_11",
+    "CORF_5_4_1_12",
+    "CORF_5_4_1_13",
+    "CORF_5_4_1_14",
+    "CORF_5_4_1_15",
+    "CORF_5_4_1_16",
+    "CORF_5_4_1_17",
+    "CORF_5_4_1_18",
+    "CORF_5_4_1_19",
+    "CORF_5_4_2_1",
+    "CORF_5_4_2_2",
+    "CORF_5_4_2_3",
+    "CORF_5_4_2_4",
+    "CORF_5_4_2_5",
+    "CORF_5_4_2_6",
+    "CORF_5_4_2_7",
+    "CORF_5_5_1_1",
+    "CORF_5_5_1_2",
+    "CORF_5_5_1_3",
+    "CORF_5_5_2_1",
+    "CORF_5_5_2_2",
+    "CORF_5_5_2_3",
+    "CORF_5_5_2_4",
+    "CORF_5_6_1_1",
+    "CORF_5_6_1_2",
+    "CORF_5_6_1_3",
+    "CORF_5_6_1_4",
+    "CORF_5_6_1_5",
+    "CORF_5_6_1_6",
+    "CORF_5_6_1_7",
+    "CORF_5_6_1_8",
+    "CORF_5_6_1_9",
+    "CORF_5_6_1_10",
+    "CORF_5_6_1_11",
+    "CORF_5_6_1_12",
+    "CORF_5_6_1_13",
+    "CORF_5_6_1_14",
+    "CORF_5_6_1_15",
+    "CORF_5_6_1_16",
+    "CORF_5_6_1_17",
+    "CORF_5_6_2_1",
+    "CORF_5_6_2_2",
+    "CORF_5_6_2_3",
+    "CORF_5_6_2_4",
+    "CORF_5_6_2_5",
+    "CORF_5_6_2_6",
+    "CORF_5_6_2_7",
+    "CORF_5_6_2_8",
+    "CORF_5_6_2_9",
+    "CORF_5_6_2_10",
+    "CORF_5_6_2_11",
+    "CORF_5_6_3_1",
+    "CORF_5_6_3_2",
+    "CORF_5_6_3_3",
+    "CORF_5_6_3_4",
+    "CORF_5_6_3_5",
+    "CORF_5_6_3_6",
+    "CORF_5_6_3_7",
+    "CORF_5_7_1_1",
+    "CORF_5_7_1_2",
+    "CORF_5_7_1_3",
+    "CORF_5_7_1_4",
+    "CORF_5_7_1_5",
+    "CORF_5_7_1_6",
+    "CORF_5_8_1_1",
+    "CORF_5_8_1_2",
+    "CORF_5_8_1_3",
+    "CORF_5_8_1_4",
+    "CORF_5_8_1_5",
+    "CORF_5_8_1_6",
+    "CORF_5_8_1_7",
+    "CORF_5_8_1_8",
+    "CORF_5_8_1_9",
+    "CORF_5_8_1_10",
+    "CORF_5_8_1_11",
+    "CORF_5_8_2_1",
+    "CORF_5_8_2_2",
+    "CORF_5_8_2_3",
+    "CORF_5_8_2_4",
+    "CORF_5_8_3_1",
+    "CORF_5_8_3_2",
+    "CORF_5_8_3_3",
+    "CORF_5_8_3_4",
+    "CORF_5_8_3_5",
+    "CORF_5_8_3_6",
+    "CORF_5_8_3_7",
+    "CORF_5_8_3_8",
+    "CORF_5_8_3_9",
+    "CORF_5_8_3_10",
+    "CORF_5_8_3_11",
+    "CORF_5_8_3_12",
+    "CORF_5_9_1_1",
+    "CORF_5_9_1_2",
+    "CORF_5_9_1_3",
+    "CORF_5_9_1_4",
+    "CORF_5_9_1_5",
+    "CORF_5_9_1_6",
+    "CORF_5_9_1_7",
+    "CORF_5_9_1_8",
+    "CORF_5_9_1_9",
+    "CORF_5_10_1_1",
+    "CORF_5_10_1_2",
+    "CORF_5_10_1_3",
+    "CORF_5_10_1_4",
+    "CORF_5_10_1_5",
+    "CORF_5_10_1_6",
+    "CORF_5_11_1_1",
+    "CORF_5_11_1_2",
+    "CORF_5_11_1_3",
+    "CORF_5_11_1_4",
+    "CORF_5_11_1_5",
+    "CORF_5_11_1_6",
+    "CORF_5_11_2_1",
+    "CORF_5_11_2_2",
+    "CORF_5_11_2_3",
+    "CORF_5_11_2_4",
+    "CORF_5_11_2_5",
+    "CORF_5_11_2_6",
+    "CORF_5_11_2_7",
+    "CORF_5_12_1_1",
+    "CORF_5_12_1_2",
+    "CORF_5_12_1_3",
+    "CORF_5_12_1_4",
+    "CORF_5_12_1_5",
+    "CORF_5_12_1_6",
+    "CORF_5_12_2_1",
+    "CORF_5_12_2_2",
+    "CORF_5_12_2_3",
+    "CORF_5_12_2_4",
+    "CORF_5_12_3_1",
+    "CORF_5_12_3_2",
+    "CORF_5_12_3_3",
+    "CORF_5_12_3_4",
+    "CORF_5_12_3_5",
+    "CORF_5_12_4_1",
+    "CORF_5_12_4_2",
+    "CORF_5_12_4_3",
+    "CORF_5_12_4_4",
+    "CORF_5_12_4_5",
+    "CORF_5_12_4_6",
+    "CORF_5_12_4_7",
+    "CORF_5_12_4_8",
+    "CORF_5_12_4_9",
+    "CORF_5_12_4_10",
+    "CORF_5_13_1_1",
+    "CORF_5_13_1_2",
+    "CORF_5_13_1_3",
+    "CORF_5_13_1_4",
+    "CORF_5_13_1_5",
+    "CORF_5_13_1_6",
+    "CORF_5_13_1_7",
+    "CORF_5_13_1_8",
+    "CORF_5_13_2_1",
+    "CORF_5_13_2_2",
+    "CORF_5_13_2_3",
+    "CORF_5_13_2_4",
+    "CORF_5_13_2_5",
+    "CORF_5_13_2_6",
+    "CORF_5_13_2_7",
+    "CORF_5_13_2_8",
+    "CORF_5_13_2_9",
+    "CORF_5_13_2_10",
+    "CORF_5_13_2_11",
+    "CORF_5_14_1_1",
+    "CORF_5_14_1_2",
+    "CORF_5_14_1_3",
+    "CORF_5_14_1_4",
+    "CORF_5_14_1_5",
+    "CORF_5_14_1_6",
+    "CORF_5_14_1_7",
+    "CORF_5_14_1_8",
+    "CORF_5_14_1_9",
+    "CORF_5_14_1_10",
+    "CORF_5_14_1_11",
+    "CORF_5_14_1_12",
+    "CORF_5_14_2_1",
+    "CORF_5_14_2_2",
+    "CORF_5_14_2_3",
+    "CORF_5_14_2_4",
+    "CORF_5_15_1_1",
+    "CORF_5_15_1_2",
+    "CORF_5_15_1_3",
+    "CORF_5_15_1_4",
+    "CORF_5_15_2_1",
+    "CORF_5_15_2_2",
+    "CORF_5_15_2_3",
+    "CORF_5_15_2_4",
+    "CORF_5_15_2_5",
+    "CORF_5_16_1_1",
+    "CORF_5_16_1_2",
+    "CORF_5_16_1_3",
+    "CORF_5_16_1_4",
+    "CORF_5_16_1_5",
+    "CORF_5_16_1_6",
+    "CORF_5_16_1_7",
+    "CORF_6_1_1_1",
+    "CORF_6_1_1_2",
+    "CORF_6_1_1_3",
+    "CORF_6_1_1_4",
+    "CORF_6_1_1_5",
+    "CORF_6_1_1_6",
+    "CORF_6_1_1_7",
+    "CORF_6_1_1_8",
+    "CORF_6_1_1_9",
+    "CORF_6_1_1_10",
+    "CORF_6_1_1_11",
+    "CORF_6_1_1_12",
+    "CORF_6_2_1_1",
+    "CORF_6_2_1_2",
+    "CORF_6_2_1_3",
+    "CORF_6_2_1_4",
+    "CORF_6_2_1_5",
+    "CORF_7_1_1_1",
+    "CORF_7_1_1_2",
+    "CORF_7_1_1_3",
+    "CORF_7_1_1_4",
+    "CORF_7_1_1_5",
+    "CORF_7_1_1_6",
+    "CORF_7_1_1_7",
+    "CORF_7_1_2_1",
+    "CORF_7_1_2_2",
+    "CORF_7_1_2_3",
+    "CORF_7_1_2_4",
+    "CORF_7_1_2_5",
+    "CORF_7_1_3_1",
+    "CORF_7_1_3_2",
+    "CORF_7_1_3_3",
+    "CORF_7_1_3_4",
+    "CORF_7_1_3_5",
+    "CORF_7_1_4_1",
+    "CORF_7_1_4_2",
+    "CORF_7_1_4_3",
+    "CORF_7_1_4_4",
+    "CORF_7_1_4_5",
+    "CORF_7_1_4_6",
+    "CORF_7_2_1_1",
+    "CORF_7_2_1_2",
+    "CORF_7_2_1_3",
+    "CORF_7_2_1_4",
+    "CORF_7_2_2_1",
+    "CORF_7_2_2_2",
+    "CORF_7_2_3_1",
+    "CORF_7_2_3_2",
+    "CORF_7_2_3_3",
+    "CORF_7_2_3_4",
+    "CORF_7_2_4_1",
+    "CORF_8_1_1_1",
+    "CORF_8_1_1_2",
+    "CORF_8_1_1_3",
+    "CORF_8_1_2_1",
+    "CORF_8_1_2_2",
+    "CORF_8_1_2_3",
+    "CORF_8_1_2_4",
+    "CORF_8_1_2_5",
+    "CORF_8_1_2_6",
+    "CORF_8_1_2_7",
+    "CORF_8_1_2_8",
+    "CORF_8_1_2_9",
+    "CORF_8_1_2_10",
+    "CORF_8_1_2_11",
+    "CORF_8_1_3_1",
+    "CORF_8_1_3_2",
+    "CORF_8_1_3_3",
+    "CORF_8_1_3_4",
+    "CORF_8_1_3_5",
+    "CORF_8_1_3_6",
+    "CORF_8_1_4_1",
+    "CORF_8_1_4_2",
+    "CORF_8_1_4_3",
+    "CORF_8_1_4_4",
+    "CORF_8_1_4_5",
+    "CORF_8_1_4_6",
+    "CORF_8_1_4_7",
+    "CORF_8_1_4_8",
+    "CORF_8_2_1_1",
+    "CORF_8_2_1_2",
+    "CORF_8_2_1_3",
+    "CORF_8_2_1_4",
+    "CORF_8_2_1_5",
+    "CORF_8_2_2_1",
+    "CORF_8_2_2_2",
+    "CORF_8_2_2_3",
+    "CORF_8_2_2_4",
+    "CORF_8_2_2_5",
+    "CORF_8_2_2_6",
+    "CORF_8_2_2_7",
+    "CORF_8_3_1_1",
+    "CORF_8_3_1_2",
+    "CORF_8_3_1_3",
+    "CORF_8_3_1_4",
+    "CORF_8_3_1_5",
+    "CORF_8_3_1_6",
+    "CORF_8_3_1_7",
+    "CORF_8_3_1_8",
+    "CORF_8_3_1_9",
+    "CORF_8_3_1_10",
+    "CORF_8_3_1_11",
+    "CORF_8_3_1_12",
+    "CORF_8_3_1_13",
+    "CORF_8_3_1_14",
+    "CORF_8_3_1_15",
+    "CORF_8_3_2_1",
+    "CORF_8_3_2_2",
+    "CORF_8_3_2_3",
+    "CORF_8_3_2_4",
+    "CORF_8_3_2_5",
+    "CORF_8_3_2_6",
+    "CORF_8_3_2_7",
+    "CORF_8_3_2_8",
+    "CORF_8_3_2_9",
+    "CORF_8_3_3_1",
+    "CORF_8_3_3_2",
+    "CORF_8_3_3_3",
+    "CORF_8_3_3_4",
+    "CORF_8_3_3_5",
+    "CORF_8_3_3_6",
+    "CORF_8_4_1_1",
+    "CORF_8_4_1_2",
+    "CORF_8_4_1_3",
+    "CORF_8_4_1_4",
+    "CORF_8_5_1_1",
+    "CORF_8_5_1_2",
+    "CORF_8_5_1_3",
+    "CORF_8_5_2_1",
+    "CORF_8_5_2_2",
+    "CORF_8_5_2_3",
+    "CORF_8_6_1_1",
+    "CORF_8_6_1_2",
+    "CORF_8_6_1_3",
+    "CORF_9_1_1_1",
+    "CORF_9_1_1_2",
+    "CORF_9_1_1_3",
+    "CORF_9_1_1_4",
+    "CORF_9_1_1_5",
+    "CORF_9_1_1_6",
+    "CORF_9_1_2_1",
+    "CORF_9_1_2_2",
+    "CORF_9_1_2_3",
+    "CORF_9_1_3_1",
+    "CORF_9_1_3_2",
+    "CORF_9_1_3_3",
+    "CORF_9_1_3_4",
+    "CORF_9_1_3_5",
+    "CORF_9_1_4_1",
+    "CORF_9_1_4_2",
+    "CORF_9_1_4_3",
+    "CORF_9_1_4_4",
+    "CORF_9_1_4_5",
+    "CORF_9_1_4_6",
+    "CORF_9_1_4_7",
+    "CORF_9_1_4_8",
+    "CORF_9_1_4_9",
+    "CORF_9_1_4_10",
+    "CORF_9_2_1_1",
+    "CORF_9_2_1_2",
+    "CORF_9_2_1_3",
+    "CORF_9_2_1_4",
+    "CORF_9_2_1_5",
+    "CORF_9_2_1_6",
+    "CORF_9_2_2_1",
+    "CORF_9_2_2_2",
+    "CORF_9_2_2_3",
+    "CORF_9_2_2_4",
+    "CORF_9_2_2_5",
+    "CORF_9_2_2_6",
+    "CORF_9_2_2_7",
+    "CORF_9_2_2_8",
+    "CORF_9_2_3_1",
+    "CORF_9_2_3_2",
+    "CORF_9_2_3_3",
+    "CORF_9_2_3_4"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "CORF_5_3_1_3",
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "CORF_5_3_1_3",
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_HAS_FRAGILE_USER_DATA_NOT_SET": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "CORF_5_3_1_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_DEBUGGABLE_PROTECTION_MISSING": [
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_RESIGN_PROTECTION_MISSING": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "CORF_5_11_1_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "CORF_5_8_1_8",
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "CORF_5_3_2_5",
+      "CORF_5_8_3_6",
+      "CORF_5_11_1_3",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "CORF_5_3_1_3",
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "CORF_5_3_1_3",
+      "CORF_5_7_1_4",
+      "CORF_5_9_1_2",
+      "CORF_5_11_1_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "CORF_5_3_1_3",
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "CORF_5_8_1_7",
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "CORF_5_3_1_3",
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_CHECK_ROOT": [
+      "CORF_8_1_3_3",
+      "CORF_8_3_1_7",
+      "CORF_8_3_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "CORF_5_3_1_3",
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_DEBUGGABLE_PROTECTION_PRESENT": [
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_RESIGN_PROTECTION_PRESENT": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "CORF_6_2_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "CORF_6_2_1_3",
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "CORF_5_3_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/ROOT_DETECTION_MISSING": [
+      "CORF_8_1_3_3",
+      "CORF_8_3_1_7",
+      "CORF_8_3_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/STATIC_ANTI_TAMPERING_NOT_DETECTED": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "CORF_5_6_1_10",
+      "CORF_8_3_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "CORF_5_7_1_2",
+      "CORF_5_8_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "CORF_5_7_1_2",
+      "CORF_5_7_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "CORF_5_7_1_2",
+      "CORF_5_7_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "CORF_5_7_1_2",
+      "CORF_5_7_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "CORF_5_7_1_2",
+      "CORF_5_7_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "CORF_5_3_1_3",
+      "CORF_5_13_2_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/WEAK_ROOT_DETECTION": [
+      "CORF_8_1_3_3",
+      "CORF_8_3_1_7",
+      "CORF_8_3_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "CORF_5_6_1_10",
+      "CORF_8_3_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "CORF_5_6_1_9",
+      "CORF_5_7_1_2",
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "CORF_5_6_1_9",
+      "CORF_5_6_3_7",
+      "CORF_5_11_1_3",
+      "CORF_8_1_3_2",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "CORF_5_6_1_9",
+      "CORF_5_7_1_4",
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "CORF_5_6_1_9",
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "CORF_5_11_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_3",
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "CORF_5_7_1_2",
+      "CORF_5_7_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/PORT_OPEN_LOCALHOST": [
+      "CORF_5_3_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "CORF_5_6_1_9",
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/ROOT_DETECTION_PRESENT": [
+      "CORF_8_1_3_3",
+      "CORF_8_3_1_7",
+      "CORF_8_3_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/STATIC_ANTI_TAMPERING_DETECTED": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "CORF_6_2_1_3"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ANTI_TAMPERING_NOT_DETECTED": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "CORF_5_3_1_3",
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "CORF_5_3_2_5",
+      "CORF_5_8_3_6",
+      "CORF_5_11_1_3",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_DEBUG": [
+      "CORF_8_1_3_3"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_TAMPERING_DETECTED": [
+      "CORF_8_1_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "CORF_5_11_1_3",
+      "CORF_8_3_1_8"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "CORF_5_8_1_9"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "CORF_5_3_1_3",
+      "CORF_5_9_1_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "CORF_5_8_1_7"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_1_7"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "CORF_5_6_1_4",
+      "CORF_5_11_1_3",
+      "CORF_7_2_4_1"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "CORF_5_6_1_4",
+      "CORF_5_11_1_3",
+      "CORF_7_2_4_1"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "CORF_5_5_2_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "CORF_5_13_1_6",
+      "CORF_5_16_1_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "CORF_5_5_1_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "CORF_5_5_2_1",
+      "CORF_5_5_2_3"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "CORF_5_13_1_6",
+      "CORF_5_16_1_3"
+    ],
+    "WEB_SERVICE/NETWORK/_INFO/NETWORK_PORT_SCAN": [
+      "CORF_5_13_1_6"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_5_13_2_2",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_7_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_7_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_7_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "CORF_5_3_1_3",
+      "CORF_5_7_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_5_13_2_2",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "CORF_5_3_1_3",
+      "CORF_5_7_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_5_13_2_2",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_5_13_2_2",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "CORF_5_3_3_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "CORF_5_6_1_4",
+      "CORF_5_11_1_3",
+      "CORF_7_2_4_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "CORF_5_6_1_4",
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "CORF_5_6_1_4",
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_5_13_2_2",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_2_3",
+      "CORF_5_8_3_11",
+      "CORF_5_9_1_2",
+      "CORF_8_1_4_3"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "CORF_5_6_3_2",
+      "CORF_5_8_3_5",
+      "CORF_8_1_3_1"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_2_3",
+      "CORF_5_8_3_11",
+      "CORF_8_1_4_3"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "CORF_5_8_3_1"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_2_3",
+      "CORF_5_8_3_1"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_2_3",
+      "CORF_5_8_3_11",
+      "CORF_5_9_1_2",
+      "CORF_8_1_4_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "CORF_5_3_2_5",
+      "CORF_5_8_3_6",
+      "CORF_5_11_1_3",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "CORF_5_6_1_4",
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "CORF_5_6_1_4",
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "CORF_5_6_1_9",
+      "CORF_8_1_3_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "CORF_5_8_1_7",
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "CORF_5_6_3_2",
+      "CORF_5_8_3_5",
+      "CORF_8_1_3_1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_2_3",
+      "CORF_5_8_3_11",
+      "CORF_5_9_1_2",
+      "CORF_8_1_4_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "CORF_5_8_3_1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "CORF_5_8_3_1",
+      "CORF_5_8_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "CORF_5_3_1_3",
+      "CORF_5_8_2_3",
+      "CORF_5_8_3_11",
+      "CORF_8_1_4_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "CORF_5_3_1_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "CORF_5_3_3_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "CORF_5_8_3_6",
+      "CORF_8_1_4_5",
+      "CORF_8_1_4_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "CORF_5_6_1_7"
+    ]
+  }
+}

@@ -1,0 +1,1200 @@
+{
+  "key": "NCA_ECC_2_2024",
+  "controls": [
+    "ECC_1_1_1",
+    "ECC_1_1_2",
+    "ECC_1_1_3",
+    "ECC_1_2_1",
+    "ECC_1_2_2",
+    "ECC_1_2_3",
+    "ECC_1_3_1",
+    "ECC_1_3_2",
+    "ECC_1_3_3",
+    "ECC_1_3_4",
+    "ECC_1_4_1",
+    "ECC_1_4_2",
+    "ECC_1_5_1",
+    "ECC_1_5_2",
+    "ECC_1_5_3",
+    "ECC_1_5_3_1",
+    "ECC_1_5_3_2",
+    "ECC_1_5_3_3",
+    "ECC_1_5_3_4",
+    "ECC_1_5_4",
+    "ECC_1_6_1",
+    "ECC_1_6_2",
+    "ECC_1_6_2_1",
+    "ECC_1_6_2_2",
+    "ECC_1_6_3",
+    "ECC_1_6_3_1",
+    "ECC_1_6_3_2",
+    "ECC_1_6_3_3",
+    "ECC_1_6_3_4",
+    "ECC_1_6_3_5",
+    "ECC_1_6_4",
+    "ECC_1_7_1",
+    "ECC_1_8_1",
+    "ECC_1_8_2",
+    "ECC_1_8_3",
+    "ECC_1_9_1",
+    "ECC_1_9_2",
+    "ECC_1_9_3",
+    "ECC_1_9_3_1",
+    "ECC_1_9_3_2",
+    "ECC_1_9_4",
+    "ECC_1_9_4_1",
+    "ECC_1_9_4_2",
+    "ECC_1_9_5",
+    "ECC_1_9_6",
+    "ECC_1_10_1",
+    "ECC_1_10_2",
+    "ECC_1_10_3",
+    "ECC_1_10_3_1",
+    "ECC_1_10_3_2",
+    "ECC_1_10_3_3",
+    "ECC_1_10_3_4",
+    "ECC_1_10_4",
+    "ECC_1_10_4_1",
+    "ECC_1_10_4_2",
+    "ECC_1_10_4_3",
+    "ECC_1_10_5",
+    "ECC_2_1_1",
+    "ECC_2_1_2",
+    "ECC_2_1_3",
+    "ECC_2_1_4",
+    "ECC_2_1_5",
+    "ECC_2_1_6",
+    "ECC_2_2_1",
+    "ECC_2_2_2",
+    "ECC_2_2_3",
+    "ECC_2_2_3_1",
+    "ECC_2_2_3_2",
+    "ECC_2_2_3_3",
+    "ECC_2_2_3_4",
+    "ECC_2_2_3_5",
+    "ECC_2_2_4",
+    "ECC_2_3_1",
+    "ECC_2_3_2",
+    "ECC_2_3_3",
+    "ECC_2_3_3_1",
+    "ECC_2_3_3_2",
+    "ECC_2_3_3_3",
+    "ECC_2_3_3_4",
+    "ECC_2_3_4",
+    "ECC_2_4_1",
+    "ECC_2_4_2",
+    "ECC_2_4_3",
+    "ECC_2_4_3_1",
+    "ECC_2_4_3_2",
+    "ECC_2_4_3_3",
+    "ECC_2_4_3_4",
+    "ECC_2_4_3_5",
+    "ECC_2_4_4",
+    "ECC_2_5_1",
+    "ECC_2_5_2",
+    "ECC_2_5_3",
+    "ECC_2_5_3_1",
+    "ECC_2_5_3_2",
+    "ECC_2_5_3_3",
+    "ECC_2_5_3_4",
+    "ECC_2_5_3_5",
+    "ECC_2_5_3_6",
+    "ECC_2_5_3_7",
+    "ECC_2_5_3_8",
+    "ECC_2_5_3_9",
+    "ECC_2_5_4",
+    "ECC_2_6_1",
+    "ECC_2_6_2",
+    "ECC_2_6_3",
+    "ECC_2_6_3_1",
+    "ECC_2_6_3_2",
+    "ECC_2_6_3_3",
+    "ECC_2_6_3_4",
+    "ECC_2_6_4",
+    "ECC_2_7_1",
+    "ECC_2_7_2",
+    "ECC_2_7_3",
+    "ECC_2_8_1",
+    "ECC_2_8_2",
+    "ECC_2_8_3",
+    "ECC_2_8_3_1",
+    "ECC_2_8_3_2",
+    "ECC_2_8_3_3",
+    "ECC_2_8_4",
+    "ECC_2_9_1",
+    "ECC_2_9_2",
+    "ECC_2_9_3",
+    "ECC_2_9_3_1",
+    "ECC_2_9_3_2",
+    "ECC_2_9_3_3",
+    "ECC_2_9_4",
+    "ECC_2_10_1",
+    "ECC_2_10_2",
+    "ECC_2_10_3",
+    "ECC_2_10_3_1",
+    "ECC_2_10_3_2",
+    "ECC_2_10_3_3",
+    "ECC_2_10_3_4",
+    "ECC_2_10_3_5",
+    "ECC_2_10_4",
+    "ECC_2_11_1",
+    "ECC_2_11_2",
+    "ECC_2_11_3",
+    "ECC_2_11_3_1",
+    "ECC_2_11_3_2",
+    "ECC_2_11_4",
+    "ECC_2_12_1",
+    "ECC_2_12_2",
+    "ECC_2_12_3",
+    "ECC_2_12_3_1",
+    "ECC_2_12_3_2",
+    "ECC_2_12_3_3",
+    "ECC_2_12_3_4",
+    "ECC_2_12_3_5",
+    "ECC_2_12_4",
+    "ECC_2_13_1",
+    "ECC_2_13_2",
+    "ECC_2_13_3",
+    "ECC_2_13_3_1",
+    "ECC_2_13_3_2",
+    "ECC_2_13_3_3",
+    "ECC_2_13_3_4",
+    "ECC_2_13_3_5",
+    "ECC_2_13_4",
+    "ECC_2_14_1",
+    "ECC_2_14_2",
+    "ECC_2_14_3",
+    "ECC_2_14_3_1",
+    "ECC_2_14_3_2",
+    "ECC_2_14_3_3",
+    "ECC_2_14_3_4",
+    "ECC_2_14_3_5",
+    "ECC_2_14_4",
+    "ECC_2_15_1",
+    "ECC_2_15_2",
+    "ECC_2_15_3",
+    "ECC_2_15_3_1",
+    "ECC_2_15_3_2",
+    "ECC_2_15_3_3",
+    "ECC_2_15_3_4",
+    "ECC_2_15_3_5",
+    "ECC_2_15_4",
+    "ECC_3_1_1",
+    "ECC_3_1_2",
+    "ECC_3_1_3",
+    "ECC_3_1_3_1",
+    "ECC_3_1_3_2",
+    "ECC_3_1_3_3",
+    "ECC_3_1_4",
+    "ECC_4_1_1",
+    "ECC_4_1_2",
+    "ECC_4_1_2_1",
+    "ECC_4_1_2_2",
+    "ECC_4_1_2_3",
+    "ECC_4_1_3",
+    "ECC_4_1_3_1",
+    "ECC_4_1_3_2",
+    "ECC_4_1_4",
+    "ECC_4_2_1",
+    "ECC_4_2_2",
+    "ECC_4_2_3",
+    "ECC_4_2_3_1",
+    "ECC_4_2_3_2",
+    "ECC_4_2_4"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4",
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/REDIS_LIBRARY": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/SOURCE_TO_SINK": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_2",
+      "ECC_2_3_3",
+      "ECC_2_3_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_8_3",
+      "ECC_2_8_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_REPUTATION": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_3",
+      "ECC_2_10_3",
+      "ECC_2_10_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "ECC_2_7_2",
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "ECC_2_7_2",
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "ECC_2_7_2",
+      "ECC_2_8_3",
+      "ECC_2_8_3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_REPUTATION": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_1"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "ECC_2_7_2",
+      "ECC_2_8_3",
+      "ECC_2_8_3_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_7_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "ECC_2_7_2",
+      "ECC_4_2_2"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "ECC_2_7_2",
+      "ECC_4_2_2"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "ECC_2_4_3",
+      "ECC_2_4_3_5"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "ECC_2_1_2",
+      "ECC_2_5_3",
+      "ECC_2_5_3_7"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "ECC_2_5_3",
+      "ECC_2_5_3_7"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "ECC_2_4_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "ECC_2_5_3",
+      "ECC_2_5_3_7"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "ECC_2_5_3",
+      "ECC_2_5_3_7"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "ECC_2_5_3",
+      "ECC_2_5_3_7"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "ECC_2_4_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "ECC_2_1_2",
+      "ECC_2_5_3",
+      "ECC_2_5_3_7"
+    ],
+    "WEB_SERVICE/DNS/_POTENTIALLY/EXTERNAL_DNS_INTERACTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3",
+      "ECC_2_15_3",
+      "ECC_2_15_3_3"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_3",
+      "ECC_2_8_3",
+      "ECC_2_8_3_3",
+      "ECC_2_10_3",
+      "ECC_2_10_3_4"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3",
+      "ECC_2_15_3",
+      "ECC_2_15_3_3"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_2",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_2",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3",
+      "ECC_2_15_3",
+      "ECC_2_15_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_3",
+      "ECC_2_10_3",
+      "ECC_2_10_3_4"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_2"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_2"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_3",
+      "ECC_2_10_3",
+      "ECC_2_10_3_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2",
+      "ECC_2_15_3",
+      "ECC_2_15_3_5"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3",
+      "ECC_2_15_2",
+      "ECC_2_15_3",
+      "ECC_2_15_3_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3",
+      "ECC_2_15_2",
+      "ECC_2_15_3",
+      "ECC_2_15_3_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "ECC_2_7_2",
+      "ECC_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_2_3",
+      "ECC_2_2_3_3",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_2_3",
+      "ECC_2_2_3_3",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "ECC_2_3_3",
+      "ECC_2_3_3_3",
+      "ECC_2_10_3",
+      "ECC_2_10_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "ECC_2_15_2",
+      "ECC_2_15_3",
+      "ECC_2_15_3_5"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "ECC_2_15_2",
+      "ECC_2_15_3",
+      "ECC_2_15_3_5"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3",
+      "ECC_2_15_3",
+      "ECC_2_15_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_1",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_2_3",
+      "ECC_2_2_3_3",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_2_3",
+      "ECC_2_2_3_3",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "ECC_2_7_2",
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "ECC_2_15_3",
+      "ECC_2_15_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_4",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "ECC_2_15_2",
+      "ECC_2_15_3",
+      "ECC_2_15_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_1",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3",
+      "ECC_2_15_2",
+      "ECC_2_15_3",
+      "ECC_2_15_3_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "ECC_1_6_3",
+      "ECC_1_6_3_5",
+      "ECC_2_15_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "ECC_2_8_3",
+      "ECC_2_8_3_3"
+    ]
+  }
+}

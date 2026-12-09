@@ -1,0 +1,1156 @@
+{
+  "key": "SINGAPORE_HEALTH_CYBER",
+  "controls": [
+    "HIA_S65",
+    "HIA_S66_1_A",
+    "HIA_S66_1_B",
+    "HIA_S66_1_C",
+    "HIA_S66_3",
+    "HIA_S66_4",
+    "HIA_S66_5",
+    "HIA_S67_1_A",
+    "HIA_S67_1_B",
+    "HIA_S67_2",
+    "HIA_S68_1_A",
+    "HIA_S68_1_B",
+    "HIA_S68_1_C",
+    "HIA_S68_2",
+    "HIA_S68_3",
+    "HIA_S69_1",
+    "HIA_S69_4",
+    "HIA_S69_6",
+    "HIA_S70_1_A",
+    "HIA_S70_1_B",
+    "HIA_S71",
+    "HIA_S74_1",
+    "HIA_S74_2",
+    "HIA_S75",
+    "HIA_S78_1",
+    "HIA_S78_2",
+    "HIA_S79",
+    "HIA_S80",
+    "HIA_S81",
+    "HIA_S84_2",
+    "CSDS_A_1",
+    "CSDS_A_2",
+    "CSDS_A_3",
+    "CSDS_A_4",
+    "CSDS_A_5",
+    "CSDS_A_6",
+    "CSDS_A_7",
+    "CSDS_A_8",
+    "CSDS_A_9",
+    "CSDS_A_10",
+    "CSDS_A_11",
+    "CSDS_A_12",
+    "CSDS_A_13",
+    "CSDS_A_14",
+    "CSDS_A_15",
+    "CSDS_A_16",
+    "CSDS_A_17",
+    "CSDS_A_18",
+    "CSDS_B_1",
+    "CSDS_B_2",
+    "CSDS_B_3",
+    "CSDS_B_4",
+    "CSDS_B_5",
+    "CSDS_B_6",
+    "CSDS_B_7",
+    "CSDS_B_8",
+    "CSDS_B_9",
+    "CSDS_B_10",
+    "CSDS_C_1",
+    "CSDS_C_2",
+    "CSDS_C_3",
+    "CSDS_C_4",
+    "CSDS_C_5",
+    "CSDS_C_6",
+    "CSDS_C_7",
+    "CSDS_C_8",
+    "CSDS_C_9",
+    "CSDS_C_10",
+    "CSDS_C_11",
+    "CSDS_C_12",
+    "CSDS_C_13",
+    "CSDS_C_14",
+    "CE_A_1_4_A",
+    "CE_A_1_4_B",
+    "CE_A_1_4_C",
+    "CE_A_1_4_D",
+    "CE_A_1_4_E",
+    "CE_A_2_4_A",
+    "CE_A_2_4_B",
+    "CE_A_2_4_C",
+    "CE_A_2_4_D",
+    "CE_A_2_4_E",
+    "CE_A_2_4_F",
+    "CE_A_2_4_G",
+    "CE_A_2_4_H",
+    "CE_A_2_4_I",
+    "CE_A_2_4_J",
+    "CE_A_2_4_K",
+    "CE_A_2_4_L",
+    "CE_A_3_4_A",
+    "CE_A_3_4_B",
+    "CE_A_3_4_C",
+    "CE_A_3_4_D",
+    "CE_A_3_4_E",
+    "CE_A_4_4_A",
+    "CE_A_4_4_B",
+    "CE_A_4_4_C",
+    "CE_A_4_4_D",
+    "CE_A_4_4_E",
+    "CE_A_4_4_F",
+    "CE_A_4_4_G",
+    "CE_A_4_4_H",
+    "CE_A_4_4_I",
+    "CE_A_4_4_J",
+    "CE_A_5_4_A",
+    "CE_A_5_4_B",
+    "CE_A_5_4_C",
+    "CE_A_5_4_D",
+    "CE_A_5_4_E",
+    "CE_A_5_4_F",
+    "CE_A_5_4_G",
+    "CE_A_5_4_H",
+    "CE_A_5_4_I",
+    "CE_A_5_4_J",
+    "CE_A_5_4_K",
+    "CE_A_5_4_L",
+    "CE_A_5_4_M",
+    "CE_A_5_4_N",
+    "CE_A_5_4_O",
+    "CE_A_5_4_P",
+    "CE_A_6_4_A",
+    "CE_A_6_4_B",
+    "CE_A_6_4_C",
+    "CE_A_6_4_D",
+    "CE_A_6_4_E",
+    "CE_A_6_4_F",
+    "CE_A_6_4_G",
+    "CE_A_6_4_H",
+    "CE_A_6_4_I",
+    "CE_A_6_4_J",
+    "CE_A_7_4_A",
+    "CE_A_7_4_B",
+    "CE_A_7_4_C",
+    "CE_A_7_4_D",
+    "CE_A_8_4_A",
+    "CE_A_8_4_B",
+    "CE_A_8_4_C",
+    "CE_A_8_4_D",
+    "CE_A_8_4_E",
+    "CE_A_8_4_F",
+    "CE_A_8_4_G",
+    "CE_A_8_4_H",
+    "CE_A_8_4_I",
+    "CE_A_9_4_A",
+    "CE_A_9_4_B",
+    "CE_A_9_4_C",
+    "CE_A_9_4_D",
+    "CE_HIMS_A_2_4_A",
+    "CE_HIMS_A_2_4_G",
+    "CE_HIMS_A_3_4_C",
+    "CE_HIMS_A_3_4_D",
+    "CE_HIMS_A_4_4_E",
+    "CE_HIMS_A_5_4_D",
+    "CE_HIMS_A_5_4_J",
+    "CE_HIMS_A_5_4_O",
+    "CE_HIMS_A_6_4_A",
+    "CE_HIMS_A_6_4_G",
+    "CE_HIMS_A_7_4_A",
+    "CE_HIMS_A_8_4_A",
+    "CE_HIMS_A_8_4_F",
+    "CE_HIMS_A_8_4_G",
+    "CE_HIMS_A_8_4_I",
+    "CE_HIMS_A_9_4_A"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "CE_A_6_4_J"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "CSDS_B_7"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "CE_HIMS_A_2_4_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "CE_A_6_4_J"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_CHECK_ROOT": [
+      "CE_A_6_4_J"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "HIA_S68_1_C",
+      "CSDS_A_15",
+      "CE_A_2_4_H",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "HIA_S68_1_C",
+      "CSDS_A_15",
+      "CE_A_2_4_H",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "CSDS_A_17",
+      "CE_A_2_4_F",
+      "CE_HIMS_A_2_4_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/ROOT_DETECTION_MISSING": [
+      "CE_A_6_4_J"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "HIA_S68_1_C",
+      "CSDS_A_15",
+      "CE_A_2_4_H"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CSDS_A_1",
+      "CE_A_7_4_A",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "HIA_S68_1_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/WEAK_ROOT_DETECTION": [
+      "CE_A_6_4_J"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/ROOT_DETECTION_PRESENT": [
+      "CE_A_6_4_J"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "CSDS_A_15",
+      "CE_A_2_4_H"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "HIA_S68_1_C",
+      "CSDS_A_15",
+      "CE_A_2_4_H",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "CE_A_3_4_C"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_C",
+      "CSDS_C_5",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_C",
+      "CSDS_C_5",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "CE_A_4_4_D"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "HIA_S68_1_C",
+      "CSDS_A_16",
+      "CE_A_2_4_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "HIA_S68_1_C",
+      "CSDS_A_16",
+      "CE_A_2_4_A"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CSDS_A_1",
+      "CE_A_7_4_A",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "HIA_S68_1_A",
+      "CE_HIMS_A_2_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_B",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CSDS_A_1",
+      "CE_A_7_4_A",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "CE_HIMS_A_2_4_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "CSDS_A_12",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "CSDS_A_12",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_C",
+      "CSDS_C_5",
+      "CE_A_6_4_A",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_C",
+      "CSDS_A_7",
+      "CSDS_B_10",
+      "CE_A_5_4_D",
+      "CE_HIMS_A_5_4_D",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_C",
+      "CSDS_A_7",
+      "CSDS_B_10",
+      "CE_A_5_4_D",
+      "CE_HIMS_A_5_4_D",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CSDS_A_1",
+      "CE_A_7_4_A",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_A",
+      "HIA_S68_1_C",
+      "CE_HIMS_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "HIA_S68_1_C",
+      "CSDS_A_8",
+      "CE_A_5_4_M"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "HIA_S68_1_C"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "HIA_S66_1_B",
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "HIA_S66_1_B",
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "HIA_S68_1_A",
+      "CSDS_A_12",
+      "CE_A_3_4_C",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "HIA_S68_1_A",
+      "HIA_S68_1_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "HIA_S66_1_B",
+      "HIA_S68_1_C",
+      "CSDS_A_7",
+      "CSDS_B_10",
+      "CE_A_5_4_D",
+      "CE_HIMS_A_5_4_D"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "HIA_S68_1_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "HIA_S66_1_B",
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "HIA_S68_1_C",
+      "CSDS_A_8",
+      "CE_A_5_4_M"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "HIA_S68_1_B"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "CSDS_A_12",
+      "CE_A_6_4_A",
+      "CE_A_6_4_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "CSDS_A_12",
+      "CE_A_6_4_B",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "CSDS_A_12",
+      "CE_A_6_4_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "HIA_S68_1_A",
+      "CE_A_3_4_C",
+      "CE_HIMS_A_3_4_C"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "CSDS_A_6",
+      "CE_HIMS_A_6_4_G"
+    ]
+  }
+}

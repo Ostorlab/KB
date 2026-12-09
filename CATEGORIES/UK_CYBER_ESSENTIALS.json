@@ -1,0 +1,88 @@
+{
+  "key": "UK_CYBER_ESSENTIALS",
+  "controls": [
+    "D",
+    "D_I",
+    "D_II",
+    "D_III",
+    "D_IV",
+    "D_V",
+    "D_VI",
+    "D_VII",
+    "E1_1",
+    "E1_2",
+    "E1_3",
+    "E1_4",
+    "E1_5",
+    "E1_6",
+    "E1_7",
+    "E2_1",
+    "E2_2",
+    "E2_3",
+    "E2_4",
+    "E2_5",
+    "E2_6",
+    "E2_7",
+    "E2_8",
+    "E3_1",
+    "E3_2",
+    "E3_3",
+    "E3_4",
+    "E4_1",
+    "E4_2",
+    "E4_3",
+    "E4_4",
+    "E4_5",
+    "E4_6",
+    "E4_7",
+    "E4_8",
+    "E4_9",
+    "E4_10",
+    "E4_11",
+    "E5_1",
+    "E5_2",
+    "E5_3"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "E3_1",
+      "E3_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "E3_4"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "E2_5"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "E2_5"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "E2_3"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "E3_4"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "E3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "E2_5"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "E3_4"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "E4_8"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "E2_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "E4_8"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "E4_2"
+    ]
+  }
+}

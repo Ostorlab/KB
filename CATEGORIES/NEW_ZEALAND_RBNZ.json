@@ -1,0 +1,1210 @@
+{
+  "key": "NEW_ZEALAND_RBNZ",
+  "controls": [
+    "GCR_A1",
+    "GCR_A2",
+    "GCR_A3",
+    "GCR_B1",
+    "GCR_B2",
+    "GCR_B3",
+    "GCR_B4",
+    "GCR_C1",
+    "GCR_C2",
+    "GCR_D1",
+    "GCR_D2",
+    "GCR_D3",
+    "GCR_D4",
+    "GCR_D5",
+    "GCR_D6",
+    "GCR_D7",
+    "GCR_D8",
+    "ORS_6",
+    "ORS_7_2",
+    "ORS_8_1",
+    "ORS_10_1",
+    "ORS_10_3",
+    "ORS_11_1",
+    "ORS_11_2",
+    "ORS_11_3",
+    "ORS_12_1",
+    "ORS_12_2",
+    "ORS_12_3",
+    "ORS_12_4",
+    "ORS_13_1",
+    "ORS_13_3",
+    "ORS_13_4",
+    "ORS_14_1",
+    "ORS_14_1_C",
+    "ORS_15_1",
+    "ORS_15_2",
+    "ORS_16_2",
+    "ORS_16_3",
+    "ORS_17_1",
+    "ORS_17_2",
+    "ORS_17_3",
+    "ORS_18_1",
+    "ORS_18_2_A",
+    "ORS_18_2_B",
+    "ORS_18_2_C",
+    "ORS_19_1",
+    "ORS_19_2",
+    "ORS_19_2_C",
+    "ORS_20_1_A",
+    "ORS_20_1_B",
+    "ORS_20_2_A",
+    "ORS_20_2_B",
+    "ORS_20_2_C",
+    "ORS_20_2_D",
+    "ORS_20_3",
+    "ORS_21_2",
+    "ORS_21_3",
+    "ORS_21_4",
+    "ORS_23_1",
+    "ORS_23_2",
+    "ORS_23_3_A",
+    "ORS_23_3_B",
+    "ORS_23_3_C",
+    "ORS_23_3_D",
+    "ORS_24_1",
+    "ORS_24_2",
+    "ORS_25_A",
+    "ORS_25_B",
+    "ORS_26_1",
+    "ORS_26_3",
+    "ORS_27_1",
+    "ORS_27_2",
+    "ORS_27_3",
+    "ORS_28_1",
+    "ORS_28_2",
+    "ORS_29_1",
+    "ORS_29_2",
+    "ORS_30_1",
+    "ORS_30_2",
+    "ORS_31",
+    "ORS_32",
+    "ORS_33_1_A",
+    "ORS_33_1_B",
+    "ORS_33_2",
+    "ORS_34",
+    "ORS_35_2_A",
+    "ORS_35_2_B",
+    "ORS_35_2_C"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_HAS_FRAGILE_USER_DATA_NOT_SET": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "GCR_B2",
+      "ORS_18_2_B"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_CERTIFICAT_OUTDATED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_DOWNLOAD_MANAGER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_API_BLUETOOTH": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/SOURCE_TO_SINK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "GCR_B2",
+      "GCR_B3",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/MEMORY_LEAK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_REPUTATION": [
+      "GCR_B2",
+      "GCR_B3",
+      "ORS_18_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "GCR_B2",
+      "GCR_B3",
+      "ORS_18_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/PROCESS_CRASHES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/PORT_OPEN_LOCALHOST": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_REPUTATION": [
+      "GCR_B2",
+      "GCR_B3",
+      "ORS_18_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "GCR_B2",
+      "GCR_B3",
+      "ORS_18_2_B"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "GCR_B2",
+      "ORS_18_2_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "GCR_B1",
+      "GCR_B2",
+      "ORS_18_2_A",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "GCR_B2",
+      "ORS_18_2_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "GCR_B2",
+      "GCR_B3",
+      "ORS_18_2_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "GCR_B2",
+      "ORS_18_2_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "GCR_B2",
+      "ORS_18_2_B"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "GCR_B1",
+      "GCR_B2",
+      "ORS_18_2_A",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/DNS/_POTENTIALLY/EXTERNAL_DNS_INTERACTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_19_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HEADER": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "GCR_B2",
+      "ORS_18_2_B",
+      "ORS_20_1_A"
+    ]
+  }
+}

@@ -1,0 +1,1055 @@
+{
+  "key": "TANZANIA_GBT",
+  "controls": [
+    "REG_3_H",
+    "REG_4_2_P",
+    "REG_6_A",
+    "REG_6_B",
+    "REG_6_E",
+    "REG_6_F",
+    "REG_7_C",
+    "REG_9_1",
+    "REG_9_2",
+    "REG_9_4",
+    "REG_9_6_A",
+    "REG_9_6_B",
+    "REG_9_6_C",
+    "REG_9_6_D",
+    "REG_9_6_E",
+    "REG_9_7",
+    "REG_10_1",
+    "REG_10_2",
+    "REG_11_1",
+    "REG_11_2",
+    "REG_11_3",
+    "REG_11_4",
+    "REG_11_5",
+    "REG_13_2",
+    "REG_14_1",
+    "REG_16_1",
+    "REG_16_3",
+    "REG_16_4",
+    "REG_17",
+    "REG_18_1",
+    "REG_19_1",
+    "REG_19_3",
+    "REG_26_1",
+    "REG_26_2_D",
+    "REG_26_2_E_I",
+    "REG_26_2_E_II",
+    "REG_26_2_E_III",
+    "REG_26_2_F_I",
+    "REG_26_2_F_II",
+    "REG_26_2_F_III",
+    "REG_26_2_F_IV",
+    "REG_26_2_F_V",
+    "REG_28_1",
+    "REG_28_2",
+    "REG_28_3",
+    "REG_31",
+    "REG_32_1",
+    "REG_32_2",
+    "REG_32_3",
+    "REG_33_1_A",
+    "REG_33_1_B",
+    "REG_33_1_C",
+    "REG_33_2",
+    "REG_33_3",
+    "REG_33_4",
+    "REG_33_5",
+    "REG_33_6",
+    "REG_33_7_A",
+    "REG_33_7_B",
+    "REG_33_7_C",
+    "REG_33_8_A",
+    "REG_33_8_B",
+    "REG_33_8_C",
+    "REG_33_8_D",
+    "REG_33_9",
+    "REG_33_10",
+    "REG_33_11_A",
+    "REG_33_11_B",
+    "REG_33_11_C",
+    "REG_34_1",
+    "REG_34_3_A",
+    "REG_34_3_D",
+    "REG_34_3_F",
+    "REG_35_1",
+    "REG_36",
+    "REG_37_1",
+    "REG_37_3",
+    "REG_38",
+    "REG_39_1",
+    "REG_41_2",
+    "REG_44",
+    "REG_45",
+    "REG_46",
+    "REG_48_1",
+    "REG_48_2",
+    "REG_48_3",
+    "REG_49_3",
+    "REG_50_1",
+    "REG_50_3",
+    "REG_51_1",
+    "REG_60",
+    "REG_63",
+    "PDPA_S_27_1",
+    "PDPA_S_27_2",
+    "PDPA_S_27_3",
+    "PDPA_S_27_4",
+    "PDPA_S_27_5",
+    "GN_449C_REG_23_G",
+    "GN_449C_REG_24",
+    "GN_449C_REG_26_E",
+    "GN_449C_REG_27_A",
+    "GN_449C_REG_27_B",
+    "GN_449C_REG_27_C",
+    "GN_449C_REG_27_D",
+    "GN_449C_REG_27_E",
+    "GN_449C_REG_27_F",
+    "GN_449C_REG_27_G",
+    "GN_449C_REG_27_H",
+    "GN_449C_REG_27_I",
+    "GN_449C_REG_27_J",
+    "GN_449C_REG_27_K",
+    "GN_449C_REG_28_D",
+    "GN_449C_REG_30_D",
+    "GN_449C_REG_32",
+    "GN_449C_REG_33_1"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_DEBUGGABLE_PROTECTION_MISSING": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_RESIGN_PROTECTION_MISSING": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "REG_26_2_F_IV",
+      "REG_33_6"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "REG_33_6",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "REG_26_2_F_IV",
+      "REG_33_6"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "REG_33_6",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "REG_33_6",
+      "REG_60",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/REDIS_LIBRARY": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/SOURCE_TO_SINK": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "REG_26_2_F_V",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "REG_26_2_F_V",
+      "REG_33_3",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "REG_26_2_F_IV",
+      "GN_449C_REG_27_K"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/ROOT_DETECTION_MISSING": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/STATIC_ANTI_TAMPERING_NOT_DETECTED": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "REG_26_2_F_V",
+      "REG_33_3",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "REG_26_2_F_IV",
+      "REG_33_6"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "PDPA_S_27_1",
+      "GN_449C_REG_26_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "PDPA_S_27_1",
+      "GN_449C_REG_26_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "PDPA_S_27_1",
+      "GN_449C_REG_26_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "PDPA_S_27_1",
+      "GN_449C_REG_26_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "REG_26_2_F_IV",
+      "GN_449C_REG_27_K"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/PROCESS_CRASHES": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/WEAK_ROOT_DETECTION": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_26_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "REG_33_6",
+      "REG_60",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "REG_33_6",
+      "REG_60",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "PDPA_S_27_1",
+      "GN_449C_REG_26_E"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/PORT_OPEN_LOCALHOST": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "REG_26_2_F_V",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ANTI_TAMPERING_NOT_DETECTED": [
+      "REG_26_2_F_V"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "REG_33_6",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_F"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "GN_449C_REG_27_D"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "REG_26_2_F_III",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D",
+      "GN_449C_REG_27_F"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "REG_26_2_F_III"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "REG_26_2_F_III",
+      "REG_26_2_F_V"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "REG_26_2_F_III"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "REG_26_2_F_III"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "REG_26_2_F_III"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "REG_26_2_F_III"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "REG_26_2_F_III"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "REG_26_2_F_III"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "REG_26_2_F_III",
+      "REG_26_2_F_V"
+    ],
+    "WEB_SERVICE/DNS/_POTENTIALLY/EXTERNAL_DNS_INTERACTION": [
+      "REG_26_2_F_III",
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "REG_26_2_F_III",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "REG_26_2_F_III",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "REG_26_2_F_III",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "REG_26_2_F_IV",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CT": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "REG_26_2_F_IV",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_X_XSS": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "REG_26_2_F_IV",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "REG_26_2_F_III",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D",
+      "GN_449C_REG_27_F"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "REG_26_2_F_III",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "REG_26_2_F_IV",
+      "REG_26_2_F_V",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "REG_26_2_F_IV",
+      "REG_33_11_C"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "REG_60"
+    ],
+    "WEB_SERVICE/WEB/_LOW/WEB_HTTP_HEADER": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "REG_26_2_F_IV",
+      "REG_33_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "REG_26_2_F_IV",
+      "REG_33_1_B",
+      "GN_449C_REG_27_C"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "REG_26_2_F_III",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_27_E"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "REG_26_2_F_IV"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "REG_18_1",
+      "REG_26_2_F_IV",
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_D"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "REG_33_6",
+      "PDPA_S_27_1",
+      "GN_449C_REG_23_G",
+      "GN_449C_REG_27_E"
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "key": "FAPI_2_0",
+  "controls": [
+    "FAPI_5_1_2",
+    "FAPI_5_2_1_1",
+    "FAPI_5_2_1_2",
+    "FAPI_5_2_1_3",
+    "FAPI_5_2_1_4",
+    "FAPI_5_2_1_5",
+    "FAPI_5_2_2_1",
+    "FAPI_5_2_2_2",
+    "FAPI_5_2_2_1_1",
+    "FAPI_5_2_2_1_3",
+    "FAPI_5_2_3_1",
+    "FAPI_5_2_3_2",
+    "FAPI_5_2_3_3",
+    "FAPI_5_3_2_1_1",
+    "FAPI_5_3_2_1_2",
+    "FAPI_5_3_2_1_3",
+    "FAPI_5_3_2_1_4",
+    "FAPI_5_3_2_1_5",
+    "FAPI_5_3_2_1_6",
+    "FAPI_5_3_2_1_7",
+    "FAPI_5_3_2_1_8",
+    "FAPI_5_3_2_1_9",
+    "FAPI_5_3_2_1_11",
+    "FAPI_5_3_2_1_12",
+    "FAPI_5_3_2_1_13",
+    "FAPI_5_3_2_1_14",
+    "FAPI_5_3_2_2_1",
+    "FAPI_5_3_2_2_2",
+    "FAPI_5_3_2_2_3",
+    "FAPI_5_3_2_2_4",
+    "FAPI_5_3_2_2_5",
+    "FAPI_5_3_2_2_6",
+    "FAPI_5_3_2_2_7",
+    "FAPI_5_3_2_2_8",
+    "FAPI_5_3_2_2_9",
+    "FAPI_5_3_2_2_10",
+    "FAPI_5_3_2_2_11",
+    "FAPI_5_3_2_2_12",
+    "FAPI_5_3_2_2_13",
+    "FAPI_5_3_2_2_14",
+    "FAPI_5_3_2_3",
+    "FAPI_5_3_3_1_1",
+    "FAPI_5_3_3_1_2",
+    "FAPI_5_3_3_1_3",
+    "FAPI_5_3_3_1_4",
+    "FAPI_5_3_3_1_5",
+    "FAPI_5_3_3_1_6",
+    "FAPI_5_3_3_1_7",
+    "FAPI_5_3_3_1_8",
+    "FAPI_5_3_3_1_9",
+    "FAPI_5_3_3_1_10",
+    "FAPI_5_3_3_1_11",
+    "FAPI_5_3_3_1_12",
+    "FAPI_5_3_3_1_13",
+    "FAPI_5_3_3_2_1",
+    "FAPI_5_3_3_2_2",
+    "FAPI_5_3_3_2_3",
+    "FAPI_5_3_3_2_4",
+    "FAPI_5_3_3_2_5",
+    "FAPI_5_3_3_2_6",
+    "FAPI_5_3_3_2_7",
+    "FAPI_5_3_4_1",
+    "FAPI_5_3_4_2",
+    "FAPI_5_3_4_3",
+    "FAPI_5_3_4_4",
+    "FAPI_5_3_4_5",
+    "FAPI_5_4_1_1_1",
+    "FAPI_5_4_1_1_2",
+    "FAPI_5_4_1_1_3",
+    "FAPI_5_4_1_2",
+    "FAPI_5_4_1_3",
+    "FAPI_5_4_1_4",
+    "FAPI_5_4_2_1",
+    "FAPI_5_4_2_2",
+    "FAPI_5_4_2_3",
+    "FAPI_5_4_3",
+    "FAPI_6_6",
+    "FAPI_6_7",
+    "FAPI_6_8",
+    "FAPI_7",
+    "RFC9700_2_1",
+    "RFC9700_2_3",
+    "RFC9700_4_2",
+    "RFC9700_4_9",
+    "RFC9700_4_13",
+    "RFC9700_4_14",
+    "RFC9700_4_16",
+    "RFC9700_4_17"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "FAPI_5_2_1_1",
+      "FAPI_5_2_1_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "FAPI_5_2_1_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "FAPI_5_2_1_5"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "FAPI_5_2_1_1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "FAPI_5_2_1_1",
+      "FAPI_5_2_1_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "FAPI_5_3_4_3",
+      "FAPI_5_4_1_1_1",
+      "FAPI_5_4_1_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "FAPI_5_2_1_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "FAPI_5_3_3_1_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "FAPI_5_3_2_1_3"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "FAPI_5_2_1_1"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "FAPI_5_2_1_4"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "FAPI_5_2_1_2",
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1",
+      "FAPI_5_2_3_2"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "FAPI_5_2_1_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "FAPI_5_2_1_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "FAPI_5_2_1_2",
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "FAPI_5_2_1_2",
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "FAPI_5_2_1_2",
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1",
+      "FAPI_5_2_3_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1",
+      "FAPI_5_2_3_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1",
+      "FAPI_5_2_3_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_4_1_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "RFC9700_4_16"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "FAPI_5_2_3_1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_RP": [
+      "RFC9700_4_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "RFC9700_4_16"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "FAPI_5_2_3_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "FAPI_5_3_4_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "FAPI_5_3_4_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "FAPI_5_2_1_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "FAPI_5_2_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "FAPI_5_2_3_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "FAPI_5_2_1_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "FAPI_5_2_1_2",
+      "FAPI_5_2_1_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "FAPI_5_2_1_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "FAPI_5_2_1_3",
+      "FAPI_5_2_2_1",
+      "FAPI_5_2_3_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "FAPI_5_2_1_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "FAPI_5_3_4_4"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "FAPI_5_3_4_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "RFC9700_4_16"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "FAPI_5_2_3_1"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_RP": [
+      "RFC9700_4_2"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "FAPI_5_2_1_5"
+    ]
+  }
+}

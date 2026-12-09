@@ -1,0 +1,330 @@
+{
+  "key": "WESTERN_CAPE_WCGRB",
+  "controls": [
+    "RBR_2_1",
+    "RBR_2_2",
+    "RBR_2_3",
+    "RBR_3_1",
+    "RBR_3_2",
+    "RBR_4_1",
+    "RBR_4_2",
+    "RBR_6_1",
+    "RBR_6_2",
+    "RBR_6_3",
+    "RBR_6_4",
+    "RBR_6_5",
+    "RBR_7_1",
+    "RBR_7_2",
+    "RBR_7_3",
+    "RBR_8_1",
+    "RBR_8_2",
+    "RBR_8_3",
+    "RBR_8_4",
+    "RBR_9_1",
+    "RBR_9_2",
+    "RBR_10",
+    "RBR_11_1",
+    "RBR_12_1",
+    "RBR_12_2",
+    "RBR_12_3",
+    "RBR_12_4",
+    "RBR_13_1",
+    "RBR_13_2",
+    "RBR_13_3",
+    "RBR_13_4",
+    "RBR_14_1",
+    "RBR_14_2",
+    "RBR_14_3",
+    "RBR_15_1",
+    "RBR_15_2",
+    "RBR_15_3",
+    "RBR_15_4",
+    "RBR_16_1",
+    "RBR_16_2",
+    "RBR_16_3",
+    "RBR_17_1",
+    "RBR_17_2",
+    "RBR_17_3",
+    "RBR_17_4",
+    "RBR_17_5",
+    "RBR_17_6",
+    "RBR_18",
+    "RBR_19",
+    "RBR_20_1",
+    "RBR_20_2",
+    "RBR_21",
+    "RBR_22_1",
+    "RBR_22_2",
+    "RBR_22_3",
+    "RBR_22_4",
+    "RBR_22_5",
+    "RBR_23",
+    "RBR_24_1",
+    "RBR_24_2",
+    "RBR_24_3",
+    "RBR_24_4",
+    "RBR_25_1",
+    "RBR_25_2",
+    "RBR_26_1",
+    "RBR_26_2",
+    "RBR_26_3",
+    "RBR_26_4",
+    "RBR_26_5",
+    "RBR_26_6",
+    "RBR_27_1",
+    "RBR_27_2",
+    "RBR_28_1",
+    "RBR_28_2",
+    "RBR_28_3",
+    "RBR_29_1",
+    "RBR_29_2",
+    "RBR_29_3",
+    "RBR_29_4",
+    "RBR_30_1",
+    "RBR_30_2",
+    "RBR_31",
+    "RBR_32",
+    "RBR_33",
+    "RBR_34",
+    "RBR_35",
+    "RBR_36",
+    "RBR_37_1",
+    "RBR_37_1_A",
+    "RBR_37_1_B",
+    "RBR_37_1_C",
+    "RBR_37_1_D",
+    "RBR_37_1_E",
+    "RBR_37_2",
+    "RBR_37_3",
+    "RBR_38_1",
+    "RBR_38_2",
+    "RBR_38_3",
+    "RBR_39",
+    "RBR_40",
+    "RBR_41",
+    "RBR_ANNEX_E1_PROCESS",
+    "RBR_ANNEX_E1_CATEGORISE",
+    "RBR_ANNEX_E1_CRITICAL",
+    "RBR_ANNEX_E1_HIGH",
+    "RBR_ANNEX_E1_MODERATE",
+    "RBR_ANNEX_E1_LOW",
+    "RBR_ANNEX_E1_A",
+    "RBR_ANNEX_E1_B",
+    "RBR_ANNEX_E1_C",
+    "RBR_ANNEX_E1_D",
+    "RBR_ANNEX_E1_E",
+    "RBR_ANNEX_E1_F",
+    "RBR_ANNEX_E1_G",
+    "RBR_ANNEX_E2",
+    "BOR_2_1",
+    "BOR_2_2",
+    "BOR_3_1",
+    "BOR_3_2",
+    "BOR_4",
+    "BOR_5",
+    "BOR_6",
+    "BOR_7_P1",
+    "BOR_7_P2",
+    "BOR_8_1",
+    "BOR_8_2",
+    "BOR_8_3",
+    "BOR_8_4",
+    "BOR_8_5",
+    "BOR_8_6",
+    "BOR_9",
+    "BOR_10_1",
+    "BOR_10_2",
+    "BOR_10_3",
+    "BOR_10_4",
+    "BOR_10_5",
+    "BOR_10_6",
+    "BOR_10_7",
+    "BOR_11_1",
+    "BOR_11_2",
+    "BOR_11_3",
+    "BOR_11_4",
+    "BOR_11_5",
+    "BOR_12_1",
+    "BOR_12_2",
+    "BOR_13",
+    "BOR_SECTION_B_TERMS",
+    "BOR_14",
+    "BOR_15",
+    "BOR_16",
+    "BOR_17",
+    "BOR_18",
+    "BOR_19",
+    "BOR_20",
+    "BOR_21",
+    "BOR_22",
+    "BOR_23",
+    "BOR_24",
+    "BOR_25",
+    "BOR_26",
+    "BOR_27",
+    "BOR_28",
+    "BOR_29",
+    "BOR_30",
+    "BOR_31",
+    "BOR_32",
+    "BOR_33",
+    "BOR_34",
+    "BOR_35",
+    "BOR_36",
+    "SANS_1718_4_SOFTWARE",
+    "SANS_1718_4_HARDWARE",
+    "SANS_1718_4_SIGNIFICANT_EVENTS",
+    "SANS_1718_4_REPORTING"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "RBR_ANNEX_E1_CATEGORISE"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "BOR_7_P2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "BOR_7_P1"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "RBR_ANNEX_E1_CATEGORISE"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "RBR_ANNEX_E1_CATEGORISE"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "RBR_ANNEX_E1_CATEGORISE"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "BOR_7_P1",
+      "BOR_7_P2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "BOR_7_P1"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "BOR_7_P2"
+    ]
+  }
+}
