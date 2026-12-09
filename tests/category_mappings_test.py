@@ -2,6 +2,7 @@
 
 import json
 import pathlib
+import typing
 
 import pytest
 
@@ -9,11 +10,19 @@ from tests import kb_test
 
 KB_ROOT = pathlib.Path(__file__).parent.parent
 MAPPING_FILES = sorted((KB_ROOT / "CATEGORIES").glob("*.json"))
+XSS_ENTRY = "WEB_SERVICE/WEB/_HIGH/WEB_XSS"
 
 
-def _mapping_errors(mapping_path: pathlib.Path, kb_root: pathlib.Path) -> list[str]:
-    """Return what is wrong with a mapping file, or nothing when it is valid."""
-    data = json.loads(mapping_path.read_text(encoding="utf-8"))
+def _is_string_list(value: typing.Any) -> bool:
+    return isinstance(value, list) is True and all(
+        isinstance(item, str) is True for item in value
+    )
+
+
+def _mapping_errors(
+    data: typing.Any, file_key: str, kb_root: pathlib.Path
+) -> list[str]:
+    """Return what is wrong with the content of `CATEGORIES/<file_key>.json`, or nothing when it is valid."""
     if isinstance(data, dict) is False or sorted(data) != [
         "controls",
         "key",
@@ -22,22 +31,30 @@ def _mapping_errors(mapping_path: pathlib.Path, kb_root: pathlib.Path) -> list[s
         return ["the file must hold exactly the keys: controls, key, mappings"]
 
     errors: list[str] = []
-    if data["key"] != mapping_path.stem:
-        errors.append(f"key {data['key']} does not match the file name")
-    if data["key"] in kb_test.CATEGORY_GROUPS:
-        errors.append(f"{data['key']} is mapped in meta.json files, not here")
+    key = data["key"]
+    if isinstance(key, str) is False:
+        errors.append("key must be a string")
+    else:
+        if key != file_key:
+            errors.append(f"key {key} does not match the file name")
+        if key in kb_test.CATEGORY_GROUPS:
+            errors.append(f"{key} is mapped in meta.json files, not here")
 
     controls = data["controls"]
-    if isinstance(controls, list) is False or len(controls) == 0:
-        return errors + ["controls must be a non-empty list"]
+    if _is_string_list(controls) is False or len(controls) == 0:
+        return errors + ["controls must be a non-empty list of strings"]
     if len(controls) != len(set(controls)):
         errors.append("controls has duplicates")
 
-    for entry_path, keys in data["mappings"].items():
+    mappings = data["mappings"]
+    if isinstance(mappings, dict) is False:
+        return errors + ["mappings must be an object"]
+
+    for entry_path, keys in mappings.items():
         if (kb_root / entry_path / "meta.json").is_file() is False:
             errors.append(f"{entry_path} is not a KB entry")
-        if isinstance(keys, list) is False or len(keys) == 0:
-            errors.append(f"{entry_path} maps no control")
+        if _is_string_list(keys) is False or len(keys) == 0:
+            errors.append(f"{entry_path} must map a non-empty list of control strings")
             continue
         if len(keys) != len(set(keys)):
             errors.append(f"{entry_path} has duplicate controls")
@@ -47,51 +64,152 @@ def _mapping_errors(mapping_path: pathlib.Path, kb_root: pathlib.Path) -> list[s
     return errors
 
 
-def _write_kb(tmp_path: pathlib.Path, mapping: dict[str, object]) -> pathlib.Path:
-    entry = tmp_path / "WEB_SERVICE" / "WEB" / "_HIGH" / "WEB_XSS"
+@pytest.fixture
+def kb_root(tmp_path: pathlib.Path) -> pathlib.Path:
+    entry = tmp_path / XSS_ENTRY
     entry.mkdir(parents=True)
     (entry / "meta.json").write_text("{}", encoding="utf-8")
-    (tmp_path / "CATEGORIES").mkdir()
-    mapping_path = tmp_path / "CATEGORIES" / "NIST_CSF_2_0.json"
-    mapping_path.write_text(json.dumps(mapping), encoding="utf-8")
-    return mapping_path
+    return tmp_path
 
 
-def testMappingErrors_withValidFile_returnsNoError(tmp_path: pathlib.Path) -> None:
-    mapping_path = _write_kb(
-        tmp_path,
-        {
-            "key": "NIST_CSF_2_0",
-            "controls": ["PR_AA_01", "PR_DS_02"],
-            "mappings": {"WEB_SERVICE/WEB/_HIGH/WEB_XSS": ["PR_DS_02"]},
-        },
-    )
+def testMappingErrors_withValidFile_returnsNoError(kb_root: pathlib.Path) -> None:
+    data = {
+        "key": "NIST_CSF_2_0",
+        "controls": ["PR_AA_01", "PR_DS_02"],
+        "mappings": {XSS_ENTRY: ["PR_DS_02"]},
+    }
 
-    assert _mapping_errors(mapping_path, tmp_path) == []
+    assert _mapping_errors(data, "NIST_CSF_2_0", kb_root) == []
 
 
 def testMappingErrors_withUnknownEntryAndControl_returnsEveryError(
-    tmp_path: pathlib.Path,
+    kb_root: pathlib.Path,
 ) -> None:
-    mapping_path = _write_kb(
-        tmp_path,
-        {
-            "key": "OTHER_KEY",
-            "controls": ["PR_AA_01"],
-            "mappings": {
-                "WEB_SERVICE/WEB/_HIGH/WEB_XSS": ["PR_DS_02"],
-                "WEB_SERVICE/WEB/_LOW/REMOVED": ["PR_AA_01"],
-            },
+    data = {
+        "key": "OTHER_KEY",
+        "controls": ["PR_AA_01"],
+        "mappings": {
+            XSS_ENTRY: ["PR_DS_02"],
+            "WEB_SERVICE/WEB/_LOW/REMOVED": ["PR_AA_01"],
         },
-    )
+    }
 
-    assert _mapping_errors(mapping_path, tmp_path) == [
+    assert _mapping_errors(data, "NIST_CSF_2_0", kb_root) == [
         "key OTHER_KEY does not match the file name",
-        "WEB_SERVICE/WEB/_HIGH/WEB_XSS maps unknown controls ['PR_DS_02']",
+        f"{XSS_ENTRY} maps unknown controls ['PR_DS_02']",
         "WEB_SERVICE/WEB/_LOW/REMOVED is not a KB entry",
     ]
 
 
+@pytest.mark.parametrize(
+    ("data", "expected_errors"),
+    [
+        (
+            ["NIST_CSF_2_0"],
+            ["the file must hold exactly the keys: controls, key, mappings"],
+        ),
+        (
+            {"key": "NIST_CSF_2_0", "controls": ["PR_DS_02"]},
+            ["the file must hold exactly the keys: controls, key, mappings"],
+        ),
+        (
+            {"key": 1, "controls": ["PR_DS_02"], "mappings": {}},
+            ["key must be a string"],
+        ),
+        (
+            {"key": "NIST_CSF_2_0", "controls": "PR_DS_02", "mappings": {}},
+            ["controls must be a non-empty list of strings"],
+        ),
+        (
+            {"key": "NIST_CSF_2_0", "controls": [], "mappings": {}},
+            ["controls must be a non-empty list of strings"],
+        ),
+        (
+            {"key": "NIST_CSF_2_0", "controls": ["PR_DS_02", 2], "mappings": {}},
+            ["controls must be a non-empty list of strings"],
+        ),
+        (
+            {"key": "NIST_CSF_2_0", "controls": [["PR_DS_02"]], "mappings": {}},
+            ["controls must be a non-empty list of strings"],
+        ),
+        (
+            {"key": "NIST_CSF_2_0", "controls": ["PR_DS_02"], "mappings": []},
+            ["mappings must be an object"],
+        ),
+        (
+            {"key": "NIST_CSF_2_0", "controls": ["PR_DS_02"], "mappings": "x"},
+            ["mappings must be an object"],
+        ),
+        (
+            {
+                "key": "NIST_CSF_2_0",
+                "controls": ["PR_DS_02"],
+                "mappings": {XSS_ENTRY: "PR_DS_02"},
+            },
+            [f"{XSS_ENTRY} must map a non-empty list of control strings"],
+        ),
+        (
+            {
+                "key": "NIST_CSF_2_0",
+                "controls": ["PR_DS_02"],
+                "mappings": {XSS_ENTRY: []},
+            },
+            [f"{XSS_ENTRY} must map a non-empty list of control strings"],
+        ),
+        (
+            {
+                "key": "NIST_CSF_2_0",
+                "controls": ["PR_DS_02"],
+                "mappings": {XSS_ENTRY: ["PR_DS_02", 2]},
+            },
+            [f"{XSS_ENTRY} must map a non-empty list of control strings"],
+        ),
+        (
+            {
+                "key": "NIST_CSF_2_0",
+                "controls": ["PR_DS_02"],
+                "mappings": {XSS_ENTRY: [{"control": "PR_DS_02"}]},
+            },
+            [f"{XSS_ENTRY} must map a non-empty list of control strings"],
+        ),
+        (
+            {
+                "key": "NIST_CSF_2_0",
+                "controls": ["PR_DS_02", "PR_DS_02"],
+                "mappings": {XSS_ENTRY: ["PR_DS_02", "PR_DS_02"]},
+            },
+            ["controls has duplicates", f"{XSS_ENTRY} has duplicate controls"],
+        ),
+    ],
+    ids=[
+        "notAnObject",
+        "missingMappings",
+        "keyNotAString",
+        "controlsNotAList",
+        "controlsEmpty",
+        "controlsMixedTypes",
+        "controlsUnhashable",
+        "mappingsList",
+        "mappingsString",
+        "mappingValueNotAList",
+        "mappingValueEmpty",
+        "mappingValueMixedTypes",
+        "mappingValueUnhashable",
+        "duplicates",
+    ],
+)
+def testMappingErrors_withMalformedData_returnsClearError(
+    kb_root: pathlib.Path, data: object, expected_errors: list[str]
+) -> None:
+    assert _mapping_errors(data, "NIST_CSF_2_0", kb_root) == expected_errors
+
+
+def testMappingFiles_always_folderHoldsAtLeastOneFile() -> None:
+    assert len(MAPPING_FILES) > 0
+
+
 @pytest.mark.parametrize("mapping_path", MAPPING_FILES, ids=lambda path: path.stem)
 def testCategoryMappingFile_eachFile_hasNoError(mapping_path: pathlib.Path) -> None:
-    assert _mapping_errors(mapping_path, KB_ROOT) == []
+    data = json.loads(mapping_path.read_text(encoding="utf-8"))
+
+    assert _mapping_errors(data, mapping_path.stem, KB_ROOT) == []
