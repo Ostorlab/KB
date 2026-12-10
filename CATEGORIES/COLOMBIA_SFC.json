@@ -1,0 +1,1156 @@
+{
+  "key": "COLOMBIA_SFC",
+  "controls": [
+    "II_I_1_2_2_1_1",
+    "II_I_1_2_2_1_2_1",
+    "II_I_1_2_2_1_2_2",
+    "II_I_1_2_2_1_2_3",
+    "II_I_1_2_2_1_2_4",
+    "II_I_1_2_2_1_2_5",
+    "II_I_1_2_2_1_2_6",
+    "II_I_1_2_2_1_2_7",
+    "II_I_1_2_2_1_2_8",
+    "II_I_1_2_2_1_2_9",
+    "II_I_1_2_2_1_2_10",
+    "II_I_1_2_2_1_2_11",
+    "II_I_1_2_2_1_2_12",
+    "II_I_1_2_2_1_2_13",
+    "II_I_1_2_2_1_2_14",
+    "II_I_1_2_2_1_2_15",
+    "II_I_1_2_2_1_2_16",
+    "II_I_1_2_3",
+    "II_I_2_3_1",
+    "II_I_2_3_2",
+    "II_I_2_3_3_1_1",
+    "II_I_2_3_3_1_2",
+    "II_I_2_3_3_1_3",
+    "II_I_2_3_3_1_4",
+    "II_I_2_3_3_1_5",
+    "II_I_2_3_3_1_6",
+    "II_I_2_3_3_1_7",
+    "II_I_2_3_3_1_8",
+    "II_I_2_3_3_1_9",
+    "II_I_2_3_3_1_10",
+    "II_I_2_3_3_1_11",
+    "II_I_2_3_3_1_12",
+    "II_I_2_3_3_1_13",
+    "II_I_2_3_3_1_14",
+    "II_I_2_3_3_1_15",
+    "II_I_2_3_3_1_16",
+    "II_I_2_3_3_1_17",
+    "II_I_2_3_3_1_18",
+    "II_I_2_3_3_1_19",
+    "II_I_2_3_3_1_20",
+    "II_I_2_3_3_1_21",
+    "II_I_2_3_3_1_22",
+    "II_I_2_3_3_1_23",
+    "II_I_2_3_3_1_24",
+    "II_I_2_3_3_1_25",
+    "II_I_2_3_3_1_26",
+    "II_I_2_3_3_1_27",
+    "II_I_2_3_3_1_28",
+    "II_I_2_3_3_1_29",
+    "II_I_2_3_3_2_1",
+    "II_I_2_3_3_2_2",
+    "II_I_2_3_3_2_3",
+    "II_I_2_3_3_2_4",
+    "II_I_2_3_3_2_5",
+    "II_I_2_3_3_2_6",
+    "II_I_2_3_3_2_7",
+    "II_I_2_3_3_2_8",
+    "II_I_2_3_3_2_9",
+    "II_I_2_3_4_1_1",
+    "II_I_2_3_4_1_2",
+    "II_I_2_3_4_1_3",
+    "II_I_2_3_4_1_4",
+    "II_I_2_3_4_1_5",
+    "II_I_2_3_4_1_6",
+    "II_I_2_3_4_1_7",
+    "II_I_2_3_4_2_1",
+    "II_I_2_3_4_2_2",
+    "II_I_2_3_4_2_3",
+    "II_I_2_3_4_2_4",
+    "II_I_2_3_4_2_5",
+    "II_I_2_3_4_2_6",
+    "II_I_2_3_4_2_7",
+    "II_I_2_3_4_2_8",
+    "II_I_2_3_4_2_9",
+    "II_I_2_3_4_3_1",
+    "II_I_2_3_4_3_2",
+    "II_I_2_3_4_3_3",
+    "II_I_2_3_4_3_4",
+    "II_I_2_3_4_4_1",
+    "II_I_2_3_4_4_2",
+    "II_I_2_3_4_4_3",
+    "II_I_2_3_4_4_4",
+    "II_I_2_3_4_5_1",
+    "II_I_2_3_4_5_2",
+    "II_I_2_3_4_5_3",
+    "II_I_2_3_4_5_4",
+    "II_I_2_3_4_5_5",
+    "II_I_2_3_4_5_6",
+    "II_I_2_3_4_6_1",
+    "II_I_2_3_4_6_2",
+    "II_I_2_3_4_6_3",
+    "II_I_2_3_4_7_1",
+    "II_I_2_3_4_7_2",
+    "II_I_2_3_4_7_3",
+    "II_I_2_3_4_7_4",
+    "II_I_2_3_4_7_5",
+    "II_I_2_3_4_7_6",
+    "II_I_2_3_4_8",
+    "II_I_2_3_4_9_1",
+    "II_I_2_3_4_9_2",
+    "II_I_2_3_4_9_3",
+    "II_I_2_3_4_9_4",
+    "II_I_2_3_4_9_5",
+    "II_I_2_3_4_9_6",
+    "II_I_2_3_4_9_7",
+    "II_I_2_3_4_9_8",
+    "II_I_2_3_4_10",
+    "II_I_2_3_4_11_1",
+    "II_I_2_3_4_11_2",
+    "II_I_2_3_4_11_3",
+    "II_I_2_3_4_11_4",
+    "II_I_2_3_4_11_5",
+    "II_I_2_3_4_11_6",
+    "II_I_2_3_4_12_1",
+    "II_I_2_3_4_12_2",
+    "II_I_2_3_4_12_3",
+    "II_I_2_3_4_12_4",
+    "II_I_2_3_4_12_5",
+    "II_I_2_3_4_12_6",
+    "II_I_2_3_4_12_7",
+    "II_I_2_3_4_12_8",
+    "II_I_2_3_4_12_9",
+    "II_I_2_3_4_12_10",
+    "II_I_2_3_4_12_11",
+    "II_I_2_3_4_12_12",
+    "II_I_2_3_4_13",
+    "II_I_2_3_4_13_1",
+    "II_I_2_3_4_13_2",
+    "II_I_2_3_4_13_3",
+    "II_I_2_3_4_13_4",
+    "II_I_2_3_4_13_5",
+    "II_I_2_3_5_1",
+    "II_I_2_3_5_2",
+    "II_I_2_3_5_3",
+    "II_I_2_3_5_4",
+    "II_I_2_3_5_5",
+    "II_I_2_3_5_6",
+    "II_I_2_3_6_1",
+    "II_I_2_3_6_2",
+    "II_I_2_3_6_3",
+    "II_I_2_3_6_4",
+    "II_I_2_3_7_1",
+    "II_I_2_3_7_2",
+    "II_I_2_3_7_3",
+    "II_I_2_3_7_4",
+    "II_I_2_3_7_5",
+    "II_I_2_3_7_6",
+    "II_I_2_3_8",
+    "II_I_2_3_9",
+    "II_I_2_3_9_1",
+    "II_I_2_3_9_2",
+    "II_I_2_3_9_3",
+    "II_I_2_3_9_4",
+    "II_I_2_3_9_5",
+    "II_I_2_3_9_6",
+    "II_I_2_3_10_1",
+    "IV_V_3_1_1",
+    "IV_V_3_1_2",
+    "IV_V_3_1_3",
+    "IV_V_3_1_4",
+    "IV_V_3_2_1",
+    "IV_V_3_2_2",
+    "IV_V_3_2_3",
+    "IV_V_3_2_4",
+    "IV_V_3_2_5",
+    "IV_V_3_2_6",
+    "IV_V_3_2_7",
+    "IV_V_3_2_8",
+    "IV_V_3_2_9",
+    "IV_V_3_2_10",
+    "IV_V_3_2_11",
+    "IV_V_3_2_12",
+    "IV_V_3_3",
+    "IV_V_3_4",
+    "IV_V_3_5",
+    "IV_V_3_6",
+    "IV_V_3_7_1",
+    "IV_V_3_7_2",
+    "IV_V_3_7_3",
+    "IV_V_3_8",
+    "IV_V_3_9",
+    "IV_V_3_10",
+    "IV_V_3_11",
+    "IV_V_3_12",
+    "IV_V_3_13",
+    "IV_V_4_1_1",
+    "IV_V_4_1_2",
+    "IV_V_4_1_3",
+    "IV_V_4_1_4",
+    "IV_V_4_1_5",
+    "IV_V_4_1_6",
+    "IV_V_4_1_7",
+    "IV_V_4_1_8",
+    "IV_V_4_1_9",
+    "IV_V_4_1_10",
+    "IV_V_4_2_1",
+    "IV_V_4_2_2",
+    "IV_V_4_2_3",
+    "IV_V_4_3_1",
+    "IV_V_4_3_2",
+    "IV_V_4_3_3",
+    "IV_V_4_3_4",
+    "IV_V_4_3_5",
+    "IV_V_4_4_1",
+    "IV_V_4_4_2",
+    "IV_V_5_TUIC",
+    "IV_V_5_TLP",
+    "CE_033_2020_F408",
+    "I_IX_2",
+    "I_IX_2_1_A",
+    "I_IX_2_1_B",
+    "I_IX_2_1_C_I",
+    "I_IX_2_1_C_II",
+    "I_IX_2_1_C_III",
+    "I_IX_2_1_C_IV",
+    "I_IX_2_1_C_V",
+    "I_IX_2_1_C_VI",
+    "I_IX_2_1_D",
+    "I_IX_2_2",
+    "I_IX_2_3",
+    "I_IX_2_4",
+    "I_IX_2_5",
+    "I_IX_2_6",
+    "I_IX_3_1_A",
+    "I_IX_3_1_B",
+    "I_IX_3_1_C",
+    "I_IX_3_1_D",
+    "I_IX_3_1_E",
+    "I_IX_3_2",
+    "I_IX_3_2_1_A",
+    "I_IX_3_2_1_B",
+    "I_IX_3_2_2",
+    "I_IX_3_2_3_A",
+    "I_IX_3_2_3_B",
+    "I_IX_3_2_3_C",
+    "I_IX_4_1_A",
+    "I_IX_4_1_B",
+    "I_IX_4_1_C",
+    "I_IX_4_1_D",
+    "I_IX_4_1_E",
+    "I_IX_4_1_F",
+    "I_IX_4_1_G",
+    "I_IX_5",
+    "I_IX_5_EDUCATION"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/ANTI_SIDELOADING_MISSING": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG_SYMBOL_PRESENT": [
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_ELF_NOTPROTECTED": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_FACEBOOK_REACT_DEV_SETTINGS_ENABLED": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_HAS_FRAGILE_USER_DATA_NOT_SET": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_LIST_NOT_USED_PERMISSIONS": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_DEBUGGABLE_PROTECTION_MISSING": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HARDENING/STATIC_RESIGN_PROTECTION_MISSING": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_INSECURE_EXEC_CMD": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/APK_NOTIFICATION_SPOOFING": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/DANGEROUS_API_WEBVIEW": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_PACKAGE_CONTEXT": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_IMPORTANT/APK_SCREENSHOT_DISABLED": [
+      "II_I_2_3_4_9_3",
+      "II_I_2_3_4_11_6"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_MISSING_FLAG_SECURE": [
+      "II_I_2_3_4_9_3",
+      "II_I_2_3_4_11_6"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_REQUEST_LEGACY_EXTERNAL_STORAGE": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_STAGING_DEV_HOSTNAMES_IN_RELEASE": [
+      "II_I_2_3_5_1",
+      "II_I_2_3_5_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_TASK_HIJACKING": [
+      "II_I_2_3_4_9_3",
+      "II_I_2_3_4_11_6"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_UNDECLARED_PERMISSIONS": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/DEPRECATED_TARGET_API_VERSION": [
+      "II_I_2_3_3_1_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/INTENT_SPOOFING": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/PRIVACY_KEYBOARD_CACHE": [
+      "II_I_2_3_4_9_3",
+      "II_I_2_3_4_11_6"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_DEBUGGABLE_LOGCAT_LEAK": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FACEBOOK_DEBUG_ENABLED": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_FILE_PROVIDER_PERMISSIVE_EXTERNAL_PATH": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_DOWNLOAD_MANAGER": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/APK_INSECURE_PATH_CLASS_LOADER": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_SETJAVASCRIPTINTERFACE": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/DANGEROUS_API_WEBVIEW_REMOTE_DEBUGGING_ENABLED": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/IMPLICIT_PENDINGINTENT": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_CLASS_LOADING": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_PERMISSION_SHARED_PREFERENCES": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INSECURE_REGISTER_RECEIVER_FLAG": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/INTENT_REDIRECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/PATH_TRAVERSAL": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/WEBVIEW_LOADURL_INJECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_BACKUP_TITLE": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_POTENTIALLY/APK_SERVICE_WITHOUT_PERMISSION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/ANTI_SIDELOADING_PRESENT": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_BACKUP_SECURE": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_CHECK_ROOT": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_DEBUG_SECURE": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/APK_INSECURE_NETWORK_SECURITY_CONFIG_SECURE": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_DEBUGGABLE_PROTECTION_PRESENT": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/ANDROID/_SECURE/STATIC_RESIGN_PROTECTION_PRESENT": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "II_I_2_3_3_1_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/DEPRECATED_COMPONENT": [
+      "II_I_2_3_3_1_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/ROOT_DETECTION_MISSING": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/SSL_TLS_PINNING_NOT_DETECTED": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_HARDENING/STATIC_ANTI_TAMPERING_NOT_DETECTED": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/BIOMETRIC_AUTH_WITHOUT_CRYPTOGRAPHIC_BINDING": [
+      "II_I_2_3_4_11_1",
+      "II_I_2_3_9_6",
+      "IV_V_3_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/FORMAT_STRING": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "IV_V_3_5",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_VIRUSTOTAL_SCAN": [
+      "II_I_2_3_3_1_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TAPJACKING_VULNERABILITY": [
+      "II_I_2_3_4_9_3",
+      "II_I_2_3_4_11_6"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/TEMPLATE_INJECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/XPATH_INJECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_IV": [
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/INSECURE_RANDOM_SEED": [
+      "IV_V_3_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "II_I_2_3_3_1_8",
+      "II_I_2_3_7_3",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/WEAK_ROOT_DETECTION": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/BIOMETRIC_AUTHENTICATION_BYPASS": [
+      "II_I_2_3_4_11_1",
+      "II_I_2_3_9_6",
+      "IV_V_3_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/CRYPTO_INSECURE_CIPHER_KEY": [
+      "II_I_2_3_3_1_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/HTML_INJECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_DYNAMICALLY_LINKED_LIBRARY": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PASSWORD_STORAGE": [
+      "II_I_2_3_3_1_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_PERMISSION_FILESYSTEM": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "II_I_2_3_3_1_6",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "II_I_2_3_3_1_6",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/OAUTH_SCHEME_ACCOUNT_TAKEOVER": [
+      "IV_V_3_5",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/SQL_INJECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/WEAK_HASHING_ALGO": [
+      "IV_V_3_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/XML_INJECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/ZIP_FILE_VULNERABILITIES": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "II_I_2_3_3_1_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/URL_MANIPULATION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/ROOT_DETECTION_PRESENT": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SECURE_VIRUSTOTAL_SCAN": [
+      "II_I_2_3_3_1_5"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/SSL_TLS_PINNING_DETECTED": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_SECURE/STATIC_ANTI_TAMPERING_DETECTED": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/ATS_MALFORMATTED": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IOS_DYNAMIC_FRIDA_PROTECTION_MISSING": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ANTI_TAMPERING_NOT_DETECTED": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ARC_DISABLED": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_ASLR_DISABLED": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_DEPRECATED_MINIMUM_OS_VERSION": [
+      "II_I_2_3_3_1_8"
+    ],
+    "MOBILE_CLIENT/IOS/_HARDENING/IPA_STACK_SMASHING_DISABLED": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/IOS/_HIGH/IPA_URL_SCHEME_INJECTION": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_DEBUG_SYMBOL_PRESENT": [
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/IPA_KEYBOARD_CACHE": [
+      "II_I_2_3_4_9_3",
+      "II_I_2_3_4_11_6"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/PLIST_INSECURE_UI_FILE_SHARING": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/IOS/_LOW/UNSAFE_KEYCHAIN_ACCESSIBILITY": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_PERMISSION_FILESYSTEM": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "II_I_2_3_4_11_2",
+      "II_I_2_3_4_11_6",
+      "IV_V_3_4"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_URL_SCHEME_HIJACKING": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IOS_DYNAMIC_FRIDA_PROTECTION_PRESENT": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_DEBUG": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/IPA_ANTI_TAMPERING_DETECTED": [
+      "II_I_2_3_4_11_4"
+    ],
+    "MOBILE_CLIENT/IOS/_SECURE/PRIVACY_NO_SENSITIVE_DATA_OUTSIDE_APP_CONTAINER": [
+      "IV_V_3_4",
+      "IV_V_4_1_2"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HARDENING/PHONEGAP_WHITELIST_CONFIG": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_HIGH/SOURCE_MAP_CODE_LEAK": [
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_LOW/PHONEGAP_DEBUG_MODE": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/CORDOVA_XSS": [
+      "IV_V_3_8"
+    ],
+    "MOBILE_CLIENT/MULTIPLATFORM_JS/_MEDIUM/PHONEGAP_WEAK_WHITELIST_CONFIG": [
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "II_I_2_3_3_1_4",
+      "IV_V_3_4",
+      "IV_V_4_1_2",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/CLOUD/_SECURE/FIREBASE_SECURE_DATABASE_PERMISSIONS": [
+      "II_I_2_3_3_1_4",
+      "IV_V_3_4",
+      "IV_V_4_1_2",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "II_I_2_3_4_9_6",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "II_I_2_3_3_1_17",
+      "IV_V_4_1_2",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "II_I_2_3_4_9_6",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "II_I_2_3_4_9_6",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_7_3",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_9_6"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_9_6"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_9_7",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_7_3",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_7_3",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_9_6"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/CERTIFICATE_EXPIRING_SOON": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_9_6"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_7_3",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "IV_V_3_5",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_COOKIE_MISSING_SECURITY_FLAGS": [
+      "II_I_2_3_4_9_3",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_CSP": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_XFO": [
+      "II_I_2_3_4_9_3"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "II_I_2_3_3_1_4",
+      "IV_V_3_4",
+      "IV_V_4_1_2",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "II_I_2_3_3_1_4",
+      "IV_V_3_8",
+      "IV_V_4_1_1",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "II_I_2_3_3_1_4",
+      "IV_V_3_8",
+      "IV_V_4_1_1",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_7_3",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "II_I_2_3_4_9_7",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "II_I_2_3_3_1_12",
+      "IV_V_3_5"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_TRACING": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_LOW/HTTP_METHOD_MANIPULATION": [
+      "II_I_2_3_3_1_17"
+    ],
+    "WEB_SERVICE/WEB/_LOW/USER_ENUMERATION": [
+      "IV_V_3_5",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "II_I_2_3_4_9_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "II_I_2_3_4_9_3"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "II_I_2_3_4_9_6",
+      "IV_V_3_8",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "II_I_2_3_3_1_4",
+      "IV_V_3_8",
+      "IV_V_4_1_1",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "II_I_2_3_3_1_4",
+      "IV_V_3_8",
+      "IV_V_4_1_1",
+      "IV_V_4_2_2"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "II_I_2_3_3_1_6",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_AUTHENTICATION": [
+      "IV_V_3_5",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_CROSS_ORIGIN_RESOURCE_SHARING": [
+      "II_I_2_3_4_9_3"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_BRUTEFORCING": [
+      "II_I_2_3_3_1_12",
+      "IV_V_3_5"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_ALIAS_LIMITING": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_BATCH_LIMITING": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_CIRCULAR_REFERENCES": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DEBUG_CONTROLS": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_DIRECTIVE_LIMITING": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_FIELD_DUPLICATION": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_HTTP_METHODS": [
+      "II_I_2_3_3_1_17"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_OBJECT_LIMITS": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_GRAPHQL_TRACING": [
+      "II_I_2_3_3_1_17",
+      "II_I_2_3_5_4",
+      "IV_V_3_8"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_CSP": [
+      "II_I_2_3_4_9_7"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_HTTP_HSTS": [
+      "II_I_2_3_4_9_1",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/SECURE_WEB_COOKIE_FLAGS": [
+      "II_I_2_3_4_9_3",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/TLS_INVALIDHOSTNAME_SECURE": [
+      "II_I_2_3_4_9_1",
+      "II_I_2_3_4_11_2",
+      "IV_V_3_4"
+    ],
+    "WEB_SERVICE/WEB/_SECURE/UNIQUE_USER_IDENTIFICATION": [
+      "II_I_2_3_3_1_6"
+    ]
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "key": "PENNSYLVANIA_PGCB",
+  "controls": [
+    "S809A_3_A",
+    "S809A_3_A_1",
+    "S809A_3_A_2",
+    "S809A_3_B",
+    "S809A_4_A",
+    "S809A_4_A_1",
+    "S809A_4_A_2",
+    "S809A_4_A_3",
+    "S809A_4_A_4",
+    "S809A_4_B",
+    "S809A_4_C",
+    "S809A_4_D_1",
+    "S809A_4_D_2",
+    "S809A_4_D_3",
+    "S809A_4_D_4",
+    "S809A_4_D_5",
+    "S809A_5_A_1",
+    "S809A_5_A_2",
+    "S809A_5_A_3",
+    "S809A_5_A_4",
+    "S809A_5_A_5",
+    "S809A_5_A_6",
+    "S809A_5_A_7",
+    "S809A_5_B_1",
+    "S809A_5_B_2",
+    "S809A_5_B_3",
+    "S809A_5_C",
+    "S809A_6_A",
+    "S809A_6_A_1",
+    "S809A_6_A_2",
+    "S809A_6_A_3",
+    "S809A_6_A_4",
+    "S809A_6_A_5",
+    "S809A_6_B",
+    "S809A_6_C_1",
+    "S809A_6_C_2",
+    "S809A_6_C_3",
+    "S809A_6_C_4",
+    "S809A_6_C_5",
+    "S809A_6_C_6",
+    "S809A_6_C_7",
+    "S809A_6_C_8",
+    "S809A_6_C_9",
+    "S809A_6_D_1",
+    "S809A_6_D_2_I",
+    "S809A_6_D_2_II",
+    "S809A_6_D_2_III",
+    "S809A_6_D_2_IV",
+    "S809A_6_D_2_V",
+    "S809A_6_D_2_VI",
+    "S809A_6_D_2_VII",
+    "S809A_6_D_2_VIII",
+    "S809A_6_D_2_IX",
+    "S809A_6_D_2_X",
+    "S809A_6_D_3",
+    "S809A_6_D_3_I",
+    "S809A_6_D_3_II",
+    "S809A_6_D_4",
+    "S809A_6_D_4_I",
+    "S809A_6_D_4_II",
+    "S809A_6_D_4_III",
+    "S809A_6_E",
+    "S809A_6_E_1",
+    "S809A_6_E_2",
+    "S809A_6_E_3",
+    "S809A_6_E_4",
+    "S809A_6_E_5",
+    "S809A_6_E_6",
+    "S809A_6_E_7",
+    "S809A_6_E_8",
+    "S809A_6_F_1",
+    "S809A_6_F_2",
+    "S809A_6_F_3",
+    "S809A_6_G_1",
+    "S809A_6_G_2",
+    "S809A_6_G_3",
+    "S809A_6_G_4",
+    "S809A_6_H",
+    "S809A_6_H_1",
+    "S809A_6_H_2",
+    "S809A_6_I_1",
+    "S809A_6_I_2",
+    "S809A_6_I_3",
+    "S809A_6_I_4",
+    "S809A_6_J",
+    "S809A_6_K",
+    "S809A_6_L",
+    "S809A_7_A",
+    "S809A_7_B",
+    "S809A_7_C",
+    "S809A_7_D",
+    "S809A_8",
+    "S809A_8_1",
+    "S809A_8_2",
+    "S809A_8_3",
+    "S809A_8_4",
+    "S809A_8_5"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_HARDENING/APK_INSECURE_NETWORK_SECURITY_CONFIG": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_2"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/INSECURE_WEBVIEW_SSL_ERROR_HANDLING": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_HIGH/UNSAFE_CUSTOM_TRUST_EVALUATION": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_2",
+      "S809A_6_A_3"
+    ],
+    "MOBILE_CLIENT/ANDROID/_MEDIUM/REDIS_LIBRARY": [
+      "S809A_5_A_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/DEPENDENCY_CONFUSION": [
+      "S809A_5_A_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_CRITICAL/MALICIOUS_PACKAGE_COMOUTSYSTEMS_FILEVIEWER": [
+      "S809A_5_A_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_HIGH/INSECURE_JWT_SIGNATURE": [
+      "S809A_5_A_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "S809A_5_A_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_HOSTNAME_VALIDATION": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_REQUEST": [
+      "S809A_6_A_3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_PERSONAL_INFORMATION_REQUEST": [
+      "S809A_6_A_1"
+    ],
+    "MOBILE_CLIENT/COMMON/_POTENTIALLY/SECRETS_REVIEW": [
+      "S809A_5_A_1"
+    ],
+    "MOBILE_CLIENT/IOS/_CRITICAL/UNCLAIMED_COCOAPOD": [
+      "S809A_5_A_7"
+    ],
+    "MOBILE_CLIENT/IOS/_MEDIUM/IPA_INSECURE_TAP": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_2",
+      "S809A_6_A_3"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "S809A_5_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_HIGH/DNS_EMAIL_SECURITY_RECORDS": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DANGLING_DOMAINS": [
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_INFORMATION_DISCLOSURE": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_MX_RECORD_MISCONFIGURATION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_TXT_RECORDS_MALICIOUS_CONTENT": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/DNS_ZONE_TRANSFERS": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MISSING_DNSSEC": [
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/MTA_STS_MISCONFIGURATION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/DNS/_MEDIUM/SUBDOMAIN_TAKEOVER": [
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/SSL_POODLE_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_HIGH/TLS_CCS_INJECTION": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_LOW/SSL_RACCOON_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1"
+    ],
+    "WEB_SERVICE/TLS/_LOW/TLS_FALLBACK_SCSV_NOT_SUPPORTED": [
+      "S809A_6_A",
+      "S809A_6_A_1"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_CIPHER_SUITES": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3"
+    ],
+    "WEB_SERVICE/TLS/_LOW/WEAK_MAC_ALGORITHM": [
+      "S809A_6_A",
+      "S809A_6_A_1"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/CERTIFICATE_EXPIRED": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/INSECURE_FORWARD_SECRECY": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/OUTDATED_SSL_PROTOCOL": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_ALPACA_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_BACKDOORED_CRYPTOGRAPHIC_ALGORITHMS": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/SSL_LUCKY_THIRTEEN": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BEAST_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_BREACH_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CLIENT_RENEGOTIATION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_CRIME_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_DROWN_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_FREAK_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_INSECURE_RENEGOTIATION": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_LOGJAM_COMMON_PRIMES": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_SWEET32_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/TLS_TICKETBLEED": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/WEAK_KEY_SIGNATURE_ALGORITHM": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_BLEICHENBACHER_ATTACK": [
+      "S809A_6_A",
+      "S809A_6_A_1"
+    ],
+    "WEB_SERVICE/TLS/_POTENTIALLY/SSL_EXTENSION_BLEED": [
+      "S809A_6_A",
+      "S809A_6_A_1"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/ACCOUNT_TAKEOVER": [
+      "S809A_5_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/CODE_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/COMMAND_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/EXPRESSION_LANGUAGE_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/FILE_INCLUSION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/NOSQL_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SERVER_SIDE_TEMPLATE_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/SSI_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_UNRESTRICTED_FILE_UPLOAD": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_XPATH_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/XML_EXTERNAL_ENTITY_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_HTTP_HSTS": [
+      "S809A_6_A",
+      "S809A_6_A_1"
+    ],
+    "WEB_SERVICE/WEB/_HARDENING/WEB_NO_STRICT_TRANSPORT_SECURITY": [
+      "S809A_6_A",
+      "S809A_6_A_1"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/CRLF_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "S809A_5_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "S809A_5_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_DIRECT_OBJECT_REFERENCE": [
+      "S809A_5_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/LDAP_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_HEARTBLEED": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/TLS_SELFSIGNED": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_INSECURE_OBJECT_SERIALIZATION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_PATH_TRAVERSAL": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XML_INJECTION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/WEB_XSS": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_LOW/GRAPHQL_ALIAS_BRUTEFORCING": [
+      "S809A_5_A_1"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/ARRAY_BASED_BATCH_QUERIES": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CORS_MISCONFIGURATION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/CROSS_ORIGIN_RESOURCE_SHARING": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/FIELD_DUPLICATION": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_ALIAS_OVERLOADING": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_FRAGMENTS": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_CIRCULAR_REFERENCES": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DIRECTIVE_OVERLOADING": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_OBJECT_LIMIT_OVERRIDING": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/INSECURE_TLS_VALIDATION": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_ANONSERVER": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_2",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INVALIDHOSTNAME": [
+      "S809A_6_A",
+      "S809A_6_A_1",
+      "S809A_6_A_3",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_HTTP_HOST_HEADER_POISONING": [
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "S809A_5_A_1",
+      "S809A_6_D_4_I"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/GRAPHQL_AUTHORIZATION_MISCONFIGURATION": [
+      "S809A_5_A_1"
+    ],
+    "WEB_SERVICE/WEB/_POTENTIALLY/SECRETS_NETWORK_REVIEW": [
+      "S809A_6_A_3"
+    ]
+  }
+}
