@@ -43,8 +43,8 @@ Until then, entries expose only the `categories` of their `meta.json`.
 `tests/category_mappings_test.py` validates every file. A file is valid when:
 
 - it holds exactly the fields `key`, `controls` and `mappings`;
-- `key` is a string that matches the file name, and is not a standard mapped in
-  `meta.json` files;
+- `key` is a string that matches the file name. The validator rejects standard
+  keys reserved for the `categories` object in entry `meta.json` files;
 - `controls` is a non-empty list of strings, without duplicates;
 - `mappings` is an object whose keys are existing KB entry folders (each holds a
   `meta.json`);
