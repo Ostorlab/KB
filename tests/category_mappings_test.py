@@ -41,10 +41,13 @@ def _mapping_errors(
             errors.append(f"{key} is mapped in meta.json files, not here")
 
     controls = data["controls"]
+    known_controls: set[str] | None = None
     if _is_string_list(controls) is False or len(controls) == 0:
-        return errors + ["controls must be a non-empty list of strings"]
-    if len(controls) != len(set(controls)):
-        errors.append("controls has duplicates")
+        errors.append("controls must be a non-empty list of strings")
+    else:
+        known_controls = set(controls)
+        if len(controls) != len(known_controls):
+            errors.append("controls has duplicates")
 
     mappings = data["mappings"]
     if isinstance(mappings, dict) is False:
@@ -56,9 +59,12 @@ def _mapping_errors(
         if _is_string_list(keys) is False or len(keys) == 0:
             errors.append(f"{entry_path} must map a non-empty list of control strings")
             continue
-        if len(keys) != len(set(keys)):
+        mapped_controls = set(keys)
+        if len(keys) != len(mapped_controls):
             errors.append(f"{entry_path} has duplicate controls")
-        unknown = sorted(set(keys) - set(controls))
+        if known_controls is None:
+            continue
+        unknown = sorted(mapped_controls - known_controls)
         if len(unknown) > 0:
             errors.append(f"{entry_path} maps unknown controls {unknown}")
     return errors
@@ -133,6 +139,29 @@ def testMappingErrors_withUnknownEntryAndControl_returnsEveryError(
             ["controls must be a non-empty list of strings"],
         ),
         (
+            {"key": "NIST_CSF_2_0", "controls": [], "mappings": []},
+            [
+                "controls must be a non-empty list of strings",
+                "mappings must be an object",
+            ],
+        ),
+        (
+            {
+                "key": "NIST_CSF_2_0",
+                "controls": [["PR_DS_02"]],
+                "mappings": {
+                    "WEB_SERVICE/WEB/_LOW/REMOVED": "PR_DS_02",
+                    XSS_ENTRY: ["PR_DS_02", "PR_DS_02"],
+                },
+            },
+            [
+                "controls must be a non-empty list of strings",
+                "WEB_SERVICE/WEB/_LOW/REMOVED is not a KB entry",
+                "WEB_SERVICE/WEB/_LOW/REMOVED must map a non-empty list of control strings",
+                f"{XSS_ENTRY} has duplicate controls",
+            ],
+        ),
+        (
             {"key": "NIST_CSF_2_0", "controls": ["PR_DS_02"], "mappings": []},
             ["mappings must be an object"],
         ),
@@ -189,6 +218,8 @@ def testMappingErrors_withUnknownEntryAndControl_returnsEveryError(
         "controlsEmpty",
         "controlsMixedTypes",
         "controlsUnhashable",
+        "controlsAndMappingsMalformed",
+        "controlsAndMappingEntriesMalformed",
         "mappingsList",
         "mappingsString",
         "mappingValueNotAList",
