@@ -24,6 +24,11 @@ After the merge, the `categories` of `WEB_SERVICE/WEB/_HIGH/WEB_XSS` holds
   each entry is evidence against. Every control listed in a `mappings` value must
   be one of `controls`.
 
+Register the standard and its control keys in the reporting engine before or
+alongside its mapping file. The KB tests validate the file's structure and
+internal references. At import, the engine skips files for unregistered
+standards and omits mappings to unregistered controls.
+
 The standards that existed before this folder keep their mappings in `meta.json`.
 
 A mapping file takes effect:
