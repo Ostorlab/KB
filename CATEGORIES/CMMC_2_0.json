@@ -22,15 +22,13 @@
       "SI_L1_B_1_XII"
     ],
     "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
-      "AC_L1_B_1_I",
-      "AC_L1_B_1_IV"
+      "AC_L1_B_1_I"
     ],
     "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
       "SC_L2_3_13_8"
     ],
     "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
-      "AC_L1_B_1_I",
-      "AC_L1_B_1_IV"
+      "AC_L1_B_1_I"
     ],
     "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
       "AC_L1_B_1_I",
