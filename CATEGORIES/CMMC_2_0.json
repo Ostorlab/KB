@@ -1,0 +1,51 @@
+{
+  "key": "CMMC_2_0",
+  "controls": [
+    "AC_L1_B_1_I",
+    "AC_L1_B_1_II",
+    "AC_L1_B_1_IV",
+    "IA_L1_B_1_V",
+    "IA_L1_B_1_VI",
+    "SC_L1_B_1_X",
+    "SI_L1_B_1_XII",
+    "SI_L1_B_1_XIII",
+    "AC_L2_3_1_5",
+    "IA_L2_3_5_3",
+    "RA_L2_3_11_2",
+    "SC_L2_3_13_8"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "SC_L2_3_13_8"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "SI_L1_B_1_XII"
+    ],
+    "WEB_SERVICE/CLOUD/_MEDIUM/AWS_S3_PUBLIC_FILELIST_ENABLED": [
+      "AC_L1_B_1_I"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "SC_L2_3_13_8"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/EXPOSED_FIREBASE_DB": [
+      "AC_L1_B_1_I"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "AC_L1_B_1_I",
+      "AC_L1_B_1_II",
+      "AC_L2_3_1_5"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "SC_L2_3_13_8"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "SC_L2_3_13_8"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "SC_L2_3_13_8"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "AC_L1_B_1_I"
+    ]
+  }
+}
