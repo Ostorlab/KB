@@ -1,0 +1,65 @@
+{
+  "key": "CIS_CONTROLS_8_1",
+  "controls": [
+    "1",
+    "2",
+    "3",
+    "3_10",
+    "4",
+    "5",
+    "6",
+    "7",
+    "7_4",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "16_4",
+    "17",
+    "18"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/ANDROID/_LOW/APK_USES_CLEAR_TEXT_TRAFFIC": [
+      "3_10"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "7_4",
+      "16_4"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "3"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "3"
+    ],
+    "WEB_SERVICE/TLS/_MEDIUM/HOSTNAME_MISMATCH": [
+      "3_10"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "6"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "4"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_DEPRECATED_PROTOCOL": [
+      "3_10"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_HTTP": [
+      "3_10"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "3_10"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "6"
+    ]
+  }
+}
