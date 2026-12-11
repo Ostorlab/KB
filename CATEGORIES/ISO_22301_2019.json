@@ -1,0 +1,16 @@
+{
+  "key": "ISO_22301_2019",
+  "controls": [
+    "8_2_2",
+    "8_2_3",
+    "8_3",
+    "8_4",
+    "8_5",
+    "8_6"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "8_3"
+    ]
+  }
+}
