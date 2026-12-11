@@ -1,0 +1,25 @@
+{
+  "key": "NIST_AI_RMF_1_0",
+  "controls": [
+    "GOVERN_6_1",
+    "MAP_4_1",
+    "MEASURE_2_4",
+    "MEASURE_2_7",
+    "MEASURE_2_10",
+    "MANAGE_4_1"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "MEASURE_2_10"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "MEASURE_2_10"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "MEASURE_2_7"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "MEASURE_2_7"
+    ]
+  }
+}
