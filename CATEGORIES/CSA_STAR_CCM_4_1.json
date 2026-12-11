@@ -1,0 +1,47 @@
+{
+  "key": "CSA_STAR_CCM_4_1",
+  "controls": [
+    "AIS",
+    "BCR",
+    "CCC",
+    "CEK",
+    "DSP",
+    "IAM",
+    "IVS",
+    "LOG",
+    "SEF",
+    "TVM"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_ALGO": [
+      "CEK"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/CRYPTO_INSECURE_CIPHER_MODE": [
+      "CEK"
+    ],
+    "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT": [
+      "TVM"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "DSP"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "DSP"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "IAM"
+    ],
+    "WEB_SERVICE/WEB/_LOW/DJANGO_DEBUG_MODE": [
+      "CCC"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/GRAPHQL_DEBUG_MODE": [
+      "CCC"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/TLS_INSECURE_CIPHER": [
+      "CEK"
+    ],
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "IAM"
+    ]
+  }
+}
