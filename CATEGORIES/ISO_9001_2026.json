@@ -1,0 +1,13 @@
+{
+  "key": "ISO_9001_2026",
+  "controls": [
+    "7_5_3",
+    "DOCUMENT_CHANGE_EVIDENCE",
+    "DOCUMENT_RECOVERY_EVIDENCE"
+  ],
+  "mappings": {
+    "WEB_SERVICE/WEB/_MEDIUM/WEB_INSECURE_ACCESS_CONTROL": [
+      "7_5_3"
+    ]
+  }
+}
