@@ -1,0 +1,26 @@
+{
+  "key": "AGENTIC_TRUST_CONTROLS",
+  "controls": [
+    "AID",
+    "AID_01",
+    "TUE",
+    "RII",
+    "MEM",
+    "MAS",
+    "HOA",
+    "RBM",
+    "SCP",
+    "ADV",
+    "OUT",
+    "RES",
+    "GOV"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "RES"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "TUE"
+    ]
+  }
+}
