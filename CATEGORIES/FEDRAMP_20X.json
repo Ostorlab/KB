@@ -1,0 +1,18 @@
+{
+  "key": "FEDRAMP_20X",
+  "controls": [
+    "KSI_CNA_ULN",
+    "KSI_IAM_AAM",
+    "KSI_IAM_APM",
+    "KSI_IAM_ELP",
+    "KSI_IAM_JIT",
+    "KSI_IAM_SNU",
+    "KSI_INR_RIR",
+    "SDR_CSX_KSI"
+  ],
+  "mappings": {
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "KSI_IAM_ELP"
+    ]
+  }
+}
