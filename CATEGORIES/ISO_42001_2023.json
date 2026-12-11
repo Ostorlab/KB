@@ -1,0 +1,18 @@
+{
+  "key": "ISO_42001_2023",
+  "controls": [
+    "A_5",
+    "A_6_2_4",
+    "A_6_2_6",
+    "A_7",
+    "A_10"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/COMMON/_MEDIUM/INSECURE_STORAGE": [
+      "A_7"
+    ],
+    "MOBILE_CLIENT/COMMON/_MEDIUM/LEAKING_CREDENTIALS_LOGS": [
+      "A_7"
+    ]
+  }
+}
