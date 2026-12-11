@@ -1,0 +1,22 @@
+{
+  "key": "EU_AI_ACT",
+  "controls": [
+    "ARTICLE_9",
+    "ARTICLE_12",
+    "ARTICLE_15_4",
+    "ARTICLE_15_5",
+    "ARTICLE_72",
+    "ARTICLE_73"
+  ],
+  "mappings": {
+    "MOBILE_CLIENT/COMMON/_LOW/REGEX_DOS": [
+      "ARTICLE_15_4"
+    ],
+    "WEB_SERVICE/WEB/_CRITICAL/WEB_SQL_INJECTION": [
+      "ARTICLE_15_5"
+    ],
+    "WEB_SERVICE/WEB/_HIGH/INSECURE_AUTHORIZATION_RESTRICTION": [
+      "ARTICLE_15_5"
+    ]
+  }
+}
