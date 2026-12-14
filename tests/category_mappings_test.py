@@ -244,3 +244,20 @@ def testCategoryMappingFile_eachFile_hasNoError(mapping_path: pathlib.Path) -> N
     data = json.loads(mapping_path.read_text(encoding="utf-8"))
 
     assert _mapping_errors(data, mapping_path.stem, KB_ROOT) == []
+
+
+def testCisControls81_outdatedComponent_doesNotAssessPatchingOrInventory() -> None:
+    data = json.loads((KB_ROOT / "CATEGORIES/CIS_CONTROLS_8_1.json").read_text())
+    entry = "MOBILE_CLIENT/COMMON/_LOW/OUTDATED_VULNERABLE_COMPONENT"
+
+    assert {"7_4", "16_4"} <= set(data["controls"])
+    assert {"7_4", "16_4"}.isdisjoint(data["mappings"].get(entry, []))
+
+
+def testNist800171R3_transportFindings_doNotAssessStoredData() -> None:
+    data = json.loads((KB_ROOT / "CATEGORIES/NIST_SP_800_171_R3.json").read_text())
+
+    assert {"03_13_08", "03_13_08_STORAGE"} <= set(data["controls"])
+    transport = [ids for ids in data["mappings"].values() if "03_13_08" in ids]
+    assert len(transport) > 0
+    assert all("03_13_08_STORAGE" not in ids for ids in transport)
