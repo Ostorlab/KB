@@ -1,6 +1,9 @@
 {
   "key": "FEDRAMP_20X",
   "controls": [
+    "KSI_CMT_LMC",
+    "KSI_CNA_RNT",
+    "KSI_SVC_SIN",
     "KSI_CNA_ULN",
     "KSI_IAM_AAM",
     "KSI_IAM_APM",

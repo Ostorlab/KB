@@ -1,0 +1,9 @@
+{
+  "key": "FEDRAMP_20X_CLASS_A",
+  "controls": [
+    "KSI_CMT_LMC",
+    "KSI_CNA_RNT",
+    "KSI_SVC_SIN"
+  ],
+  "mappings": {}
+}

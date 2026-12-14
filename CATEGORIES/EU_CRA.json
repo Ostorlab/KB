@@ -33,7 +33,11 @@
     "ART_13_14",
     "ART_13_17",
     "ART_13_21",
-    "ART_14_1"
+    "ART_14_1",
+    "ART_14_2",
+    "ART_14_3",
+    "ART_14_4",
+    "ART_14_8"
   ],
   "mappings": {
     "MOBILE_CLIENT/ANDROID/_HARDENING/APK_DEBUG": [
