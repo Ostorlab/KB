@@ -19,7 +19,7 @@ CATEGORY_GROUPS = [
     "OWASP_MASVS_RESILIENCE",
     "CWE_TOP_25",
     "GDPR",
-    "CCPA",
+    "CCPA_CONTROLS",
     "PCI_STANDARDS",
     "OWASP_ASVS_L1",
     "OWASP_ASVS_L2",
@@ -32,7 +32,7 @@ CATEGORY_GROUPS = [
     "OWASP_TOP_10",
     "OWASP_MOBILE_TOP_10",
     "OWASP_TOP_10_2025",
-    "OWASP_API_TOP_10",
+    "OWASP_API_TOP_10_2023",
 ]
 
 OWASP_MASVS_L1 = [
@@ -1269,7 +1269,7 @@ def testMetaFiles_always_namesOfTheTitlesShouldAllBeUnique() -> None:
         ("OWASP_MASVS_RESILIENCE", OWASP_MASVS_RESILIENCE),
         ("CWE_TOP_25", CWE_TOP_25),
         ("GDPR", GDPR),
-        ("CCPA", CCPA),
+        ("CCPA_CONTROLS", CCPA),
         ("PCI_STANDARDS", PCI_STANDARDS),
         ("OWASP_ASVS_L1", OWASP_ASVS_L1),
         ("OWASP_ASVS_L2", OWASP_ASVS_L2),
@@ -1281,7 +1281,7 @@ def testMetaFiles_always_namesOfTheTitlesShouldAllBeUnique() -> None:
         ("OWASP_TOP_10", OWASP_TOP_10),
         ("OWASP_MOBILE_TOP_10", OWASP_MOBILE_TOP_10),
         ("OWASP_TOP_10_2025", OWASP_TOP_10_2025),
-        ("OWASP_API_TOP_10", OWASP_API_TOP_10),
+        ("OWASP_API_TOP_10_2023", OWASP_API_TOP_10),
     ],
 )
 def testJsonFiles_allFilesHaveCorrectCategories_testPasses(
@@ -1301,6 +1301,7 @@ def testJsonFiles_allFilesHaveCorrectCategories_testPasses(
             categories = json_data.get("categories", {})
             standard_categories = categories.get(category, [])
 
+            assert len(standard_categories) == len(set(standard_categories)), json_file
             for standard_category in standard_categories:
                 assert standard_category in expected_categories
 
@@ -1319,6 +1320,7 @@ def testJsonFiles_whenFileHasCategories_shouldBeValid() -> None:
 
             categories = json_data.get("categories", {})
 
+            assert not set(json_data).intersection(CATEGORY_GROUPS), json_file
             assert (
                 all(group_key in CATEGORY_GROUPS for group_key in categories) is True
             ), [
