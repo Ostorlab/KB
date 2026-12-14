@@ -1320,6 +1320,7 @@ def testJsonFiles_whenFileHasCategories_shouldBeValid() -> None:
 
             categories = json_data.get("categories", {})
 
+            assert not set(json_data).intersection(CATEGORY_GROUPS), json_file
             assert (
                 all(group_key in CATEGORY_GROUPS for group_key in categories) is True
             ), [
