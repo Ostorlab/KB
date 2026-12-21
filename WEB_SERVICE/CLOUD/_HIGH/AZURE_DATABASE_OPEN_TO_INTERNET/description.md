@@ -1,0 +1,22 @@
+The managed databases of Azure, such as SQL Database, PostgreSQL, MySQL and Redis, have their own firewall. It refuses every connection until a rule allows a range of addresses.
+
+A rule from `0.0.0.0` to `255.255.255.255` accepts **every address on the internet**. The name of the server is a public domain name, so an attacker who finds it can connect and:
+
+- Try passwords, or credentials stolen elsewhere, without any limit from the network.
+- Use a connection string that was leaked in source code or in a log, from anywhere.
+- Exploit a vulnerability of the database before it is corrected.
+
+This rule is often added to make a first test work, and stays afterwards.
+
+The following configuration opens a SQL server to the internet:
+
+=== "Terraform"
+
+	```hcl
+	resource "azurerm_mssql_firewall_rule" "everyone" {
+	  name             = "everyone"
+	  server_id        = azurerm_mssql_server.shop.id
+	  start_ip_address = "0.0.0.0"
+	  end_ip_address   = "255.255.255.255"
+	}
+	```

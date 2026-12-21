@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An Azure container registry lets anyone download its images without an account, which can expose source code, configuration and secrets.",
+  "references": {
+    "Azure: Make your container registry content publicly available": "https://learn.microsoft.com/en-us/azure/container-registry/anonymous-pull-access",
+    "Terraform: azurerm_container_registry": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/container_registry",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Azure container registry open to anonymous downloads",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The Kubernetes API of an AKS cluster accepts connections from any address, which exposes the control plane of the cluster to the internet.",
+  "references": {
+    "Azure: Secure access to the API server using authorized IP address ranges": "https://learn.microsoft.com/en-us/azure/aks/api-server-authorized-ip-ranges",
+    "Azure: Create a private AKS cluster": "https://learn.microsoft.com/en-us/azure/aks/private-clusters",
+    "Terraform: azurerm_kubernetes_cluster": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/kubernetes_cluster",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Azure AKS cluster API endpoint open to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

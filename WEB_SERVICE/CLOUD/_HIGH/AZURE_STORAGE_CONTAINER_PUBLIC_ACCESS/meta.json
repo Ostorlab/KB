@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "A storage container lets anyone read its files without an account, which can expose backups, exports or documents.",
+  "references": {
+    "Azure: Configure anonymous read access for containers and blobs": "https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-configure",
+    "Azure: Prevent anonymous read access to containers and blobs": "https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent",
+    "Terraform: azurerm_storage_container": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/storage_container",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html"
+  },
+  "title": "Azure storage container open to anonymous access",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
