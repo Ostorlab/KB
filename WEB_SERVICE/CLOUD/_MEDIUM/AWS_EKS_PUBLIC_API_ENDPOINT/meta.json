@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The Kubernetes API endpoint of an EKS cluster accepts connections from any address, which exposes the control plane of the cluster to the internet.",
+  "references": {
+    "AWS: EKS cluster API server endpoint": "https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html",
+    "Terraform: aws_eks_cluster": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/eks_cluster",
+    "CloudFormation: AWS::EKS::Cluster ResourcesVpcConfig": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-eks-cluster-resourcesvpcconfig.html",
+    "CWE-668: Exposure of Resource to Wrong Sphere": "https://cwe.mitre.org/data/definitions/668.html"
+  },
+  "title": "AWS EKS cluster API endpoint open to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
