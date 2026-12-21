@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "A service account has the Owner or the Editor role, so the compromise of one application gives control of the whole project.",
+  "references": {
+    "Google Cloud: Roles and permissions": "https://docs.cloud.google.com/iam/docs/roles-overview",
+    "Google Cloud: Best practices for using service accounts": "https://docs.cloud.google.com/iam/docs/best-practices-service-accounts",
+    "Terraform: google_project_iam": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/google_project_iam",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "Google Cloud service account with a basic role",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+To administer machines, use Identity-Aware Proxy. It checks the identity of each person before the connection, and the machines need no external address. The firewall then accepts only the addresses of this service:
+
+=== "Terraform"
+
+	```hcl
+	resource "google_compute_firewall" "ssh" {
+	  name          = "ssh-from-identity-aware-proxy"
+	  network       = google_compute_network.main.name
+	  source_ranges = ["35.235.240.0/20"]
+	  target_tags   = ["administered"]
+
+	  allow {
+	    protocol = "tcp"
+	    ports    = ["22"]
+	  }
+	}
+	```
+
+For a service used by other machines, such as a database, allow their service account instead of an address range:
+
+=== "Terraform"
+
+	```hcl
+	resource "google_compute_firewall" "postgres" {
+	  name                    = "postgres"
+	  network                 = google_compute_network.main.name
+	  source_service_accounts = [google_service_account.application.email]
+	  target_service_accounts = [google_service_account.database.email]
+
+	  allow {
+	    protocol = "tcp"
+	    ports    = ["5432"]
+	  }
+	}
+	```
+
+- Create the machines without an external address when they do not serve the public.
+- Delete the rules of the network named `default`. Two of them, `default-allow-ssh` and `default-allow-rdp`, open SSH and Remote Desktop to the internet.

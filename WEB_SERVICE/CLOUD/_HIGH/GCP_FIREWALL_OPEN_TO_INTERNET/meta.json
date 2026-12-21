@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "A firewall rule accepts connections from any address on a sensitive port, which exposes the service to attacks from the whole internet.",
+  "references": {
+    "Google Cloud: VPC firewall rules": "https://docs.cloud.google.com/firewall/docs/firewalls",
+    "Google Cloud: Using IAP for TCP forwarding": "https://docs.cloud.google.com/iap/docs/using-tcp-forwarding",
+    "Terraform: google_compute_firewall": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_firewall",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Google Cloud firewall exposes a sensitive port to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

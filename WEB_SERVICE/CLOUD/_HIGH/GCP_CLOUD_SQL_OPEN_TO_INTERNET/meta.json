@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "A Cloud SQL instance accepts connections from the whole internet, so only the credentials protect the data.",
+  "references": {
+    "Google Cloud: Authorize with authorized networks": "https://docs.cloud.google.com/sql/docs/postgres/authorize-networks",
+    "Google Cloud: Configure private IP": "https://docs.cloud.google.com/sql/docs/postgres/configure-private-services-access",
+    "Terraform: google_sql_database_instance": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/sql_database_instance",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Google Cloud SQL instance accepts every address",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

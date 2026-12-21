@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "A permission on a Google Cloud resource is given to everyone, which can expose its data or let anyone use it.",
+  "references": {
+    "Google Cloud: IAM principals": "https://docs.cloud.google.com/iam/docs/principals-overview",
+    "Google Cloud: Restricting identities by domain": "https://docs.cloud.google.com/organization-policy/restrict-domains",
+    "Terraform: google_pubsub_topic_iam": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/pubsub_topic_iam",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html"
+  },
+  "title": "Google Cloud resource open to public access",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
