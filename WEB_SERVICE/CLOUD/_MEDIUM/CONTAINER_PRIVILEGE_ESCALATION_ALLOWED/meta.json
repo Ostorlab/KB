@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The container explicitly allows its processes to gain more privileges than their parent, which can let an attacker become root inside the container.",
+  "references": {
+    "Kubernetes: Configure a Security Context for a Pod or Container": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "Kubernetes: Pod Security Standards": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "Linux kernel: No New Privileges flag": "https://docs.kernel.org/userspace-api/no_new_privs.html",
+    "Docker: Running containers": "https://docs.docker.com/engine/containers/run/",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "Container allows privilege escalation",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

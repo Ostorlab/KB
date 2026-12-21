@@ -1,0 +1,27 @@
+{
+  "risk_rating": "high",
+  "short_description": "A Kubernetes binding grants the cluster-admin role, so a compromise of the user or workload that receives it can give full control of the cluster.",
+  "references": {
+    "Kubernetes: Using RBAC Authorization": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "Kubernetes: RBAC Good Practices": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "Kubernetes cluster-admin role granted by a binding",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
