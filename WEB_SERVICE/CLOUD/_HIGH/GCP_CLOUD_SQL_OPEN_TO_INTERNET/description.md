@@ -1,4 +1,4 @@
-A Cloud SQL instance with a public address refuses every direct connection, except from the **authorized networks**. When this list contains `0.0.0.0/0`, the instance accepts connections from every address on the internet.
+A Cloud SQL instance with a public address refuses every direct connection, except from the **authorized networks**. When this list contains `0.0.0.0/0`, the instance accepts connections from every address on the internet. An AlloyDB instance with a public address works in the same way, with its list of authorized external networks.
 
 An attacker who finds the address can then:
 

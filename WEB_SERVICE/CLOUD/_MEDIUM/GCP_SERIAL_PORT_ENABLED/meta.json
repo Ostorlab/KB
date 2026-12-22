@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The serial console of a virtual machine accepts connections from any address, and no firewall rule applies to it.",
+  "references": {
+    "Google Cloud: Troubleshooting using the serial console": "https://cloud.google.com/compute/docs/troubleshooting/troubleshooting-using-serial-console",
+    "Google Cloud: Organization policy constraints": "https://cloud.google.com/resource-manager/docs/organization-policy/org-policy-constraints",
+    "Terraform: google_compute_instance": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_instance",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Google Cloud serial console open to every address",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

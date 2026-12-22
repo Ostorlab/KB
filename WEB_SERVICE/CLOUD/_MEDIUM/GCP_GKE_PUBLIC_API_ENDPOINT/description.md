@@ -1,4 +1,4 @@
-The **control plane** of a GKE cluster runs the Kubernetes API, which controls the whole cluster. When it has a public address, the list of authorized networks decides who can connect. With `0.0.0.0/0` in this list, or with a public address and no list, everyone can.
+The **control plane** of a GKE cluster runs the Kubernetes API, which controls the whole cluster. When it has a public address, the list of authorized networks decides who can connect. With `0.0.0.0/0` in this list, or with a public address and no list, everyone can. The setting `gcp_public_cidrs_access_enabled` accepts all the machines of Google Cloud, including the machines of other customers. An attacker only needs an account to get one.
 
 The API still requires valid credentials, so it does not give access by itself. But the network protection is missing, and an attacker can:
 

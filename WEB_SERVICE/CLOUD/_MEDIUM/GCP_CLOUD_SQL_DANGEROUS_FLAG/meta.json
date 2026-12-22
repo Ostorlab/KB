@@ -1,0 +1,30 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Cloud SQL instance turns on an option that lets a query run code, reach other databases, create accounts or read the files of the application.",
+  "references": {
+    "Google Cloud: Configure database flags for SQL Server": "https://cloud.google.com/sql/docs/sqlserver/flags",
+    "Google Cloud: Configure database flags for MySQL": "https://cloud.google.com/sql/docs/mysql/flags",
+    "Microsoft: External scripts enabled": "https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/external-scripts-enabled-server-configuration-option",
+    "Microsoft: Security best practices with contained databases": "https://learn.microsoft.com/en-us/sql/relational-databases/databases/security-best-practices-with-contained-databases",
+    "Terraform: google_sql_database_instance": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/sql_database_instance",
+    "CWE-250: Execution with Unnecessary Privileges": "https://cwe.mitre.org/data/definitions/250.html"
+  },
+  "title": "Cloud SQL option gives more power to the database users",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_8"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

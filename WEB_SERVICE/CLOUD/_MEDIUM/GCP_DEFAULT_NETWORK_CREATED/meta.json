@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A project keeps the default network of Google Cloud, whose firewall opens SSH and RDP to the whole internet.",
+  "references": {
+    "Google Cloud: Pre-populated rules in the default network": "https://cloud.google.com/firewall/docs/firewalls",
+    "Google Cloud: Organization policy constraints": "https://cloud.google.com/resource-manager/docs/organization-policy/org-policy-constraints",
+    "Terraform: google_project": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/google_project",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Google Cloud project with the default network",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
