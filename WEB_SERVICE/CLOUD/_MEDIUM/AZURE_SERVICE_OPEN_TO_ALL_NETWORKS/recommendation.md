@@ -1,0 +1,63 @@
+Refuse the networks that you do not name, and allow only the ones that need the service, such as your virtual network and your office:
+
+=== "Terraform"
+
+	```hcl
+	resource "azurerm_key_vault" "shop" {
+	  name                       = "example-shop"
+	  resource_group_name        = azurerm_resource_group.shop.name
+	  location                   = azurerm_resource_group.shop.location
+	  tenant_id                  = data.azurerm_client_config.current.tenant_id
+	  sku_name                   = "standard"
+	  rbac_authorization_enabled = true
+
+	  network_acls {
+	    default_action             = "Deny"
+	    bypass                     = "AzureServices"
+	    ip_rules                   = ["203.0.113.0/24"]
+	    virtual_network_subnet_ids = [azurerm_subnet.application.id]
+	  }
+	}
+	```
+
+When only applications in your virtual network use the service, turn off its public access and connect them through a private endpoint:
+
+=== "Terraform"
+
+	```hcl
+	resource "azurerm_cosmosdb_account" "orders" {
+	  name                          = "example-shop-orders"
+	  resource_group_name           = azurerm_resource_group.shop.name
+	  location                      = azurerm_resource_group.shop.location
+	  offer_type                    = "Standard"
+	  public_network_access_enabled = false
+
+	  consistency_policy {
+	    consistency_level = "Session"
+	  }
+
+	  geo_location {
+	    location          = azurerm_resource_group.shop.location
+	    failover_priority = 0
+	  }
+	}
+
+	resource "azurerm_private_endpoint" "orders" {
+	  name                = "orders"
+	  resource_group_name = azurerm_resource_group.shop.name
+	  location            = azurerm_resource_group.shop.location
+	  subnet_id           = azurerm_subnet.database.id
+
+	  private_service_connection {
+	    name                           = "orders"
+	    private_connection_resource_id = azurerm_cosmosdb_account.orders.id
+	    subresource_names              = ["Sql"]
+	    is_manual_connection           = false
+	  }
+	}
+	```
+
+- Before the change, check where your deployment pipeline runs. It also needs access, for example to create the secrets of the vault.
+- For Azure Cache for Redis, one firewall rule is enough to refuse all the other addresses.
+- A private endpoint does not close the public address by itself. Turn off the public access as well.
+- Use identities instead of access keys, so that there is no key to steal.

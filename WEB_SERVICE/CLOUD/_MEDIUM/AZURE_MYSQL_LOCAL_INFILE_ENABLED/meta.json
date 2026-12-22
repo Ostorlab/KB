@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The parameter `local_infile` is on, so a malicious query can read the files of the application that sends it.",
+  "references": {
+    "Azure: Server parameters in Azure Database for MySQL": "https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-server-parameters",
+    "MariaDB: LOAD DATA INFILE": "https://mariadb.com/docs/server/reference/sql-statements/data-manipulation/inserting-loading-data/load-data-into-tables-or-index/load-data-infile",
+    "PHP: Configuration of mysqli": "https://www.php.net/manual/en/mysqli.configuration.php",
+    "Terraform: azurerm_mysql_flexible_server_configuration": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/mysql_flexible_server_configuration",
+    "CWE-552: Files or Directories Accessible to External Parties": "https://cwe.mitre.org/data/definitions/552.html"
+  },
+  "title": "Azure Database for MySQL allows the loading of client files",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_8"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

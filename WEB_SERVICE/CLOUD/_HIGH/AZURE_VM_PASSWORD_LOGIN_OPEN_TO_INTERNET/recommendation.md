@@ -1,0 +1,51 @@
+Refuse passwords, and use an SSH key:
+
+=== "Terraform"
+
+	```hcl
+	resource "azurerm_linux_virtual_machine" "tools" {
+	  name                            = "tools"
+	  resource_group_name             = azurerm_resource_group.shop.name
+	  location                        = azurerm_resource_group.shop.location
+	  size                            = "Standard_B2s"
+	  network_interface_ids           = [azurerm_network_interface.tools.id]
+	  admin_username                  = "operator"
+	  disable_password_authentication = true
+
+	  admin_ssh_key {
+	    username   = "operator"
+	    public_key = file("keys/operator.pub")
+	  }
+
+	  os_disk {
+	    caching              = "ReadWrite"
+	    storage_account_type = "Standard_LRS"
+	  }
+
+	  source_image_id = data.azurerm_shared_image.ubuntu.id
+	}
+	```
+
+Then close the SSH port to the internet. Allow the address range of your office or of your VPN only:
+
+=== "Terraform"
+
+	```hcl
+	resource "azurerm_network_security_rule" "ssh" {
+	  name                        = "ssh"
+	  resource_group_name         = azurerm_resource_group.shop.name
+	  network_security_group_name = azurerm_network_security_group.tools.name
+	  priority                    = 100
+	  direction                   = "Inbound"
+	  access                      = "Allow"
+	  protocol                    = "Tcp"
+	  source_address_prefix       = "203.0.113.0/24"
+	  source_port_range           = "*"
+	  destination_address_prefix  = "*"
+	  destination_port_range      = "22"
+	}
+	```
+
+- Azure Bastion gives access to the machines without a public address and without an open port.
+- Terraform replaces the machine when `disable_password_authentication` changes. To keep it, set `PasswordAuthentication no` in the configuration of the SSH server first.
+- Read `/var/log/auth.log` on the machine, and look for successful logins from unknown addresses.

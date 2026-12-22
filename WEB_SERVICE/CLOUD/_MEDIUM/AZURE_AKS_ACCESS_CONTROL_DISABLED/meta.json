@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "Kubernetes RBAC is turned off in an AKS cluster, so every user and every workload has full control of the cluster.",
+  "references": {
+    "Azure: Access and identity options for AKS": "https://learn.microsoft.com/en-us/azure/aks/concepts-identity",
+    "Kubernetes: Using RBAC Authorization": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "Terraform: azurerm_kubernetes_cluster": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/kubernetes_cluster",
+    "CWE-862: Missing Authorization": "https://cwe.mitre.org/data/definitions/862.html"
+  },
+  "title": "Azure AKS cluster without access control",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
