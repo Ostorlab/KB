@@ -1,0 +1,35 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A database, a cache or a message broker answers every client of its network without a password or a signature, so one compromised machine is enough to read all its data.",
+  "references": {
+    "AWS: Enabling IAM database authentication in Amazon Neptune": "https://docs.aws.amazon.com/neptune/latest/userguide/iam-auth-enable.html",
+    "AWS: Role-Based Access Control in ElastiCache": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Clusters.RBAC.html",
+    "AWS: Authentication and authorization for Amazon MSK": "https://docs.aws.amazon.com/msk/latest/developerguide/kafka_apis_iam.html",
+    "Terraform: aws_neptune_cluster": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/neptune_cluster",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "AWS data store without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2",
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

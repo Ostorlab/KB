@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Lambda function accepts the calls of an AWS service without saying for which account or resource, so anyone with an AWS account can use this service to call it.",
+  "references": {
+    "AWS: Granting Lambda function access to AWS services": "https://docs.aws.amazon.com/lambda/latest/dg/permissions-function-services.html",
+    "AWS: The confused deputy problem": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html",
+    "Terraform: aws_lambda_permission": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/lambda_permission",
+    "CloudFormation: AWS::Lambda::Permission": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-lambda-permission.html",
+    "CWE-441: Unintended Proxy or Intermediary ('Confused Deputy')": "https://cwe.mitre.org/data/definitions/441.html"
+  },
+  "title": "AWS Lambda function can be called through other accounts",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

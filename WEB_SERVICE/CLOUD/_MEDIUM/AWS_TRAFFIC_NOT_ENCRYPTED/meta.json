@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An AWS service sends or accepts data without TLS, so anyone on the path of the traffic can read it and change it.",
+  "references": {
+    "AWS: ElastiCache in-transit encryption (TLS)": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/in-transit-encryption.html",
+    "AWS: Amazon MSK encryption": "https://docs.aws.amazon.com/msk/latest/developerguide/msk-encryption.html",
+    "Terraform: aws_elasticache_replication_group": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/elasticache_replication_group",
+    "CloudFormation: AWS::MSK::Cluster EncryptionInTransit": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-msk-cluster-encryptionintransit.html",
+    "CWE-319: Cleartext Transmission of Sensitive Information": "https://cwe.mitre.org/data/definitions/319.html"
+  },
+  "title": "AWS service traffic not encrypted",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}

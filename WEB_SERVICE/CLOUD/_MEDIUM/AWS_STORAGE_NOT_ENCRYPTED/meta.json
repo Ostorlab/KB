@@ -1,6 +1,6 @@
 {
   "risk_rating": "medium",
-  "short_description": "A database or a disk is created without encryption at rest, so its data can be read by anyone who obtains the storage, a snapshot or a backup.",
+  "short_description": "A database, a disk or another storage is created without encryption at rest, so its data can be read by anyone who obtains the storage, a snapshot or a backup.",
   "references": {
     "AWS: Encrypting Amazon RDS resources": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html",
     "AWS: Amazon EBS encryption": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-encryption.html",

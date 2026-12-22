@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An IoT policy lets a device use every topic, so one stolen certificate is enough to read the messages of all the devices and to send them commands.",
+  "references": {
+    "AWS: AWS IoT Core policy variables": "https://docs.aws.amazon.com/iot/latest/developerguide/iot-policy-variables.html",
+    "AWS: Security best practices in AWS IoT Core": "https://docs.aws.amazon.com/iot/latest/developerguide/security-best-practices.html",
+    "Terraform: aws_iot_policy": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iot_policy",
+    "CloudFormation: AWS::IoT::Policy": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-iot-policy.html",
+    "CWE-862: Missing Authorization": "https://cwe.mitre.org/data/definitions/862.html"
+  },
+  "title": "AWS IoT policy opens every topic to each device",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_862"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

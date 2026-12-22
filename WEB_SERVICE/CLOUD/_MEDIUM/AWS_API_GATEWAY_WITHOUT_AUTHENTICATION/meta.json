@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A public method of API Gateway calls an AWS service directly and has no authorization, so anyone on the internet uses this service with the rights of the API.",
+  "references": {
+    "AWS: Control and manage access to REST APIs in API Gateway": "https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-control-access-to-api.html",
+    "AWS: Integrate a REST API with an AWS service": "https://docs.aws.amazon.com/apigateway/latest/developerguide/getting-started-aws-proxy.html",
+    "Terraform: aws_api_gateway_method": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/api_gateway_method",
+    "CloudFormation: AWS::ApiGateway::Method": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-apigateway-method.html",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "AWS API Gateway calls an AWS service without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

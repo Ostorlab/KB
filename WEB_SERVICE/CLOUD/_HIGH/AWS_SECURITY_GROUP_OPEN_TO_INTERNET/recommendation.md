@@ -63,3 +63,4 @@ For a service used by another resource of the same network, such as a database, 
 - To administer EC2 instances, use Session Manager. It needs no open port at all.
 - Place databases and internal services in private subnets, so that a mistake in a security group does not expose them.
 - Check the IPv6 rules as well. A rule on `::/0` exposes the service in the same way.
+- In an EKS node group, give the setting `source_security_group_ids` together with the SSH key, or remove the key.

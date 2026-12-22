@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A public load balancer or a CloudFront distribution answers HTTP requests instead of redirecting them to HTTPS, so the traffic of the visitors can be read and changed.",
+  "references": {
+    "AWS: Redirect actions of an Application Load Balancer": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/rule-action-types.html",
+    "AWS: Require HTTPS between viewers and CloudFront": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/using-https-viewers-to-cloudfront.html",
+    "Terraform: aws_lb_listener": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/lb_listener",
+    "CloudFormation: AWS::ElasticLoadBalancingV2::Listener": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-elasticloadbalancingv2-listener.html",
+    "CWE-319: Cleartext Transmission of Sensitive Information": "https://cwe.mitre.org/data/definitions/319.html"
+  },
+  "title": "AWS public entry point accepts HTTP",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}
