@@ -1,0 +1,27 @@
+{
+  "risk_rating": "low",
+  "short_description": "A workflow gives its token the permission to change everything in the repository, so one compromised action or dependency is enough to push code or publish a release.",
+  "references": {
+    "GitHub: Controlling permissions for GITHUB_TOKEN": "https://docs.github.com/en/actions/tutorials/authenticate-with-github_token",
+    "GitHub: Secure use reference": "https://docs.github.com/en/actions/reference/security/secure-use",
+    "CWE-272: Least Privilege Violation": "https://cwe.mitre.org/data/definitions/272.html"
+  },
+  "title": "GitHub Actions token with every permission",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
