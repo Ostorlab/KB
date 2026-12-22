@@ -19,6 +19,33 @@ Make the container private, and refuse anonymous access for the whole storage ac
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource files 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+	  name: 'exampleshopfiles'
+	  location: location
+	  kind: 'StorageV2'
+	  sku: {
+	    name: 'Standard_ZRS'
+	  }
+	  properties: {
+	    allowBlobPublicAccess: false
+	  }
+
+	  resource blobs 'blobServices' = {
+	    name: 'default'
+
+	    resource invoices 'containers' = {
+	      name: 'invoices'
+	      properties: {
+	        publicAccess: 'None'
+	      }
+	    }
+	  }
+	}
+	```
+
 Give access to the applications that need the files with a role on the container:
 
 === "Terraform"

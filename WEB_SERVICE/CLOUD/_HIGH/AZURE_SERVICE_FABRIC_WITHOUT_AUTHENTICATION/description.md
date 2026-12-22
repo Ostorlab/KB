@@ -29,3 +29,16 @@ The following cluster has no certificate:
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    managementEndpoint: 'http://shop.westeurope.cloudapp.azure.com:19080'
+	    nodeTypes: nodeTypes
+	  }
+	}
+	```

@@ -28,6 +28,33 @@ Create the cluster with RBAC, and manage the users with Microsoft Entra ID:
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource cluster 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	  name: 'shop'
+	  location: location
+	  identity: {
+	    type: 'SystemAssigned'
+	  }
+	  properties: {
+	    dnsPrefix: 'shop'
+	    enableRBAC: true
+	    apiServerAccessProfile: {
+	      enablePrivateCluster: true
+	    }
+	    agentPoolProfiles: [
+	      {
+	        name: 'system'
+	        mode: 'System'
+	        count: 3
+	        vmSize: 'Standard_D2s_v5'
+	      }
+	    ]
+	  }
+	}
+	```
+
 - This setting cannot be changed on an existing cluster: Terraform replaces the cluster. Create a new one next to it, and move the applications one by one.
 - Give each application its own service account, with only the permissions that it uses.
 - Set `automountServiceAccountToken: false` for the applications that do not call the Kubernetes API.

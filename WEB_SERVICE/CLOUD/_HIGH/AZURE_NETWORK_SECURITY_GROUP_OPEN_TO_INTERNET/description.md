@@ -23,3 +23,29 @@ The following rule opens Remote Desktop to the whole internet:
 	  destination_port_range      = "3389"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'ssh'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 100
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '*'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '*'
+	          destinationPortRange: '22'
+	        }
+	      }
+	    ]
+	  }
+	}
+	```

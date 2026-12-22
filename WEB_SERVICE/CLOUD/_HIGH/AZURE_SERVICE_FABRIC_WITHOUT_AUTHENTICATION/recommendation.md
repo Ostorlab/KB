@@ -33,6 +33,23 @@ Create the cluster with a certificate, and let the administrators log in with Mi
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    certificate: {
+	      thumbprint: clusterCertificateThumbprint
+	      x509StoreName: 'My'
+	    }
+	    managementEndpoint: 'https://shop.westeurope.cloudapp.azure.com:19080'
+	    nodeTypes: nodeTypes
+	  }
+	}
+	```
+
 - Limit the ports 19000 and 19080 to the addresses of your administrators and of your deployment tools with a network security group.
 - For a new cluster, use a Service Fabric managed cluster. Azure creates and renews its certificates.
 - If the cluster was open to the internet, look for applications that you did not install, and replace the credentials that they could read.

@@ -11,6 +11,21 @@ Give the least powerful role that is enough, on the smallest scope. A pipeline t
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	targetScope = 'resourceGroup'
+
+	resource pipeline 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
+	  name: guid(resourceGroup().id, principalId, 'website-contributor')
+	  properties: {
+	    principalId: principalId
+	    principalType: 'ServicePrincipal'
+	    roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', 'de139f84-1756-47ae-9be6-808fbbe84772')
+	  }
+	}
+	```
+
 In a custom role, list the actions that are used:
 
 === "Terraform"

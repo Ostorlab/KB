@@ -18,6 +18,32 @@ Allow only the sources that need the service. For a service used by people, use 
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'ssh'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 100
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '203.0.113.0/24'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '*'
+	          destinationPortRange: '22'
+	        }
+	      }
+	    ]
+	  }
+	}
+	```
+
 For a service used by other machines, such as a database, allow their application security group instead of an address range:
 
 === "Terraform"

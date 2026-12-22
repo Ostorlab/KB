@@ -20,6 +20,37 @@ Refuse the networks that you do not name, and allow only the ones that need the 
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource secrets 'Microsoft.KeyVault/vaults@2023-07-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    tenantId: subscription().tenantId
+	    enableRbacAuthorization: true
+	    sku: {
+	      name: 'standard'
+	      family: 'A'
+	    }
+	    networkAcls: {
+	      bypass: 'AzureServices'
+	      defaultAction: 'Deny'
+	      ipRules: [
+	        {
+	          value: '203.0.113.0/24'
+	        }
+	      ]
+	      virtualNetworkRules: [
+	        {
+	          id: subnetId
+	        }
+	      ]
+	    }
+	  }
+	}
+	```
+
 When only applications in your virtual network use the service, turn off its public access and connect them through a private endpoint:
 
 === "Terraform"

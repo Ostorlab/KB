@@ -20,3 +20,16 @@ The following configuration opens a SQL server to the internet:
 	  end_ip_address   = "255.255.255.255"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource everyone 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
+	  parent: server
+	  name: 'everyone'
+	  properties: {
+	    startIpAddress: '0.0.0.0'
+	    endIpAddress: '255.255.255.255'
+	  }
+	}
+	```

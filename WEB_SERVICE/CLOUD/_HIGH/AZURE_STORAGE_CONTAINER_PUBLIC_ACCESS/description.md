@@ -27,3 +27,30 @@ The following configuration lets anyone list and read the files of a container:
 	  container_access_type = "container"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource files 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+	  name: 'exampleshopfiles'
+	  location: location
+	  kind: 'StorageV2'
+	  sku: {
+	    name: 'Standard_ZRS'
+	  }
+	  properties: {
+	    allowBlobPublicAccess: true
+	  }
+
+	  resource blobs 'blobServices' = {
+	    name: 'default'
+
+	    resource invoices 'containers' = {
+	      name: 'invoices'
+	      properties: {
+	        publicAccess: 'Container'
+	      }
+	    }
+	  }
+	}
+	```

@@ -26,6 +26,95 @@ Refuse passwords, and use an SSH key:
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'ssh'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 100
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '203.0.113.0/24'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '*'
+	          destinationPortRange: '22'
+	        }
+	      }
+	    ]
+	  }
+	}
+
+	resource address 'Microsoft.Network/publicIPAddresses@2024-05-01' = {
+	  name: 'worker'
+	  location: location
+	  sku: {
+	    name: 'Standard'
+	  }
+	  properties: {
+	    publicIPAllocationMethod: 'Static'
+	  }
+	}
+
+	resource network 'Microsoft.Network/networkInterfaces@2024-05-01' = {
+	  name: 'worker'
+	  location: location
+	  properties: {
+	    networkSecurityGroup: {
+	      id: shop.id
+	    }
+	    ipConfigurations: [
+	      {
+	        name: 'main'
+	        properties: {
+	          publicIPAddress: {
+	            id: address.id
+	          }
+	          subnet: {
+	            id: subnetId
+	          }
+	        }
+	      }
+	    ]
+	  }
+	}
+
+	resource worker 'Microsoft.Compute/virtualMachines@2024-07-01' = {
+	  name: 'worker'
+	  location: location
+	  properties: {
+	    osProfile: {
+	      computerName: 'worker'
+	      adminUsername: 'operator'
+	      linuxConfiguration: {
+	        disablePasswordAuthentication: true
+	        ssh: {
+	          publicKeys: [
+	            {
+	              path: '/home/operator/.ssh/authorized_keys'
+	              keyData: operatorPublicKey
+	            }
+	          ]
+	        }
+	      }
+	    }
+	    networkProfile: {
+	      networkInterfaces: [
+	        {
+	          id: network.id
+	        }
+	      ]
+	    }
+	  }
+	}
+	```
+
 Then close the SSH port to the internet. Allow the address range of your office or of your VPN only:
 
 === "Terraform"

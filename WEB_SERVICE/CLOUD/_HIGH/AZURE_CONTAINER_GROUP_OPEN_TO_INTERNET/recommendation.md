@@ -31,6 +31,33 @@ Expose only the port of the application. The containers of a group share the sam
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource cache 'Microsoft.ContainerInstance/containerGroups@2023-05-01' = {
+	  name: 'shop-cache'
+	  location: location
+	  properties: {
+	    osType: 'Linux'
+	    subnetIds: [
+	      {
+	        id: subnetId
+	      }
+	    ]
+	    ipAddress: {
+	      type: 'Private'
+	      ports: [
+	        {
+	          port: 6379
+	          protocol: 'TCP'
+	        }
+	      ]
+	    }
+	    containers: containers
+	  }
+	}
+	```
+
 When other machines of your network need the service, place the group in a subnet. It then has a private address only:
 
 === "Terraform"

@@ -36,3 +36,16 @@ The following configuration opens a SQL server and a Cosmos DB account to all of
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource everyAzureService 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
+	  parent: server
+	  name: 'AllowAllWindowsAzureIps'
+	  properties: {
+	    startIpAddress: '0.0.0.0'
+	    endIpAddress: '0.0.0.0'
+	  }
+	}
+	```

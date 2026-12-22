@@ -14,3 +14,16 @@ The following parameter allows the command:
 	  value               = "ON"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource localFiles 'Microsoft.DBforMySQL/flexibleServers/configurations@2023-12-30' = {
+	  parent: server
+	  name: 'local_infile'
+	  properties: {
+	    value: 'ON'
+	    source: 'user-override'
+	  }
+	}
+	```

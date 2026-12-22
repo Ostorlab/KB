@@ -32,6 +32,18 @@ Remove the rule, and connect your applications through your virtual network. Wit
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource application 'Microsoft.Sql/servers/virtualNetworkRules@2023-08-01' = {
+	  parent: server
+	  name: 'application'
+	  properties: {
+	    virtualNetworkSubnetId: subnetId
+	  }
+	}
+	```
+
 - Before the change, list the services that connect to the database, such as App Service, Azure Functions or Data Factory, and connect each one to the virtual network.
 - If a service cannot join the network, allow its outbound addresses only.
 - Use Microsoft Entra ID instead of passwords, so that a stolen connection string is not enough to log in.

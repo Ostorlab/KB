@@ -14,6 +14,19 @@ Refuse plain HTTP on the application. App Service then redirects each request to
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Web/sites@2024-04-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    serverFarmId: plan.id
+	    httpsOnly: true
+	  }
+	}
+	```
+
 On an Application Gateway, serve the application on a listener with a certificate, and keep the plain HTTP listener only to redirect:
 
 === "Terraform"

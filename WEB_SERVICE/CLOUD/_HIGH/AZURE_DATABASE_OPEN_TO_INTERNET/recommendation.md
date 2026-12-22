@@ -32,6 +32,19 @@ Turn off the public access of the server, and connect your applications through 
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource office 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
+	  parent: server
+	  name: 'office'
+	  properties: {
+	    startIpAddress: '203.0.113.10'
+	    endIpAddress: '203.0.113.10'
+	  }
+	}
+	```
+
 When the public access is needed, allow only known addresses, such as the ones of your office or your VPN:
 
 === "Terraform"

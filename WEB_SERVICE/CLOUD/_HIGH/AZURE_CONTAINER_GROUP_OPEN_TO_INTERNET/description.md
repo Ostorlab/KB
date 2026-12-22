@@ -43,3 +43,25 @@ The following group gives its database to the internet, next to the web applicat
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource cache 'Microsoft.ContainerInstance/containerGroups@2023-05-01' = {
+	  name: 'shop-cache'
+	  location: location
+	  properties: {
+	    osType: 'Linux'
+	    ipAddress: {
+	      type: 'Public'
+	      ports: [
+	        {
+	          port: 6379
+	          protocol: 'TCP'
+	        }
+	      ]
+	    }
+	    containers: containers
+	  }
+	}
+	```

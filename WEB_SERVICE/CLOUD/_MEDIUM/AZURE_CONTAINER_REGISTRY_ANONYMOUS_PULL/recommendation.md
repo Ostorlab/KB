@@ -18,5 +18,20 @@ Turn off the anonymous downloads, and give a role to the identities that use the
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource images 'Microsoft.ContainerRegistry/registries@2023-07-01' = {
+	  name: 'exampleshop'
+	  location: location
+	  sku: {
+	    name: 'Standard'
+	  }
+	  properties: {
+	    anonymousPullEnabled: false
+	  }
+	}
+	```
+
 - If some images are made for the public, publish them from a separate registry that contains nothing else.
 - Replace the secrets that the images contain, and give them to the containers when they start, for example from Azure Key Vault.

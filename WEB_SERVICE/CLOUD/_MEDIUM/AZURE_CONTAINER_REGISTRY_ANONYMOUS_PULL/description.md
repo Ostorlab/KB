@@ -21,3 +21,18 @@ The following registry is open to everyone:
 	  anonymous_pull_enabled = true
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource images 'Microsoft.ContainerRegistry/registries@2023-07-01' = {
+	  name: 'exampleshop'
+	  location: location
+	  sku: {
+	    name: 'Standard'
+	  }
+	  properties: {
+	    anonymousPullEnabled: true
+	  }
+	}
+	```

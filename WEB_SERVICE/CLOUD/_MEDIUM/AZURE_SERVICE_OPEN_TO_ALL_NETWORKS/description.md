@@ -51,3 +51,24 @@ The following vault, database and storage account accept every network. In the s
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource secrets 'Microsoft.KeyVault/vaults@2023-07-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    tenantId: subscription().tenantId
+	    enableRbacAuthorization: true
+	    sku: {
+	      name: 'standard'
+	      family: 'A'
+	    }
+	    networkAcls: {
+	      bypass: 'AzureServices'
+	      defaultAction: 'Allow'
+	    }
+	  }
+	}
+	```
