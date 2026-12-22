@@ -61,3 +61,13 @@ The following configurations make the files of a bucket public:
 	            Action: s3:GetObject
 	            Resource: !Sub "${Exports.Arn}/*"
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.s3_bucket:
+	        name: shop-backups
+	        acl: public-read
+	```

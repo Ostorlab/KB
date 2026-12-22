@@ -38,3 +38,19 @@ The following configurations create a policy with full access:
 	            Action: "*"
 	            Resource: "*"
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.iam_managed_policy:
+	        name: shop-deploy
+	        state: present
+	        policy:
+	          Version: "2012-10-17"
+	          Statement:
+	            - Effect: Allow
+	              Action: "*"
+	              Resource: "*"
+	```

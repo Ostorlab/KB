@@ -40,3 +40,18 @@ The following configurations open SSH to the whole internet:
 	          FromPort: 22
 	          ToPort: 22
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.ec2_security_group:
+	        name: shop-admin
+	        description: Administration of the shop
+	        vpc_id: vpc-0123456789abcdef0
+	        rules:
+	          - proto: tcp
+	            ports: 22
+	            cidr_ip: 0.0.0.0/0
+	```

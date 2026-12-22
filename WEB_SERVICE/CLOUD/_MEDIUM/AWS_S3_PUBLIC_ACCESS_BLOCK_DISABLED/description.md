@@ -36,3 +36,17 @@ The following configurations turn off the protections against public policies:
 	        BlockPublicPolicy: false
 	        RestrictPublicBuckets: false
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.s3_bucket:
+	        name: shop-backups
+	        public_access:
+	          block_public_acls: false
+	          block_public_policy: false
+	          ignore_public_acls: false
+	          restrict_public_buckets: false
+	```

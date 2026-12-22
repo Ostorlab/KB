@@ -60,6 +60,21 @@ For a service used by another resource of the same network, such as a database, 
 	          ToPort: 5432
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.ec2_security_group:
+	        name: shop-admin
+	        description: Administration of the shop
+	        vpc_id: vpc-0123456789abcdef0
+	        rules:
+	          - proto: tcp
+	            ports: 22
+	            cidr_ip: 203.0.113.0/24
+	```
+
 - To administer EC2 instances, use Session Manager. It needs no open port at all.
 - Place databases and internal services in private subnets, so that a mistake in a security group does not expose them.
 - Check the IPv6 rules as well. A rule on `::/0` exposes the service in the same way.

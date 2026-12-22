@@ -57,6 +57,20 @@ Remove the public policy or ACL, and turn on the four protections of Block Publi
 	            Resource: !Sub "${Exports.Arn}/*"
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.s3_bucket:
+	        name: shop-backups
+	        public_access:
+	          block_public_acls: true
+	          block_public_policy: true
+	          ignore_public_acls: true
+	          restrict_public_buckets: true
+	```
+
 - To publish the files of a website, keep the bucket private and serve them with CloudFront and an origin access control. Only the CloudFront distribution can then read the bucket.
 - To share one file for a short time, use a presigned URL.
 - When a bucket must stay public, use a dedicated bucket that contains only public files, allow only `s3:GetObject`, and never allow listing or writing.

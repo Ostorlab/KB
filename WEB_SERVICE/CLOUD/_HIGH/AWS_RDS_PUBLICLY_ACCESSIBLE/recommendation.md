@@ -50,6 +50,22 @@ Turn off the public access, and place the database in private subnets:
 	        - !GetAtt DatabaseSecurityGroup.GroupId
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.rds_instance:
+	        id: shop
+	        engine: postgres
+	        db_instance_class: db.t4g.micro
+	        allocated_storage: 20
+	        username: shop
+	        password: "{{ lookup('amazon.aws.aws_secret', 'shop/database') }}"
+	        storage_encrypted: true
+	        publicly_accessible: false
+	```
+
 - Write the setting explicitly in CloudFormation. When it is missing, the result depends on the subnet group, and a database that uses the default one can become public. In Terraform, the default value is `false`.
 - Allow only the security group of the application in the security group of the database.
 - To connect from outside, use a VPN, or a tunnel through Session Manager.

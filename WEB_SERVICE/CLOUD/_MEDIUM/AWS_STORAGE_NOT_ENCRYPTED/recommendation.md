@@ -47,6 +47,22 @@ Turn on the encryption of the resource:
 	      KmsKeyId: !GetAtt DataKey.Arn
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.rds_instance:
+	        id: shop
+	        engine: postgres
+	        db_instance_class: db.t4g.micro
+	        allocated_storage: 20
+	        username: shop
+	        password: "{{ lookup('amazon.aws.aws_secret', 'shop/database') }}"
+	        storage_encrypted: true
+	        publicly_accessible: false
+	```
+
 **This setting cannot be changed on an existing resource.** Terraform and CloudFormation may delete the resource and create an empty one. To keep the data, create a snapshot, copy it with encryption turned on, and create the new resource from the encrypted copy. Read the plan before you apply it.
 
 - The KMS key is optional. Without it, AWS uses the default key of the service in your account. Use your own key when you need to control who can use it, or to share encrypted snapshots with another account.

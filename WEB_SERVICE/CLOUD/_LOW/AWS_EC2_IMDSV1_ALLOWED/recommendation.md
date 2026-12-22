@@ -28,6 +28,19 @@ Require IMDSv2:
 	        HttpTokens: required
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.ec2_instance:
+	        name: shop
+	        image_id: ami-0123456789abcdef0
+	        instance_type: t3.micro
+	        metadata_options:
+	          http_tokens: required
+	```
+
 - Write the setting explicitly. When it is missing, the result depends on the settings of the account and of the machine image.
 - Apply the same setting to the launch templates, which also have a metadata options section.
 - Before the change, check that nothing on the instance still uses version 1. The CloudWatch metric `MetadataNoToken` counts these calls. Update the old AWS SDKs and tools first.
