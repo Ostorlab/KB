@@ -58,6 +58,17 @@ Give access to the applications that need the files with a role on the container
 	}
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_storageblob:
+	        resource_group: shop
+	        storage_account_name: shopfiles
+	        container: invoices
+	```
+
 - To share one file with someone outside, create a shared access signature with a short lifetime.
 - To publish the files of a website, use the static website feature of the storage account, or a content delivery network. Neither needs anonymous access to your other containers.
 - If the container was public, check the storage logs for the files that were read, and replace the secrets they contain.

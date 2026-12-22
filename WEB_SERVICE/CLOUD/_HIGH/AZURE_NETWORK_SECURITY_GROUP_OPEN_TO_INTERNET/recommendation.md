@@ -64,6 +64,24 @@ For a service used by other machines, such as a database, allow their applicatio
 	}
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_securitygroup:
+	        resource_group: shop
+	        name: shop-admin
+	        rules:
+	          - name: ssh
+	            protocol: Tcp
+	            destination_port_range: 22
+	            source_address_prefix: 203.0.113.0/24
+	            access: Allow
+	            priority: 100
+	            direction: Inbound
+	```
+
 - To administer virtual machines, use Azure Bastion. The machines then need no public address and no open port.
 - Place databases and internal services in subnets without public addresses, so that a mistake in a rule does not expose them.
 - Remove the rules that nobody uses. Each new machine of the subnet receives them as well.

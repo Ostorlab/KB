@@ -54,3 +54,15 @@ The following configuration lets anyone list and read the files of a container:
 	  }
 	}
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_storageblob:
+	        resource_group: shop
+	        storage_account_name: shopfiles
+	        container: invoices
+	        public_access: container
+	```

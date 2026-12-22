@@ -58,5 +58,18 @@ When the public access is needed, allow only known addresses, such as the ones o
 	}
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_sqlfirewallrule:
+	        resource_group: shop
+	        server_name: shop
+	        name: office
+	        start_ip_address: 203.0.113.10
+	        end_ip_address: 203.0.113.10
+	```
+
 - Avoid the rule from `0.0.0.0` to `0.0.0.0` as well. It allows every Azure service, the ones of other customers included.
 - If the database was open, check its logs for connections from unknown addresses, and change its passwords.
