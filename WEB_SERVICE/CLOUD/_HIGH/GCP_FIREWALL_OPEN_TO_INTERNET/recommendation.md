@@ -34,5 +34,21 @@ For a service used by other machines, such as a database, allow their service ac
 	}
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - google.cloud.gcp_compute_firewall:
+	        name: shop-admin
+	        allowed:
+	          - ip_protocol: tcp
+	            ports: ["22"]
+	        source_ranges: ["203.0.113.0/24"]
+	        project: shop
+	        auth_kind: serviceaccount
+	        state: present
+	```
+
 - Create the machines without an external address when they do not serve the public.
 - Delete the rules of the network named `default`. Two of them, `default-allow-ssh` and `default-allow-rdp`, open SSH and Remote Desktop to the internet.

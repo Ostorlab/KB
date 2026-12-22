@@ -17,6 +17,20 @@ Give the role to the identities that need it, and turn on public access preventi
 	}
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - google.cloud.gcp_storage_bucket_access_control:
+	        bucket: shop-backups
+	        entity: user-auditor@example.com
+	        role: READER
+	        project: shop
+	        auth_kind: serviceaccount
+	        state: present
+	```
+
 - To protect all the buckets of an organization, use the organization policy `constraints/storage.publicAccessPrevention`.
 - To share one file with someone outside, create a signed URL with a short lifetime.
 - To publish a website, use a separate bucket that contains nothing else, with a role that only reads the files.

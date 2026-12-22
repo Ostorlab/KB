@@ -25,3 +25,17 @@ The following configuration lets anyone list and read the files of a bucket:
 	  member = "allUsers"
 	}
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - google.cloud.gcp_storage_bucket_access_control:
+	        bucket: shop-backups
+	        entity: allUsers
+	        role: READER
+	        project: shop
+	        auth_kind: serviceaccount
+	        state: present
+	```
