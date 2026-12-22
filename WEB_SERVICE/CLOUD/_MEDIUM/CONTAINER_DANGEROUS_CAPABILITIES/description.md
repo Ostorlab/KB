@@ -36,3 +36,22 @@ The following configurations add dangerous capabilities to a container:
 	      - SYS_ADMIN
 	      - NET_ADMIN
 	```
+
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  container_definitions = jsonencode([
+	    {
+	      name   = "agent"
+	      image  = "registry.example.com/agent:5.2.0"
+	      memory = 256
+	      linuxParameters = {
+	        capabilities = { add = ["SYS_ADMIN", "NET_ADMIN"] }
+	      }
+	    }
+	  ])
+	}
+	```

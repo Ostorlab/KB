@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Kubernetes role allows an action that can be used to read all the secrets, to enter other containers or to act as another identity.",
+  "references": {
+    "Kubernetes: RBAC Good Practices": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
+    "Kubernetes: Using RBAC Authorization": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "Kubernetes role with permissions that lead to more access",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
