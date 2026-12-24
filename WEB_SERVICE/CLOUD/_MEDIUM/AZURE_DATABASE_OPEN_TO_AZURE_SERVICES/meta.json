@@ -1,0 +1,30 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The firewall of an Azure database accepts every machine hosted in Azure, including the machines of other customers.",
+  "references": {
+    "Azure: SQL Database and Azure Synapse IP firewall rules": "https://learn.microsoft.com/en-us/azure/azure-sql/database/firewall-configure",
+    "Azure: Configure an IP firewall for Azure Cosmos DB": "https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-firewall",
+    "Terraform: azurerm_mssql_firewall_rule": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/mssql_firewall_rule",
+    "Terraform: azurerm_cosmosdb_account": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/cosmosdb_account",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Azure database open to the machines of every Azure customer",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

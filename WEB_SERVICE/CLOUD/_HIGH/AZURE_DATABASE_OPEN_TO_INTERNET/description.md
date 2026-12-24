@@ -1,4 +1,4 @@
-The managed databases of Azure, such as SQL Database, PostgreSQL, MySQL and Redis, have their own firewall. It refuses every connection until a rule allows a range of addresses.
+The managed databases of Azure, such as SQL Database, PostgreSQL and MySQL, have their own firewall. It refuses every connection until a rule allows a range of addresses. Azure Cache for Redis uses the same kind of rules.
 
 A rule from `0.0.0.0` to `255.255.255.255` accepts **every address on the internet**. The name of the server is a public domain name, so an attacker who finds it can connect and:
 

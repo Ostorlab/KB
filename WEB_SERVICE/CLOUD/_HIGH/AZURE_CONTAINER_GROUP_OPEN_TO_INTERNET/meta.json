@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "An Azure container group gives a database or an administration port to the whole internet, and no network rule can limit the addresses.",
+  "references": {
+    "Azure: What is Azure Container Instances?": "https://learn.microsoft.com/en-us/azure/container-instances/container-instances-overview",
+    "Azure: Virtual network scenarios for Azure Container Instances": "https://learn.microsoft.com/en-us/azure/container-instances/container-instances-virtual-network-concepts",
+    "Terraform: azurerm_container_group": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/container_group",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Azure container group exposes a sensitive port to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

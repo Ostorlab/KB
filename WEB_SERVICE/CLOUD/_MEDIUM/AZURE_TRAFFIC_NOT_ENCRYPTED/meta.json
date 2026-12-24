@@ -1,0 +1,33 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An Azure database, cache, storage account or deployment service accepts connections without TLS, so the data and the credentials can be read on the network.",
+  "references": {
+    "Azure: Require secure transfer to ensure secure connections": "https://learn.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer",
+    "Azure: Encrypted connectivity in Azure Database for MySQL": "https://learn.microsoft.com/en-us/azure/mysql/flexible-server/security-tls",
+    "Azure: Deploy content to App Service with FTP or FTPS": "https://learn.microsoft.com/en-us/azure/app-service/deploy-ftp",
+    "Terraform: azurerm_storage_account": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/storage_account",
+    "Terraform: azurerm_redis_cache": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/redis_cache",
+    "CWE-319: Cleartext Transmission of Sensitive Information": "https://cwe.mitre.org/data/definitions/319.html"
+  },
+  "title": "Azure service accepts unencrypted connections",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}

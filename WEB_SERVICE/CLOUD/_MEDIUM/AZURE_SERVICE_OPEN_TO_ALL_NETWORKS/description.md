@@ -1,0 +1,53 @@
+Key Vault, Cosmos DB, Redis, storage accounts and other data services of Azure have a public address, and their own network rules to choose who can connect to it:
+
+- Key Vault, Cosmos DB and Redis accept **every network** as long as no rule exists.
+- On all these services, the list of allowed addresses has no effect when `default_action` is `Allow`.
+
+The service still asks for a key or an identity, so it does not give access by itself. But the network protection is missing, and an attacker can:
+
+- Use a key, a connection string or a token from anywhere, once it is stolen from an application, a log or a repository.
+- Exploit a vulnerability of the service itself, without entering your network first.
+
+The following vault, database and storage account accept every network. In the storage account, the list of addresses suggests the opposite:
+
+=== "Terraform"
+
+	```hcl
+	resource "azurerm_key_vault" "shop" {
+	  name                       = "example-shop"
+	  resource_group_name        = azurerm_resource_group.shop.name
+	  location                   = azurerm_resource_group.shop.location
+	  tenant_id                  = data.azurerm_client_config.current.tenant_id
+	  sku_name                   = "standard"
+	  rbac_authorization_enabled = true
+	}
+
+	resource "azurerm_cosmosdb_account" "orders" {
+	  name                = "example-shop-orders"
+	  resource_group_name = azurerm_resource_group.shop.name
+	  location            = azurerm_resource_group.shop.location
+	  offer_type          = "Standard"
+
+	  consistency_policy {
+	    consistency_level = "Session"
+	  }
+
+	  geo_location {
+	    location          = azurerm_resource_group.shop.location
+	    failover_priority = 0
+	  }
+	}
+
+	resource "azurerm_storage_account" "files" {
+	  name                     = "exampleshopfiles"
+	  resource_group_name      = azurerm_resource_group.shop.name
+	  location                 = azurerm_resource_group.shop.location
+	  account_tier             = "Standard"
+	  account_replication_type = "ZRS"
+
+	  network_rules {
+	    default_action = "Allow"
+	    ip_rules       = ["203.0.113.0/24"]
+	  }
+	}
+	```

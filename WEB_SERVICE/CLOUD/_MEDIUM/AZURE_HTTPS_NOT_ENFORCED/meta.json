@@ -1,0 +1,32 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An Azure web application, gateway or CDN answers in plain HTTP instead of redirecting to HTTPS, so its traffic can be read and changed on the way.",
+  "references": {
+    "Azure: TLS and HTTPS in App Service": "https://learn.microsoft.com/en-us/azure/app-service/overview-tls",
+    "Azure: Redirect HTTP to HTTPS on an Application Gateway": "https://learn.microsoft.com/en-us/azure/application-gateway/redirect-http-to-https-portal",
+    "Terraform: azurerm_linux_web_app": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/linux_web_app",
+    "Terraform: azurerm_application_gateway": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/application_gateway",
+    "CWE-319: Cleartext Transmission of Sensitive Information": "https://cwe.mitre.org/data/definitions/319.html"
+  },
+  "title": "Azure application available over plain HTTP",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}

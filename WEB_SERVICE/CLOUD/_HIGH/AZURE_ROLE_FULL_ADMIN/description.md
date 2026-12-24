@@ -1,10 +1,11 @@
-Three kinds of permissions give full control of an Azure subscription:
+Several roles give full control of an Azure subscription:
 
 - The role `Owner`, which allows every action, the management of the permissions included.
-- The role `User Access Administrator`, which can only manage permissions. Its owner can give the role `Owner` to anyone, itself included.
-- A custom role that allows the action `*` without excluding the management of the permissions.
+- The role `Contributor`, which can create, change and delete every resource. It can run commands on the virtual machines and read the keys of the storage accounts, but it cannot manage the permissions.
+- The roles `User Access Administrator` and `Role Based Access Control Administrator`, which can only manage permissions. Their owner can give the role `Owner` to anyone, itself included.
+- A custom role that allows the action `*`, or the actions that write role assignments and role definitions. Its owner can also give itself any permission.
 
-These roles are dangerous on the identity of an application, a virtual machine or a deployment pipeline. An attacker who takes control of it can read all the data of the subscription, delete the resources and their backups, and create new accounts to keep the access.
+These roles are dangerous on the identity of an application, a virtual machine or a deployment pipeline. An attacker who takes control of it can read the data of the subscription, start new machines, and delete the resources and their backups.
 
 The following configurations give full control of the subscription:
 
