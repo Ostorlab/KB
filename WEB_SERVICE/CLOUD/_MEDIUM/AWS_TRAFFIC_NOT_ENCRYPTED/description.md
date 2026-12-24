@@ -3,7 +3,7 @@ Data that travels without **TLS** can be read and changed by anyone on its path:
 An AWS service can exchange data without TLS for three reasons:
 
 - **It is off by default.** This is the case of the replication groups of ElastiCache, the endpoint of the DAX clusters, the EFS volumes of the ECS tasks, and the database endpoints of the Database Migration Service.
-- **The code turns it off.** This is possible for MSK, MemoryDB, DocumentDB, OpenSearch, EMR, and for RDS and Redshift with the parameters `rds.force_ssl`, `require_secure_transport` and `require_ssl`. A Transfer server with the FTP protocol is in the same situation.
+- **The code turns it off.** This is possible for MSK, MemoryDB, DocumentDB, OpenSearch and EMR. It is also possible with a database parameter: `rds.force_ssl` for RDS for PostgreSQL and SQL Server, `require_secure_transport` for RDS for MySQL and MariaDB, and `require_ssl` for Redshift. A Transfer server with the FTP protocol is in the same situation.
 - **The code uses an address with `http://`.** An SNS subscription, an API Gateway integration or a CloudFront origin then sends the data in clear, often over the internet.
 
 The following configurations create a Redis cache and a Kafka cluster that accept traffic without encryption:

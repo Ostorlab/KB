@@ -66,6 +66,6 @@ Turn on the encryption of the traffic, and accept nothing else:
 **Change the clients first.** A client that does not use TLS cannot connect any more after this change. Read the plan before you apply it, because some services replace the resource.
 
 - For an existing ElastiCache group, set `transit_encryption_mode` to `preferred` while you move the clients, then to `required`.
-- For RDS and Redshift, set `rds.force_ssl`, `require_secure_transport` or `require_ssl` in the parameter group. For DocumentDB, set the parameter `tls` to `enabled`.
+- For a database, change the parameter group. Set `rds.force_ssl` to `1` for RDS for PostgreSQL and SQL Server, `require_secure_transport` to `1` for RDS for MySQL and MariaDB, `require_ssl` to `true` for Redshift, and `tls` to `enabled` for DocumentDB.
 - For DAX, set `cluster_endpoint_encryption_type` to `TLS`. For the EFS volume of an ECS task, set `transit_encryption` to `ENABLED`. For a database endpoint of the Database Migration Service, choose an `ssl_mode` other than `none`.
 - Replace FTP with SFTP or FTPS, and `http://` with `https://` in the subscriptions, the integrations and the origins.

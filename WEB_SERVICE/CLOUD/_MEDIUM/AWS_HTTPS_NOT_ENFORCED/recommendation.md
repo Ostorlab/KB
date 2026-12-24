@@ -66,5 +66,5 @@ Redirect the HTTP requests to an HTTPS listener:
 
 - In CloudFront, set `viewer_protocol_policy` to `redirect-to-https`. For an API, use `https-only`, because a client can send its token before it follows the redirection.
 - A Classic Load Balancer cannot redirect. Add an HTTPS listener and let the application redirect, or replace it with an Application Load Balancer.
-- Send the header `Strict-Transport-Security` with the HTTPS answers. The browsers then use HTTPS from the first request.
+- Send the header `Strict-Transport-Security` with the HTTPS answers. After the first HTTPS visit, the browser uses HTTPS for every request to the site. To protect the first visit as well, add the domain to the HSTS preload list of the browsers.
 - Mark the session cookies as `Secure`, so the browsers never send them over HTTP.
