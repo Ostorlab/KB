@@ -14,14 +14,12 @@ Give the least powerful role that is enough, on the smallest scope. A pipeline t
 === "Bicep"
 
 	```bicep
-	targetScope = 'resourceGroup'
-
-	resource pipeline 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
-	  name: guid(resourceGroup().id, principalId, 'website-contributor')
+	resource deployment 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
+	  name: guid(resourceGroup().id, deploymentPrincipalId, 'contributor')
 	  properties: {
-	    principalId: principalId
+	    principalId: deploymentPrincipalId
 	    principalType: 'ServicePrincipal'
-	    roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', 'de139f84-1756-47ae-9be6-808fbbe84772')
+	    roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', 'b24988ac-6180-42a0-ab88-20f7382dd24c')
 	  }
 	}
 	```
@@ -39,6 +37,29 @@ In a custom role, list the actions that are used:
 	    actions = [
 	      "Microsoft.Compute/virtualMachines/read",
 	      "Microsoft.Compute/virtualMachines/restart/action",
+	    ]
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	targetScope = 'subscription'
+
+	resource operator 'Microsoft.Authorization/roleDefinitions@2022-04-01' = {
+	  name: guid(subscription().id, 'operator')
+	  properties: {
+	    roleName: 'operator'
+	    type: 'CustomRole'
+	    assignableScopes: [subscription().id]
+	    permissions: [
+	      {
+	        actions: [
+	          'Microsoft.Compute/virtualMachines/read'
+	          'Microsoft.Compute/virtualMachines/restart/action'
+	        ]
+	      }
 	    ]
 	  }
 	}

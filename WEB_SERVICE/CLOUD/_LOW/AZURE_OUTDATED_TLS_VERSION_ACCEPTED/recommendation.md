@@ -28,6 +28,7 @@ Require TLS 1.2 at least, for the application and for its deployment site:
 	    httpsOnly: true
 	    siteConfig: {
 	      minTlsVersion: '1.2'
+	      scmMinTlsVersion: '1.2'
 	    }
 	  }
 	}

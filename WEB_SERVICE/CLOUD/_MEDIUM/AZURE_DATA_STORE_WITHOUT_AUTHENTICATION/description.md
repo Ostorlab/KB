@@ -33,7 +33,7 @@ The following cache does not ask for a password:
 	  name: 'example-shop-sessions'
 	  location: location
 	  properties: {
-	    subnetId: subnetId
+	    subnetId: cacheSubnetId
 	    sku: {
 	      name: 'Premium'
 	      family: 'P'

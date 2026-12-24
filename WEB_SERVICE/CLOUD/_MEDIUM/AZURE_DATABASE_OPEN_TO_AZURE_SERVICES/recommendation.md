@@ -35,11 +35,39 @@ Remove the rule, and connect your applications through your virtual network. Wit
 === "Bicep"
 
 	```bicep
-	resource application 'Microsoft.Sql/servers/virtualNetworkRules@2023-08-01' = {
-	  parent: server
-	  name: 'application'
+	resource server 'Microsoft.Sql/servers@2023-08-01' = {
+	  name: 'example-shop'
+	  location: location
 	  properties: {
-	    virtualNetworkSubnetId: subnetId
+	    version: '12.0'
+	    publicNetworkAccess: 'Disabled'
+	    administrators: {
+	      administratorType: 'ActiveDirectory'
+	      principalType: 'Group'
+	      login: 'database-administrators'
+	      sid: administratorsGroupId
+	      tenantId: subscription().tenantId
+	      azureADOnlyAuthentication: true
+	    }
+	  }
+	}
+
+	resource endpoint 'Microsoft.Network/privateEndpoints@2024-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    subnet: {
+	      id: databaseSubnetId
+	    }
+	    privateLinkServiceConnections: [
+	      {
+	        name: 'shop'
+	        properties: {
+	          privateLinkServiceId: server.id
+	          groupIds: ['sqlServer']
+	        }
+	      }
+	    ]
 	  }
 	}
 	```

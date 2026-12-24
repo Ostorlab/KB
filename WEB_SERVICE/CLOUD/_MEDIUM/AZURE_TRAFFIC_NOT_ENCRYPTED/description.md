@@ -1,4 +1,4 @@
-TLS encrypts the connection between a client and a service, and proves the identity of the service. The Azure data services require it by default, but the configuration can turn this off:
+TLS encrypts the connection between a client and a service, and proves the identity of the service. The Azure data services require it by default, but the configuration can turn this off. Other services can also send data without encryption:
 
 - A **storage account** accepts plain HTTP when secure transfer is not required.
 - **Azure Cache for Redis** can open a second port, 6379, without encryption.
@@ -59,12 +59,20 @@ The following configuration turns off the encryption of the connections:
 	  location: location
 	  properties: {
 	    enableNonSslPort: true
-	    publicNetworkAccess: 'Disabled'
 	    sku: {
 	      name: 'Standard'
 	      family: 'C'
 	      capacity: 1
 	    }
+	  }
+	}
+
+	resource tls 'Microsoft.DBforPostgreSQL/flexibleServers/configurations@2024-08-01' = {
+	  parent: orders
+	  name: 'require_secure_transport'
+	  properties: {
+	    value: 'off'
+	    source: 'user-override'
 	  }
 	}
 	```

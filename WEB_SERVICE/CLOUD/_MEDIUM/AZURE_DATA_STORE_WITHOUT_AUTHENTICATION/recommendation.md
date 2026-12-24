@@ -33,15 +33,25 @@ Remove the setting, because the authentication is on by default. Accept the iden
 	  name: 'example-shop-sessions'
 	  location: location
 	  properties: {
-	    subnetId: subnetId
+	    subnetId: cacheSubnetId
 	    sku: {
 	      name: 'Premium'
 	      family: 'P'
 	      capacity: 1
 	    }
 	    redisConfiguration: {
-	      authnotrequired: 'false'
+	      'aad-enabled': 'true'
 	    }
+	  }
+	}
+
+	resource shop 'Microsoft.Cache/redis/accessPolicyAssignments@2024-11-01' = {
+	  parent: sessions
+	  name: 'shop'
+	  properties: {
+	    accessPolicyName: 'Data Contributor'
+	    objectId: shopPrincipalId
+	    objectIdAlias: 'shop'
 	  }
 	}
 	```

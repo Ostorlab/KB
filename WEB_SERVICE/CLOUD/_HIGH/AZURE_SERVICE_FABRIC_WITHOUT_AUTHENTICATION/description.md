@@ -1,6 +1,6 @@
 A Service Fabric cluster uses a certificate for three things: the trust between its nodes, the encryption of its management address, and the identity of its administrators.
 
-A cluster without a certificate is not secured. Its management address, usually on the ports 19000 and 19080, accepts the commands of **anonymous users**. An attacker who reaches this address can:
+A cluster without a certificate is not secured. It has two addresses for administration: the client endpoint, usually on the port 19000, and the HTTP endpoint, usually on the port 19080. Both accept the commands of **anonymous users**. An attacker who reaches one of them can:
 
 - Install an application on the cluster, and so run code on its machines.
 - Stop or replace the applications that run on it.
@@ -33,12 +33,23 @@ The following cluster has no certificate:
 === "Bicep"
 
 	```bicep
-	resource shop 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
-	  name: 'shop'
+	resource orders 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
+	  name: 'orders'
 	  location: location
 	  properties: {
-	    managementEndpoint: 'http://shop.westeurope.cloudapp.azure.com:19080'
-	    nodeTypes: nodeTypes
+	    reliabilityLevel: 'Bronze'
+	    upgradeMode: 'Automatic'
+	    vmImage: 'Windows'
+	    managementEndpoint: 'http://orders.westeurope.cloudapp.azure.com:19080'
+	    nodeTypes: [
+	      {
+	        name: 'default'
+	        vmInstanceCount: 3
+	        isPrimary: true
+	        clientConnectionEndpointPort: 19000
+	        httpGatewayEndpointPort: 19080
+	      }
+	    ]
 	  }
 	}
 	```

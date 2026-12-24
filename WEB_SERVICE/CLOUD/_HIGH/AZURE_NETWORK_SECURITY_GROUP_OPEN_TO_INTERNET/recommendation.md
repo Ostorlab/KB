@@ -21,22 +21,22 @@ Allow only the sources that need the service. For a service used by people, use 
 === "Bicep"
 
 	```bicep
-	resource shop 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
-	  name: 'shop'
+	resource servers 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'servers'
 	  location: location
 	  properties: {
 	    securityRules: [
 	      {
-	        name: 'ssh'
+	        name: 'remote-desktop'
 	        properties: {
 	          access: 'Allow'
 	          direction: 'Inbound'
-	          priority: 100
+	          priority: 200
 	          protocol: 'Tcp'
 	          sourceAddressPrefix: '203.0.113.0/24'
 	          sourcePortRange: '*'
-	          destinationAddressPrefix: '*'
-	          destinationPortRange: '22'
+	          destinationAddressPrefix: '10.0.1.0/24'
+	          destinationPortRange: '3389'
 	        }
 	      }
 	    ]

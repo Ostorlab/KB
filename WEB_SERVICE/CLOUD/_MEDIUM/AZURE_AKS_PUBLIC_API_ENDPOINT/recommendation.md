@@ -26,7 +26,48 @@ Create a private cluster. Its API then has only a private address, and the admin
 === "Bicep"
 
 	```bicep
-	resource cluster 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	  name: 'shop'
+	  location: location
+	  identity: {
+	    type: 'SystemAssigned'
+	  }
+	  properties: {
+	    dnsPrefix: 'shop'
+	    apiServerAccessProfile: {
+	      enablePrivateCluster: true
+	    }
+	    agentPoolProfiles: [
+	      {
+	        name: 'default'
+	        mode: 'System'
+	        count: 2
+	        vmSize: 'Standard_D2s_v5'
+	        vnetSubnetID: nodesSubnetId
+	      }
+	    ]
+	  }
+	}
+	```
+
+This setting cannot be changed on an existing cluster: Terraform replaces the cluster. When this is not possible, limit the public address to known sources, such as your office, your VPN or your deployment tools:
+
+=== "Terraform"
+
+	```hcl
+	resource "azurerm_kubernetes_cluster" "shop" {
+	  # ...
+
+	  api_server_access_profile {
+	    authorized_ip_ranges = ["203.0.113.0/24"]
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
 	  name: 'shop'
 	  location: location
 	  identity: {
@@ -39,23 +80,13 @@ Create a private cluster. Its API then has only a private address, and the admin
 	    }
 	    agentPoolProfiles: [
 	      {
-	        name: 'system'
+	        name: 'default'
 	        mode: 'System'
-	        count: 3
+	        count: 2
 	        vmSize: 'Standard_D2s_v5'
 	      }
 	    ]
 	  }
-	}
-	```
-
-This setting cannot be changed on an existing cluster: Terraform replaces the cluster. When this is not possible, limit the public address to known sources, such as your office, your VPN or your deployment tools:
-
-=== "Terraform"
-
-	```hcl
-	api_server_access_profile {
-	  authorized_ip_ranges = ["203.0.113.0/24"]
 	}
 	```
 

@@ -29,78 +29,39 @@ Refuse passwords, and use an SSH key:
 === "Bicep"
 
 	```bicep
-	resource shop 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
-	  name: 'shop'
-	  location: location
-	  properties: {
-	    securityRules: [
-	      {
-	        name: 'ssh'
-	        properties: {
-	          access: 'Allow'
-	          direction: 'Inbound'
-	          priority: 100
-	          protocol: 'Tcp'
-	          sourceAddressPrefix: '203.0.113.0/24'
-	          sourcePortRange: '*'
-	          destinationAddressPrefix: '*'
-	          destinationPortRange: '22'
-	        }
-	      }
-	    ]
-	  }
-	}
+	param adminUsername string = 'operator'
 
-	resource address 'Microsoft.Network/publicIPAddresses@2024-05-01' = {
-	  name: 'worker'
-	  location: location
-	  sku: {
-	    name: 'Standard'
-	  }
-	  properties: {
-	    publicIPAllocationMethod: 'Static'
-	  }
-	}
-
-	resource network 'Microsoft.Network/networkInterfaces@2024-05-01' = {
-	  name: 'worker'
+	resource machine 'Microsoft.Compute/virtualMachines@2024-07-01' = {
+	  name: 'tools'
 	  location: location
 	  properties: {
-	    networkSecurityGroup: {
-	      id: shop.id
+	    hardwareProfile: {
+	      vmSize: 'Standard_B2s'
 	    }
-	    ipConfigurations: [
-	      {
-	        name: 'main'
-	        properties: {
-	          publicIPAddress: {
-	            id: address.id
-	          }
-	          subnet: {
-	            id: subnetId
-	          }
-	        }
-	      }
-	    ]
-	  }
-	}
-
-	resource worker 'Microsoft.Compute/virtualMachines@2024-07-01' = {
-	  name: 'worker'
-	  location: location
-	  properties: {
 	    osProfile: {
-	      computerName: 'worker'
-	      adminUsername: 'operator'
+	      computerName: 'tools'
+	      adminUsername: adminUsername
 	      linuxConfiguration: {
 	        disablePasswordAuthentication: true
 	        ssh: {
 	          publicKeys: [
 	            {
-	              path: '/home/operator/.ssh/authorized_keys'
+	              path: '/home/${adminUsername}/.ssh/authorized_keys'
 	              keyData: operatorPublicKey
 	            }
 	          ]
+	        }
+	      }
+	    }
+	    storageProfile: {
+	      imageReference: {
+	        id: ubuntuImageId
+	      }
+	      osDisk: {
+	        createOption: 'FromImage'
+	        caching: 'ReadWrite'
+	        managedDisk: {
+	          storageAccountType: 'Standard_LRS'
 	        }
 	      }
 	    }
@@ -120,21 +81,51 @@ Then close the SSH port to the internet. Allow the address range of your office 
 === "Terraform"
 
 	```hcl
-	resource "azurerm_network_security_rule" "ssh" {
-	  name                        = "ssh"
-	  resource_group_name         = azurerm_resource_group.shop.name
-	  network_security_group_name = azurerm_network_security_group.tools.name
-	  priority                    = 100
-	  direction                   = "Inbound"
-	  access                      = "Allow"
-	  protocol                    = "Tcp"
-	  source_address_prefix       = "203.0.113.0/24"
-	  source_port_range           = "*"
-	  destination_address_prefix  = "*"
-	  destination_port_range      = "22"
+	resource "azurerm_network_security_group" "tools" {
+	  name                = "tools"
+	  resource_group_name = azurerm_resource_group.shop.name
+	  location            = azurerm_resource_group.shop.location
+
+	  security_rule {
+	    name                       = "ssh"
+	    priority                   = 100
+	    direction                  = "Inbound"
+	    access                     = "Allow"
+	    protocol                   = "Tcp"
+	    source_address_prefix      = "203.0.113.0/24"
+	    source_port_range          = "*"
+	    destination_address_prefix = "*"
+	    destination_port_range     = "22"
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource tools 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'tools'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'ssh'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 100
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '203.0.113.0/24'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '*'
+	          destinationPortRange: '22'
+	        }
+	      }
+	    ]
+	  }
 	}
 	```
 
 - Azure Bastion gives access to the machines without a public address and without an open port.
-- Terraform replaces the machine when `disable_password_authentication` changes. To keep it, set `PasswordAuthentication no` in the configuration of the SSH server first.
+- Terraform replaces the machine when `disable_password_authentication` changes. If you cannot replace it now, set `PasswordAuthentication no` in the configuration of the SSH server, check the result with `sudo sshd -T`, and plan the replacement for later.
 - Read `/var/log/auth.log` on the machine, and look for successful logins from unknown addresses.

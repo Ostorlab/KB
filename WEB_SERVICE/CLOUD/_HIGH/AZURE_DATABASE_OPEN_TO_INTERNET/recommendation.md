@@ -35,12 +35,39 @@ Turn off the public access of the server, and connect your applications through 
 === "Bicep"
 
 	```bicep
-	resource office 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
-	  parent: server
-	  name: 'office'
+	resource server 'Microsoft.Sql/servers@2023-08-01' = {
+	  name: 'example-shop'
+	  location: location
 	  properties: {
-	    startIpAddress: '203.0.113.10'
-	    endIpAddress: '203.0.113.10'
+	    version: '12.0'
+	    publicNetworkAccess: 'Disabled'
+	    administrators: {
+	      administratorType: 'ActiveDirectory'
+	      principalType: 'Group'
+	      login: 'database-administrators'
+	      sid: administratorsGroupId
+	      tenantId: subscription().tenantId
+	      azureADOnlyAuthentication: true
+	    }
+	  }
+	}
+
+	resource endpoint 'Microsoft.Network/privateEndpoints@2024-05-01' = {
+	  name: 'shop-database'
+	  location: location
+	  properties: {
+	    subnet: {
+	      id: privateSubnetId
+	    }
+	    privateLinkServiceConnections: [
+	      {
+	        name: 'shop-database'
+	        properties: {
+	          privateLinkServiceId: server.id
+	          groupIds: ['sqlServer']
+	        }
+	      }
+	    ]
 	  }
 	}
 	```
@@ -55,6 +82,19 @@ When the public access is needed, allow only known addresses, such as the ones o
 	  server_id        = azurerm_mssql_server.shop.id
 	  start_ip_address = "203.0.113.0"
 	  end_ip_address   = "203.0.113.255"
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource office 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
+	  parent: server
+	  name: 'office'
+	  properties: {
+	    startIpAddress: '203.0.113.0'
+	    endIpAddress: '203.0.113.255'
+	  }
 	}
 	```
 

@@ -67,8 +67,10 @@ The following machine accepts passwords from the whole internet:
 === "Bicep"
 
 	```bicep
-	resource shop 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
-	  name: 'shop'
+	param adminUsername string = 'operator'
+
+	resource tools 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'tools'
 	  location: location
 	  properties: {
 	    securityRules: [
@@ -89,33 +91,23 @@ The following machine accepts passwords from the whole internet:
 	  }
 	}
 
-	resource address 'Microsoft.Network/publicIPAddresses@2024-05-01' = {
-	  name: 'worker'
-	  location: location
-	  sku: {
-	    name: 'Standard'
-	  }
-	  properties: {
-	    publicIPAllocationMethod: 'Static'
-	  }
-	}
-
 	resource network 'Microsoft.Network/networkInterfaces@2024-05-01' = {
-	  name: 'worker'
+	  name: 'tools'
 	  location: location
 	  properties: {
 	    networkSecurityGroup: {
-	      id: shop.id
+	      id: tools.id
 	    }
 	    ipConfigurations: [
 	      {
-	        name: 'main'
+	        name: 'public'
 	        properties: {
+	          privateIPAllocationMethod: 'Dynamic'
 	          publicIPAddress: {
-	            id: address.id
+	            id: publicAddressId
 	          }
 	          subnet: {
-	            id: subnetId
+	            id: toolsSubnetId
 	          }
 	        }
 	      }
@@ -123,16 +115,31 @@ The following machine accepts passwords from the whole internet:
 	  }
 	}
 
-	resource worker 'Microsoft.Compute/virtualMachines@2024-07-01' = {
-	  name: 'worker'
+	resource machine 'Microsoft.Compute/virtualMachines@2024-07-01' = {
+	  name: 'tools'
 	  location: location
 	  properties: {
+	    hardwareProfile: {
+	      vmSize: 'Standard_B2s'
+	    }
 	    osProfile: {
-	      computerName: 'worker'
-	      adminUsername: 'operator'
+	      computerName: 'tools'
+	      adminUsername: adminUsername
 	      adminPassword: adminPassword
 	      linuxConfiguration: {
 	        disablePasswordAuthentication: false
+	      }
+	    }
+	    storageProfile: {
+	      imageReference: {
+	        id: ubuntuImageId
+	      }
+	      osDisk: {
+	        createOption: 'FromImage'
+	        caching: 'ReadWrite'
+	        managedDisk: {
+	          storageAccountType: 'Standard_LRS'
+	        }
 	      }
 	    }
 	    networkProfile: {

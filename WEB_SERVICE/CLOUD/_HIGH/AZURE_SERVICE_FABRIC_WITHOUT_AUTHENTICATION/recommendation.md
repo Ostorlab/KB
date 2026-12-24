@@ -36,16 +36,32 @@ Create the cluster with a certificate, and let the administrators log in with Mi
 === "Bicep"
 
 	```bicep
-	resource shop 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
-	  name: 'shop'
+	resource orders 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
+	  name: 'orders'
 	  location: location
 	  properties: {
+	    reliabilityLevel: 'Bronze'
+	    upgradeMode: 'Automatic'
+	    vmImage: 'Windows'
+	    managementEndpoint: 'https://orders.westeurope.cloudapp.azure.com:19080'
 	    certificate: {
 	      thumbprint: clusterCertificateThumbprint
 	      x509StoreName: 'My'
 	    }
-	    managementEndpoint: 'https://shop.westeurope.cloudapp.azure.com:19080'
-	    nodeTypes: nodeTypes
+	    azureActiveDirectory: {
+	      tenantId: subscription().tenantId
+	      clusterApplication: clusterApplicationId
+	      clientApplication: clientApplicationId
+	    }
+	    nodeTypes: [
+	      {
+	        name: 'default'
+	        vmInstanceCount: 3
+	        isPrimary: true
+	        clientConnectionEndpointPort: 19000
+	        httpGatewayEndpointPort: 19080
+	      }
+	    ]
 	  }
 	}
 	```

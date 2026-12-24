@@ -31,7 +31,7 @@ Create the cluster with RBAC, and manage the users with Microsoft Entra ID:
 === "Bicep"
 
 	```bicep
-	resource cluster 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
 	  name: 'shop'
 	  location: location
 	  identity: {
@@ -40,14 +40,17 @@ Create the cluster with RBAC, and manage the users with Microsoft Entra ID:
 	  properties: {
 	    dnsPrefix: 'shop'
 	    enableRBAC: true
-	    apiServerAccessProfile: {
-	      enablePrivateCluster: true
+	    disableLocalAccounts: true
+	    aadProfile: {
+	      managed: true
+	      enableAzureRBAC: true
+	      adminGroupObjectIDs: [clusterAdministratorsGroupId]
 	    }
 	    agentPoolProfiles: [
 	      {
-	        name: 'system'
+	        name: 'default'
 	        mode: 'System'
-	        count: 3
+	        count: 2
 	        vmSize: 'Standard_D2s_v5'
 	      }
 	    ]
