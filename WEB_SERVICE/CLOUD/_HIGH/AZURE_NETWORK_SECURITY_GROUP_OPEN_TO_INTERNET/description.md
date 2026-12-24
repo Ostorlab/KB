@@ -49,3 +49,22 @@ The following rule opens Remote Desktop to the whole internet:
 	  }
 	}
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_securitygroup:
+	        resource_group: shop
+	        name: servers
+	        rules:
+	          - name: remote-desktop
+	            priority: 200
+	            direction: Inbound
+	            access: Allow
+	            protocol: Tcp
+	            source_address_prefix: "*"
+	            destination_address_prefix: "*"
+	            destination_port_range: 3389
+	```

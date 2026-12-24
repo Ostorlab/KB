@@ -54,3 +54,21 @@ The following configuration lets anyone list and read the files of a container:
 	  }
 	}
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_storageaccount:
+	        resource_group: shop
+	        name: exampleshop
+	        account_type: Standard_LRS
+	        allow_blob_public_access: true
+
+	    - azure.azcollection.azure_rm_storageblob:
+	        resource_group: shop
+	        storage_account_name: exampleshop
+	        container: exports
+	        public_access: container
+	```
