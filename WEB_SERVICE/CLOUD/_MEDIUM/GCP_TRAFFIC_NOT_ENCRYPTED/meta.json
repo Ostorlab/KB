@@ -1,0 +1,32 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Cloud SQL or AlloyDB database accepts connections without TLS on its public address, so the queries and the data can be read on the network.",
+  "references": {
+    "Google Cloud: Configure SSL/TLS certificates": "https://cloud.google.com/sql/docs/postgres/configure-ssl-instance",
+    "Google Cloud: About the Cloud SQL Auth Proxy": "https://cloud.google.com/sql/docs/postgres/sql-proxy",
+    "Google Cloud: Encryption in transit": "https://cloud.google.com/docs/security/encryption-in-transit",
+    "Terraform: google_sql_database_instance": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/sql_database_instance",
+    "CWE-319: Cleartext Transmission of Sensitive Information": "https://cwe.mitre.org/data/definitions/319.html"
+  },
+  "title": "Google Cloud database accepts unencrypted connections",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}

@@ -8,6 +8,7 @@ The effect depends on the resource. For example, an attacker can:
 - Read the tables of a BigQuery dataset, or a secret of Secret Manager.
 - Publish messages in a Pub/Sub topic, which your applications then treat as their own.
 - Decrypt data with a Cloud KMS key.
+- Open an application that Identity-Aware Proxy should protect.
 - Download the images of an Artifact Registry repository, with the code and the configuration they contain.
 
 The following configurations give permissions to everyone:

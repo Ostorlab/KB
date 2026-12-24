@@ -1,0 +1,31 @@
+{
+  "risk_rating": "low",
+  "short_description": "The TLS policy of a load balancer lets the clients connect with TLS 1.0 or TLS 1.1, which have known weaknesses.",
+  "references": {
+    "Google Cloud: SSL policies for SSL and TLS protocols": "https://cloud.google.com/load-balancing/docs/ssl-policies-concepts",
+    "RFC 8996: Deprecating TLS 1.0 and TLS 1.1": "https://datatracker.ietf.org/doc/html/rfc8996",
+    "Terraform: google_compute_ssl_policy": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_ssl_policy",
+    "CWE-326: Inadequate Encryption Strength": "https://cwe.mitre.org/data/definitions/326.html"
+  },
+  "title": "Google Cloud load balancer accepts an outdated version of TLS",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}

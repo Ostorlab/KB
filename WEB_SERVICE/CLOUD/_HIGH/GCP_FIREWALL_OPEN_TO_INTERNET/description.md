@@ -1,4 +1,4 @@
-A firewall rule of a VPC network decides which connections can reach the virtual machines. The ranges `0.0.0.0/0` (IPv4) and `::/0` (IPv6) mean **every address on the internet**.
+A firewall rule of a VPC network decides which connections can reach the virtual machines. The ranges `0.0.0.0/0` (IPv4) and `::/0` (IPv6) mean **every address on the internet**. The rules of a firewall policy work in the same way, on all the networks and projects that use the policy.
 
 This is expected for a public website on port 443. It is dangerous for the services that administrators and applications use internally, such as SSH (22), Remote Desktop (3389), or databases like PostgreSQL (5432), MySQL (3306) and Redis (6379). It is worse when the rule opens all the ports. A rule without `target_tags` or `target_service_accounts` applies to all the machines of the network.
 

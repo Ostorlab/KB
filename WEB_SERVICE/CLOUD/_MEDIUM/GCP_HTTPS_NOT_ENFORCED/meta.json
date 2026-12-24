@@ -1,0 +1,32 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Google Cloud load balancer or application answers in plain HTTP instead of redirecting to HTTPS, so its traffic can be read and changed on the way.",
+  "references": {
+    "Google Cloud: Set up an HTTP-to-HTTPS redirect": "https://cloud.google.com/load-balancing/docs/https/setting-up-http-https-redirect",
+    "Google Cloud: App Engine app.yaml reference": "https://cloud.google.com/appengine/docs/standard/reference/app-yaml",
+    "Terraform: google_compute_url_map": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_url_map",
+    "Terraform: google_compute_target_http_proxy": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_target_http_proxy",
+    "CWE-319: Cleartext Transmission of Sensitive Information": "https://cwe.mitre.org/data/definitions/319.html"
+  },
+  "title": "Google Cloud application available over plain HTTP",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}
