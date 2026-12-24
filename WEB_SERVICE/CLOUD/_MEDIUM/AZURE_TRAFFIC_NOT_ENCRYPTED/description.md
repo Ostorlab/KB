@@ -59,12 +59,20 @@ The following configuration turns off the encryption of the connections:
 	  location: location
 	  properties: {
 	    enableNonSslPort: true
-	    publicNetworkAccess: 'Disabled'
 	    sku: {
 	      name: 'Standard'
 	      family: 'C'
 	      capacity: 1
 	    }
+	  }
+	}
+
+	resource tls 'Microsoft.DBforPostgreSQL/flexibleServers/configurations@2024-08-01' = {
+	  parent: orders
+	  name: 'require_secure_transport'
+	  properties: {
+	    value: 'off'
+	    source: 'user-override'
 	  }
 	}
 	```

@@ -25,7 +25,7 @@ The following registry is open to everyone:
 === "Bicep"
 
 	```bicep
-	resource images 'Microsoft.ContainerRegistry/registries@2023-07-01' = {
+	resource shop 'Microsoft.ContainerRegistry/registries@2025-04-01' = {
 	  name: 'exampleshop'
 	  location: location
 	  sku: {

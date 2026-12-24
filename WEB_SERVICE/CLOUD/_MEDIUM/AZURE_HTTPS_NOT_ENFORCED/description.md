@@ -63,4 +63,54 @@ The following web application and gateway answer in plain HTTP:
 	    httpsOnly: false
 	  }
 	}
+
+	resource gateway 'Microsoft.Network/applicationGateways@2024-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    // ...
+	    frontendIPConfigurations: [
+	      {
+	        name: 'public'
+	        properties: {
+	          publicIPAddress: {
+	            id: publicAddressId
+	          }
+	        }
+	      }
+	    ]
+	    httpListeners: [
+	      {
+	        name: 'http'
+	        properties: {
+	          frontendIPConfiguration: {
+	            id: resourceId('Microsoft.Network/applicationGateways/frontendIPConfigurations', 'shop', 'public')
+	          }
+	          frontendPort: {
+	            id: resourceId('Microsoft.Network/applicationGateways/frontendPorts', 'shop', 'http')
+	          }
+	          protocol: 'Http'
+	        }
+	      }
+	    ]
+	    requestRoutingRules: [
+	      {
+	        name: 'shop'
+	        properties: {
+	          priority: 100
+	          ruleType: 'Basic'
+	          httpListener: {
+	            id: resourceId('Microsoft.Network/applicationGateways/httpListeners', 'shop', 'http')
+	          }
+	          backendAddressPool: {
+	            id: resourceId('Microsoft.Network/applicationGateways/backendAddressPools', 'shop', 'shop')
+	          }
+	          backendHttpSettings: {
+	            id: resourceId('Microsoft.Network/applicationGateways/backendHttpSettingsCollection', 'shop', 'shop')
+	          }
+	        }
+	      }
+	    ]
+	  }
+	}
 	```

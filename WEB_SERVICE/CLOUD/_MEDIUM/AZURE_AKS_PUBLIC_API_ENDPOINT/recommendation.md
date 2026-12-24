@@ -26,7 +26,7 @@ Create a private cluster. Its API then has only a private address, and the admin
 === "Bicep"
 
 	```bicep
-	resource cluster 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
 	  name: 'shop'
 	  location: location
 	  identity: {
@@ -35,14 +35,15 @@ Create a private cluster. Its API then has only a private address, and the admin
 	  properties: {
 	    dnsPrefix: 'shop'
 	    apiServerAccessProfile: {
-	      authorizedIPRanges: ['203.0.113.0/24']
+	      enablePrivateCluster: true
 	    }
 	    agentPoolProfiles: [
 	      {
-	        name: 'system'
+	        name: 'default'
 	        mode: 'System'
-	        count: 3
+	        count: 2
 	        vmSize: 'Standard_D2s_v5'
+	        vnetSubnetID: nodesSubnetId
 	      }
 	    ]
 	  }
@@ -59,6 +60,32 @@ This setting cannot be changed on an existing cluster: Terraform replaces the cl
 
 	  api_server_access_profile {
 	    authorized_ip_ranges = ["203.0.113.0/24"]
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	  name: 'shop'
+	  location: location
+	  identity: {
+	    type: 'SystemAssigned'
+	  }
+	  properties: {
+	    dnsPrefix: 'shop'
+	    apiServerAccessProfile: {
+	      authorizedIPRanges: ['203.0.113.0/24']
+	    }
+	    agentPoolProfiles: [
+	      {
+	        name: 'default'
+	        mode: 'System'
+	        count: 2
+	        vmSize: 'Standard_D2s_v5'
+	      }
+	    ]
 	  }
 	}
 	```

@@ -51,8 +51,8 @@ The following group gives its database to the internet, next to the web applicat
 === "Bicep"
 
 	```bicep
-	resource cache 'Microsoft.ContainerInstance/containerGroups@2023-05-01' = {
-	  name: 'shop-cache'
+	resource shop 'Microsoft.ContainerInstance/containerGroups@2023-05-01' = {
+	  name: 'shop'
 	  location: location
 	  properties: {
 	    osType: 'Linux'
@@ -60,12 +60,59 @@ The following group gives its database to the internet, next to the web applicat
 	      type: 'Public'
 	      ports: [
 	        {
-	          port: 6379
+	          port: 443
+	          protocol: 'TCP'
+	        }
+	        {
+	          port: 5432
 	          protocol: 'TCP'
 	        }
 	      ]
 	    }
-	    containers: containers
+	    containers: [
+	      {
+	        name: 'application'
+	        properties: {
+	          image: 'registry.example.com/shop:1.4'
+	          resources: {
+	            requests: {
+	              cpu: 1
+	              memoryInGB: 2
+	            }
+	          }
+	          ports: [
+	            {
+	              port: 443
+	              protocol: 'TCP'
+	            }
+	          ]
+	        }
+	      }
+	      {
+	        name: 'database'
+	        properties: {
+	          image: 'postgres:17'
+	          resources: {
+	            requests: {
+	              cpu: 1
+	              memoryInGB: 2
+	            }
+	          }
+	          environmentVariables: [
+	            {
+	              name: 'POSTGRES_PASSWORD'
+	              secureValue: databasePassword
+	            }
+	          ]
+	          ports: [
+	            {
+	              port: 5432
+	              protocol: 'TCP'
+	            }
+	          ]
+	        }
+	      }
+	    ]
 	  }
 	}
 	```

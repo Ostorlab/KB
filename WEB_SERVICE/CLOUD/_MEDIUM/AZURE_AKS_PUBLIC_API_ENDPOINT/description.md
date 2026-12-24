@@ -31,7 +31,7 @@ The following cluster is open to the internet, because it is not private and has
 === "Bicep"
 
 	```bicep
-	resource cluster 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
 	  name: 'shop'
 	  location: location
 	  identity: {
@@ -44,9 +44,9 @@ The following cluster is open to the internet, because it is not private and has
 	    }
 	    agentPoolProfiles: [
 	      {
-	        name: 'system'
+	        name: 'default'
 	        mode: 'System'
-	        count: 3
+	        count: 2
 	        vmSize: 'Standard_D2s_v5'
 	      }
 	    ]

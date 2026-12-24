@@ -49,12 +49,20 @@ Require TLS. This is the default of these services, so you can also remove the s
 	  location: location
 	  properties: {
 	    enableNonSslPort: false
-	    publicNetworkAccess: 'Disabled'
 	    sku: {
 	      name: 'Standard'
 	      family: 'C'
 	      capacity: 1
 	    }
+	  }
+	}
+
+	resource tls 'Microsoft.DBforPostgreSQL/flexibleServers/configurations@2024-08-01' = {
+	  parent: orders
+	  name: 'require_secure_transport'
+	  properties: {
+	    value: 'on'
+	    source: 'user-override'
 	  }
 	}
 	```

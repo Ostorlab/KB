@@ -22,12 +22,12 @@ Make the container private, and refuse anonymous access for the whole storage ac
 === "Bicep"
 
 	```bicep
-	resource files 'Microsoft.Storage/storageAccounts@2023-05-01' = {
-	  name: 'exampleshopfiles'
+	resource shop 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+	  name: 'exampleshop'
 	  location: location
 	  kind: 'StorageV2'
 	  sku: {
-	    name: 'Standard_ZRS'
+	    name: 'Standard_LRS'
 	  }
 	  properties: {
 	    allowBlobPublicAccess: false
@@ -36,8 +36,8 @@ Make the container private, and refuse anonymous access for the whole storage ac
 	  resource blobs 'blobServices' = {
 	    name: 'default'
 
-	    resource invoices 'containers' = {
-	      name: 'invoices'
+	    resource exports 'containers' = {
+	      name: 'exports'
 	      properties: {
 	        publicAccess: 'None'
 	      }

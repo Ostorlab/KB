@@ -40,12 +40,35 @@ The following configuration opens a SQL server and a Cosmos DB account to all of
 === "Bicep"
 
 	```bicep
-	resource everyAzureService 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
+	resource azure 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
 	  parent: server
-	  name: 'AllowAllWindowsAzureIps'
+	  name: 'azure'
 	  properties: {
 	    startIpAddress: '0.0.0.0'
 	    endIpAddress: '0.0.0.0'
+	  }
+	}
+
+	resource orders 'Microsoft.DocumentDB/databaseAccounts@2024-11-15' = {
+	  name: 'example-shop-orders'
+	  location: location
+	  kind: 'GlobalDocumentDB'
+	  properties: {
+	    databaseAccountOfferType: 'Standard'
+	    ipRules: [
+	      {
+	        ipAddressOrRange: '0.0.0.0'
+	      }
+	    ]
+	    consistencyPolicy: {
+	      defaultConsistencyLevel: 'Session'
+	    }
+	    locations: [
+	      {
+	        locationName: location
+	        failoverPriority: 0
+	      }
+	    ]
 	  }
 	}
 	```

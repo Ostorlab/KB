@@ -27,22 +27,22 @@ The following rule opens Remote Desktop to the whole internet:
 === "Bicep"
 
 	```bicep
-	resource shop 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
-	  name: 'shop'
+	resource servers 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'servers'
 	  location: location
 	  properties: {
 	    securityRules: [
 	      {
-	        name: 'ssh'
+	        name: 'remote-desktop'
 	        properties: {
 	          access: 'Allow'
 	          direction: 'Inbound'
-	          priority: 100
+	          priority: 200
 	          protocol: 'Tcp'
 	          sourceAddressPrefix: '*'
 	          sourcePortRange: '*'
 	          destinationAddressPrefix: '*'
-	          destinationPortRange: '22'
+	          destinationPortRange: '3389'
 	        }
 	      }
 	    ]

@@ -33,12 +33,23 @@ The following cluster has no certificate:
 === "Bicep"
 
 	```bicep
-	resource shop 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
-	  name: 'shop'
+	resource orders 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
+	  name: 'orders'
 	  location: location
 	  properties: {
-	    managementEndpoint: 'http://shop.westeurope.cloudapp.azure.com:19080'
-	    nodeTypes: nodeTypes
+	    reliabilityLevel: 'Bronze'
+	    upgradeMode: 'Automatic'
+	    vmImage: 'Windows'
+	    managementEndpoint: 'http://orders.westeurope.cloudapp.azure.com:19080'
+	    nodeTypes: [
+	      {
+	        name: 'default'
+	        vmInstanceCount: 3
+	        isPrimary: true
+	        clientConnectionEndpointPort: 19000
+	        httpGatewayEndpointPort: 19080
+	      }
+	    ]
 	  }
 	}
 	```

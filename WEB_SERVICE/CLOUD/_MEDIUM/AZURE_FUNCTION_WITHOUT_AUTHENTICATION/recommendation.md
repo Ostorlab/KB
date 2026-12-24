@@ -30,28 +30,26 @@ Require a key at least. With the level `function`, Azure refuses the requests th
 === "Bicep"
 
 	```bicep
-	resource orders 'Microsoft.Web/sites@2024-04-01' = {
-	  name: 'example-shop-orders'
-	  location: location
-	  kind: 'functionapp,linux'
+	resource orders 'Microsoft.Web/sites/functions@2024-04-01' = {
+	  parent: shop
+	  name: 'orders'
 	  properties: {
-	    serverFarmId: plan.id
-	    httpsOnly: true
-	  }
-
-	  resource list 'functions' = {
-	    name: 'list'
-	    properties: {
-	      config: {
-	        bindings: [
-	          {
-	            type: 'httpTrigger'
-	            direction: 'in'
-	            name: 'request'
-	            authLevel: 'function'
-	          }
-	        ]
-	      }
+	    language: 'Python'
+	    config: {
+	      bindings: [
+	        {
+	          type: 'httpTrigger'
+	          direction: 'in'
+	          name: 'request'
+	          authLevel: 'function'
+	          methods: ['post']
+	        }
+	        {
+	          type: 'http'
+	          direction: 'out'
+	          name: '$return'
+	        }
+	      ]
 	    }
 	  }
 	}
