@@ -55,15 +55,26 @@ Turn off the public access, and place the database in private subnets:
 	```yaml
 	- hosts: localhost
 	  tasks:
+	    - amazon.aws.rds_subnet_group:
+	        name: private
+	        state: present
+	        description: Private subnets
+	        subnets:
+	          - subnet-0123456789abcdef0
+	          - subnet-0fedcba9876543210
+
 	    - amazon.aws.rds_instance:
-	        id: shop
+	        id: orders
 	        engine: postgres
-	        db_instance_class: db.t4g.micro
-	        allocated_storage: 20
-	        username: shop
-	        password: "{{ lookup('amazon.aws.aws_secret', 'shop/database') }}"
+	        db_instance_class: db.t4g.medium
+	        allocated_storage: 50
+	        username: orders_admin
+	        password: "{{ lookup('amazon.aws.aws_secret', 'orders/database') }}"
 	        storage_encrypted: true
 	        publicly_accessible: false
+	        db_subnet_group_name: private
+	        vpc_security_group_ids:
+	          - sg-0123456789abcdef0
 	```
 
 - Write the setting explicitly in CloudFormation. When it is missing, the result depends on the subnet group, and a database that uses the default one can become public. In Terraform, the default value is `false`.

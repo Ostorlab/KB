@@ -68,6 +68,15 @@ The following configurations make the files of a bucket public:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.s3_bucket:
-	        name: shop-backups
-	        acl: public-read
+	        name: example-exports
+	        public_access:
+	          block_public_policy: false
+	          restrict_public_buckets: false
+	        policy:
+	          Version: "2012-10-17"
+	          Statement:
+	            - Effect: Allow
+	              Principal: "*"
+	              Action: s3:GetObject
+	              Resource: arn:aws:s3:::example-exports/*
 	```

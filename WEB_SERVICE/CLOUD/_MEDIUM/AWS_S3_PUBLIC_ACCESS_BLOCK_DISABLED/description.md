@@ -43,10 +43,10 @@ The following configurations turn off the protections against public policies:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.s3_bucket:
-	        name: shop-backups
+	        name: example-assets
 	        public_access:
-	          block_public_acls: false
+	          block_public_acls: true
+	          ignore_public_acls: true
 	          block_public_policy: false
-	          ignore_public_acls: false
 	          restrict_public_buckets: false
 	```

@@ -40,12 +40,11 @@ The following configurations give a public address to a database:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.rds_instance:
-	        id: shop
+	        id: orders
 	        engine: postgres
-	        db_instance_class: db.t4g.micro
-	        allocated_storage: 20
-	        username: shop
-	        password: "{{ lookup('amazon.aws.aws_secret', 'shop/database') }}"
-	        storage_encrypted: true
+	        db_instance_class: db.t4g.medium
+	        allocated_storage: 50
+	        username: orders_admin
+	        password: "{{ lookup('amazon.aws.aws_secret', 'orders/database') }}"
 	        publicly_accessible: true
 	```

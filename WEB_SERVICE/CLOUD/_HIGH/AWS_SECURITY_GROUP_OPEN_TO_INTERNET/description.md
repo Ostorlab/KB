@@ -47,8 +47,8 @@ The following configurations open SSH to the whole internet:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.ec2_security_group:
-	        name: shop-admin
-	        description: Administration of the shop
+	        name: bastion
+	        description: Bastion
 	        vpc_id: vpc-0123456789abcdef0
 	        rules:
 	          - proto: tcp

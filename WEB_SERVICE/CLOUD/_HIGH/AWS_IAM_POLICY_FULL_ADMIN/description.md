@@ -45,7 +45,7 @@ The following configurations create a policy with full access:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.iam_managed_policy:
-	        name: shop-deploy
+	        name: deploy
 	        state: present
 	        policy:
 	          Version: "2012-10-17"

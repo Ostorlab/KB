@@ -63,12 +63,20 @@ Remove the public policy or ACL, and turn on the four protections of Block Publi
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.s3_bucket:
-	        name: shop-backups
+	        name: example-exports
 	        public_access:
 	          block_public_acls: true
-	          block_public_policy: true
 	          ignore_public_acls: true
+	          block_public_policy: true
 	          restrict_public_buckets: true
+	        policy:
+	          Version: "2012-10-17"
+	          Statement:
+	            - Effect: Allow
+	              Principal:
+	                AWS: arn:aws:iam::111122223333:role/export-reader
+	              Action: s3:GetObject
+	              Resource: arn:aws:s3:::example-exports/*
 	```
 
 - To publish the files of a website, keep the bucket private and serve them with CloudFront and an origin access control. Only the CloudFront distribution can then read the bucket.

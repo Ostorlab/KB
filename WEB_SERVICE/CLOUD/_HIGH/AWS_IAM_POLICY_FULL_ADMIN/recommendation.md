@@ -51,14 +51,19 @@ List the actions that the identity needs, and the resources on which it needs th
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.iam_managed_policy:
-	        name: shop-deploy
+	        name: deploy
 	        state: present
 	        policy:
 	          Version: "2012-10-17"
 	          Statement:
 	            - Effect: Allow
-	              Action: s3:PutObject
-	              Resource: arn:aws:s3:::shop-releases/*
+	              Action:
+	                - s3:PutObject
+	                - s3:DeleteObject
+	              Resource: arn:aws:s3:::example-website/*
+	            - Effect: Allow
+	              Action: cloudfront:CreateInvalidation
+	              Resource: arn:aws:cloudfront::111122223333:distribution/EXAMPLEID
 	```
 
 - To find the actions that an existing identity uses, generate a policy from its CloudTrail activity with IAM Access Analyzer, then review the result.

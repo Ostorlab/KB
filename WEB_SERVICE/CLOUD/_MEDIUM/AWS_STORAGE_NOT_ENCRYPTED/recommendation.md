@@ -53,17 +53,26 @@ Turn on the encryption of the resource:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.rds_instance:
-	        id: shop
+	        id: orders
 	        engine: postgres
-	        db_instance_class: db.t4g.micro
-	        allocated_storage: 20
-	        username: shop
-	        password: "{{ lookup('amazon.aws.aws_secret', 'shop/database') }}"
+	        db_instance_class: db.t4g.medium
+	        allocated_storage: 50
+	        username: orders_admin
+	        password: "{{ lookup('amazon.aws.aws_secret', 'orders/database') }}"
 	        storage_encrypted: true
+	        kms_key_id: arn:aws:kms:eu-west-1:111122223333:key/1234abcd-12ab-34cd-56ef-1234567890ab
 	        publicly_accessible: false
+
+	    - amazon.aws.ec2_vol:
+	        name: data
+	        availability_zone: eu-west-1a
+	        volume_size: 100
+	        volume_type: gp2
+	        encrypted: true
+	        kms_key_id: arn:aws:kms:eu-west-1:111122223333:key/1234abcd-12ab-34cd-56ef-1234567890ab
 	```
 
-**This setting cannot be changed on an existing resource.** Terraform and CloudFormation may delete the resource and create an empty one. To keep the data, create a snapshot, copy it with encryption turned on, and create the new resource from the encrypted copy. Read the plan before you apply it.
+**This setting cannot be changed on an existing resource.** Terraform and CloudFormation may delete the resource and create an empty one. The Ansible modules show no error, but the resource stays without encryption. To keep the data, create a snapshot, copy it with encryption turned on, and create the new resource from the encrypted copy. Read the plan before you apply it.
 
 - The KMS key is optional. Without it, AWS uses the default key of the service in your account. Use your own key when you need to control who can use it, or to share encrypted snapshots with another account.
 - Turn on EBS encryption by default in each region that you use. In Terraform, use the `aws_ebs_encryption_by_default` resource. Every new disk is then encrypted.

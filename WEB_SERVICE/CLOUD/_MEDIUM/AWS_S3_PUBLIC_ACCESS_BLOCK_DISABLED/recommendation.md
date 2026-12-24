@@ -32,11 +32,11 @@ Turn on the four settings, and write all of them explicitly:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.s3_bucket:
-	        name: shop-backups
+	        name: example-assets
 	        public_access:
 	          block_public_acls: true
-	          block_public_policy: true
 	          ignore_public_acls: true
+	          block_public_policy: true
 	          restrict_public_buckets: true
 	```
 

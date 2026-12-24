@@ -40,9 +40,10 @@ The following configurations accept both versions:
 	- hosts: localhost
 	  tasks:
 	    - amazon.aws.ec2_instance:
-	        name: shop
+	        name: web
 	        image_id: ami-0123456789abcdef0
-	        instance_type: t3.micro
+	        instance_type: t3.small
 	        metadata_options:
+	          http_endpoint: enabled
 	          http_tokens: optional
 	```
