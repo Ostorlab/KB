@@ -1,0 +1,25 @@
+{
+  "risk_rating": "low",
+  "short_description": "A job with a secret or with a token that can write runs a third-party action from a tag or a branch, so whoever controls this action can change its code, steal the secret or change the repository.",
+  "references": {
+    "GitHub: Secure use reference": "https://docs.github.com/en/actions/reference/security/secure-use",
+    "GitHub: Workflow dependency lockfiles": "https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles",
+    "GitHub Advisory: tj-actions/changed-files": "https://github.com/advisories/GHSA-mrrh-fwg8-r2c3",
+    "OWASP: Ungoverned Usage of 3rd Party Services": "https://owasp.org/www-project-top-10-ci-cd-security-risks/CICD-SEC-08-Ungoverned-Usage-of-3rd-Party-Services",
+    "CWE-829: Inclusion of Functionality from Untrusted Control Sphere": "https://cwe.mitre.org/data/definitions/829.html"
+  },
+  "title": "Third-party GitHub action not pinned to a commit",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "SOC2_CONTROLS": [
+      "CC_6_8"
+    ],
+    "OWASP_TOP_10": [
+      "A08_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A03_2025"
+    ]
+  }
+}
