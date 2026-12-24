@@ -1,0 +1,29 @@
+{
+  "risk_rating": "critical",
+  "short_description": "The trust policy of an IAM role accepts every principal, so anyone with an AWS account may assume the role and use its permissions.",
+  "references": {
+    "AWS: Principal element of a policy": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_principal.html",
+    "AWS: The confused deputy problem": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html",
+    "Terraform: aws_iam_role": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_role",
+    "CloudFormation: AWS::IAM::Role": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-iam-role.html",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "AWS IAM role can be assumed by anyone",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
