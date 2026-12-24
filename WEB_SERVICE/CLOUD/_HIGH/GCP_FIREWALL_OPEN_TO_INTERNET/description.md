@@ -20,3 +20,21 @@ The following rule opens SSH to the whole internet:
 	  }
 	}
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - google.cloud.gcp_compute_firewall:
+	        name: ssh
+	        network:
+	          selfLink: global/networks/main
+	        source_ranges: ["0.0.0.0/0"]
+	        allowed:
+	          - ip_protocol: tcp
+	            ports: ["22"]
+	        project: example-shop
+	        auth_kind: application
+	        state: present
+	```
