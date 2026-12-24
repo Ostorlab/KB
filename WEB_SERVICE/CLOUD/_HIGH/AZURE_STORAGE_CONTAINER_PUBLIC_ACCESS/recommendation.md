@@ -46,6 +46,23 @@ Make the container private, and refuse anonymous access for the whole storage ac
 	}
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_storageaccount:
+	        resource_group: shop
+	        name: exampleshop
+	        account_type: Standard_LRS
+	        allow_blob_public_access: false
+
+	    - azure.azcollection.azure_rm_storageblob:
+	        resource_group: shop
+	        storage_account_name: exampleshop
+	        container: exports
+	```
+
 Give access to the applications that need the files with a role on the container:
 
 === "Terraform"
@@ -56,17 +73,6 @@ Give access to the applications that need the files with a role on the container
 	  role_definition_name = "Storage Blob Data Reader"
 	  principal_id         = azurerm_user_assigned_identity.reports.principal_id
 	}
-	```
-
-=== "Ansible"
-
-	```yaml
-	- hosts: localhost
-	  tasks:
-	    - azure.azcollection.azure_rm_storageblob:
-	        resource_group: shop
-	        storage_account_name: shopfiles
-	        container: invoices
 	```
 
 - To share one file with someone outside, create a shared access signature with a short lifetime.

@@ -57,13 +57,14 @@ The following rule opens Remote Desktop to the whole internet:
 	  tasks:
 	    - azure.azcollection.azure_rm_securitygroup:
 	        resource_group: shop
-	        name: shop-admin
+	        name: servers
 	        rules:
-	          - name: ssh
-	            protocol: Tcp
-	            destination_port_range: 22
-	            source_address_prefix: Internet
-	            access: Allow
-	            priority: 100
+	          - name: remote-desktop
+	            priority: 200
 	            direction: Inbound
+	            access: Allow
+	            protocol: Tcp
+	            source_address_prefix: "*"
+	            destination_address_prefix: "*"
+	            destination_port_range: 3389
 	```

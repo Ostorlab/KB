@@ -43,7 +43,7 @@ The following configuration opens a SQL server to the internet:
 	  tasks:
 	    - azure.azcollection.azure_rm_sqlfirewallrule:
 	        resource_group: shop
-	        server_name: shop
+	        server_name: example-shop
 	        name: everyone
 	        start_ip_address: 0.0.0.0
 	        end_ip_address: 255.255.255.255
