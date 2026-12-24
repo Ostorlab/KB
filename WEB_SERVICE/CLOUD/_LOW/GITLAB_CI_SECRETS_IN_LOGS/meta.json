@@ -1,0 +1,26 @@
+{
+  "risk_rating": "low",
+  "short_description": "A pipeline runs with the debug logs of GitLab, which contain the value of every variable of the job, so all the developers of the project can read secrets that only its maintainers should know.",
+  "references": {
+    "GitLab: Enable debug logging": "https://docs.gitlab.com/ci/variables/variables_troubleshooting/#enable-debug-logging",
+    "GitLab: CI/CD variable security": "https://docs.gitlab.com/ci/variables/#cicd-variable-security",
+    "CWE-532: Insertion of Sensitive Information into Log File": "https://cwe.mitre.org/data/definitions/532.html"
+  },
+  "title": "Secrets of a GitLab pipeline written in the logs",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_8_6"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A09_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A09_2025"
+    ]
+  }
+}
