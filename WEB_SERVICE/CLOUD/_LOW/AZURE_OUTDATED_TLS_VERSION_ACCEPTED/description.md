@@ -1,4 +1,4 @@
-TLS 1.0 and TLS 1.1 were published in 1999 and 2006. They use old algorithms, such as MD5 and SHA-1, and several attacks on them are known. The organization that writes the internet standards deprecated both versions in 2021, and current browsers refuse them.
+TLS 1.0 and TLS 1.1 were published in 1999 and 2006. They use old algorithms, such as MD5 and SHA-1, and several attacks on them are known. The IETF, which writes the internet standards, deprecated both versions in March 2021 with RFC 8996, and current browsers refuse them.
 
 App Service, Azure Functions, API Management and HDInsight still accept these versions when the configuration asks for it. Azure uses TLS 1.2 by default, so this setting lowers the protection.
 

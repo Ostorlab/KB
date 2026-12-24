@@ -27,6 +27,10 @@ Expose only the port of the application. The containers of a group share the sam
 	    image  = "postgres:17"
 	    cpu    = "1"
 	    memory = "2"
+
+	    secure_environment_variables = {
+	      POSTGRES_PASSWORD = var.database_password
+	    }
 	  }
 	}
 	```
@@ -76,6 +80,10 @@ When other machines of your network need the service, place the group in a subne
 	    image  = "postgres:17"
 	    cpu    = "1"
 	    memory = "2"
+
+	    secure_environment_variables = {
+	      POSTGRES_PASSWORD = var.database_password
+	    }
 
 	    ports {
 	      port     = 5432

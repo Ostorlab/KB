@@ -54,8 +54,12 @@ This setting cannot be changed on an existing cluster: Terraform replaces the cl
 === "Terraform"
 
 	```hcl
-	api_server_access_profile {
-	  authorized_ip_ranges = ["203.0.113.0/24"]
+	resource "azurerm_kubernetes_cluster" "shop" {
+	  # ...
+
+	  api_server_access_profile {
+	    authorized_ip_ranges = ["203.0.113.0/24"]
+	  }
 	}
 	```
 
