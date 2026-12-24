@@ -1,0 +1,26 @@
+{
+  "risk_rating": "high",
+  "short_description": "A Service Fabric cluster has no certificate, so anyone who reaches its management address controls it.",
+  "references": {
+    "Azure: Service Fabric cluster security scenarios": "https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-security",
+    "Terraform: azurerm_service_fabric_cluster": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/service_fabric_cluster",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Azure Service Fabric cluster without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

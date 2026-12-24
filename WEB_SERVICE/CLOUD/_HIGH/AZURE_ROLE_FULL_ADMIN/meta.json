@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "A role gives an application or a custom role full control of an Azure subscription, so the compromise of one identity compromises everything in it.",
+  "references": {
+    "Azure: Best practices for Azure RBAC": "https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices",
+    "Azure: Built-in roles for privileged access": "https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/privileged",
+    "Terraform: azurerm_role_assignment": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment",
+    "Terraform: azurerm_role_definition": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_definition",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "Azure role grants full control of a subscription",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

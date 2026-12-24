@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An Azure function answers HTTP requests from anyone, without a key or an identity.",
+  "references": {
+    "Azure: Azure Functions HTTP trigger": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger",
+    "Azure: Securing Azure Functions": "https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts",
+    "Terraform: azurerm_function_app_function": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/function_app_function",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Azure function callable without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

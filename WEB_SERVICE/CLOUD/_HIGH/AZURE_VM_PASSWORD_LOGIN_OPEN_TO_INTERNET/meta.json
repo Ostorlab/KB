@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "A Linux machine on Azure accepts passwords over SSH, and its network rules let anyone on the internet try them.",
+  "references": {
+    "Azure: Create and manage SSH keys for authentication to a Linux VM": "https://learn.microsoft.com/en-us/azure/virtual-machines/linux/create-ssh-keys-detailed",
+    "Azure: What is Azure Bastion?": "https://learn.microsoft.com/en-us/azure/bastion/bastion-overview",
+    "Terraform: azurerm_linux_virtual_machine": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/linux_virtual_machine",
+    "CWE-307: Improper Restriction of Excessive Authentication Attempts": "https://cwe.mitre.org/data/definitions/307.html"
+  },
+  "title": "Azure virtual machine accepts SSH passwords from the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

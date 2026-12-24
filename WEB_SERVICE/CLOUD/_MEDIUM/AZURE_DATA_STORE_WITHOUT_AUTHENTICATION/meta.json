@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An Azure Redis cache accepts connections without a password, so any machine of the network can read and change its data.",
+  "references": {
+    "Azure: Configure Azure Cache for Redis": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/cache-configure",
+    "Azure: Use Microsoft Entra ID for cache authentication": "https://learn.microsoft.com/en-us/azure/azure-cache-for-redis/cache-azure-active-directory-for-authentication",
+    "Terraform: azurerm_redis_cache": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/redis_cache",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Azure Redis cache without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}
