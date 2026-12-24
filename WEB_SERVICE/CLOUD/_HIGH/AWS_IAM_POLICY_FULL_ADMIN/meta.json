@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "An IAM policy gives full control of the account or of its permissions, so a compromise of the identity that uses it gives full control of the AWS account.",
+  "references": {
+    "AWS: Security best practices in IAM": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "AWS: IAM Access Analyzer policy generation": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-policy-generation.html",
+    "Terraform: aws_iam_policy": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy",
+    "CloudFormation: AWS::IAM::ManagedPolicy": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-iam-managedpolicy.html",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "AWS IAM policy grants full administrator access",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

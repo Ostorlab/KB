@@ -1,0 +1,30 @@
+{
+  "risk_rating": "high",
+  "short_description": "An RDS database instance is configured to have a public address, which can expose the database to connections from the internet.",
+  "references": {
+    "AWS: Hiding a DB instance in a VPC from the internet": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html",
+    "AWS: CreateDBInstance API reference": "https://docs.aws.amazon.com/AmazonRDS/latest/APIReference/API_CreateDBInstance.html",
+    "Terraform: aws_db_instance": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/db_instance",
+    "CloudFormation: AWS::RDS::DBInstance": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-rds-dbinstance.html",
+    "CWE-668: Exposure of Resource to Wrong Sphere": "https://cwe.mitre.org/data/definitions/668.html"
+  },
+  "title": "AWS RDS database instance publicly accessible",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
