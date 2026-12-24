@@ -4,6 +4,8 @@ This is expected for a public website on port 443. It is dangerous for the servi
 
 Automated tools scan the whole internet for these ports all the time. When the resource has a public address, attackers can try passwords and stolen credentials, and exploit a vulnerability of the service as soon as it is published. When the resource has no public address, the rule has no direct effect, but it leaves the resource exposed as soon as the network changes.
 
+The nodes of an EKS cluster are a special case. When a node group has an SSH key for the remote access but no source security group, AWS itself opens SSH on the nodes to the whole internet.
+
 The following configurations open SSH to the whole internet:
 
 === "Terraform"
@@ -37,4 +39,19 @@ The following configurations open SSH to the whole internet:
 	          IpProtocol: tcp
 	          FromPort: 22
 	          ToPort: 22
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.ec2_security_group:
+	        name: bastion
+	        description: Bastion
+	        vpc_id: vpc-0123456789abcdef0
+	        rules:
+	          - proto: tcp
+	            ports: 22
+	            cidr_ip: 0.0.0.0/0
 	```

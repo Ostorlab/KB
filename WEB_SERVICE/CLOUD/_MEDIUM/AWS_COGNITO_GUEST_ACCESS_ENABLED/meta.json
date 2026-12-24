@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Cognito identity pool gives AWS credentials to anyone, without a login, so everyone has the permissions of the role for guests.",
+  "references": {
+    "AWS: Identity pools console overview": "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools.html",
+    "AWS: Security best practices for Amazon Cognito identity pools": "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools-security-best-practices.html",
+    "Terraform: aws_cognito_identity_pool": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/cognito_identity_pool",
+    "CloudFormation: AWS::Cognito::IdentityPool": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-cognito-identitypool.html",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "AWS Cognito identity pool gives credentials to guests",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

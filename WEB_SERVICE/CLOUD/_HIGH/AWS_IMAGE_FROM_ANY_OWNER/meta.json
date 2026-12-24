@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "The code takes the last machine image with a given name without checking who published it, so an attacker can publish one and run their code on the new servers.",
+  "references": {
+    "AWS: Shared AMIs in Amazon EC2": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/sharing-amis.html",
+    "AWS: Control the discovery and use of AMIs with Allowed AMIs": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-allowed-amis.html",
+    "Datadog Security Labs: whoAMI, a cloud image name confusion attack": "https://securitylabs.datadoghq.com/articles/whoami-a-cloud-image-name-confusion-attack/",
+    "Terraform: aws_ami data source": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/ami",
+    "CWE-345: Insufficient Verification of Data Authenticity": "https://cwe.mitre.org/data/definitions/345.html"
+  },
+  "title": "AWS machine image can come from any owner",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_6_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_8"
+    ],
+    "OWASP_TOP_10": [
+      "A08_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A08_2025"
+    ]
+  }
+}

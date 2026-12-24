@@ -3,7 +3,7 @@ S3 **Block Public Access** is a safety net with four settings. It keeps a bucket
 - `block_public_acls` refuses new public ACLs, and `ignore_public_acls` cancels the effect of the existing ones.
 - `block_public_policy` refuses new public policies, and `restrict_public_buckets` limits the access to a bucket that already has one.
 
-Since April 2023, AWS turns on these four settings for every new bucket. The configuration of this bucket turns off at least one of them.
+Since April 2023, AWS turns on these four settings for every new bucket. An access point of a bucket has the same four settings. The configuration of this bucket or of this access point turns off at least one of them.
 
 The bucket is not public only because of this. But the next mistake in a policy or an ACL will take effect immediately, and can expose the files to everyone.
 
@@ -35,4 +35,18 @@ The following configurations turn off the protections against public policies:
 	        IgnorePublicAcls: true
 	        BlockPublicPolicy: false
 	        RestrictPublicBuckets: false
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.s3_bucket:
+	        name: example-assets
+	        public_access:
+	          block_public_acls: true
+	          ignore_public_acls: true
+	          block_public_policy: false
+	          restrict_public_buckets: false
 	```

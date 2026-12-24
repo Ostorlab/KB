@@ -33,3 +33,18 @@ The following configurations give a public address to a database:
 	      ManageMasterUserPassword: true
 	      PubliclyAccessible: true
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.rds_instance:
+	        id: orders
+	        engine: postgres
+	        db_instance_class: db.t4g.medium
+	        allocated_storage: 50
+	        username: orders_admin
+	        password: "{{ lookup('amazon.aws.aws_secret', 'orders/database') }}"
+	        publicly_accessible: true
+	```

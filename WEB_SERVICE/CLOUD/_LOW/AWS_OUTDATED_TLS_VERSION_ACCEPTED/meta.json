@@ -1,0 +1,28 @@
+{
+  "risk_rating": "low",
+  "short_description": "A load balancer, a CloudFront distribution, an API or a search domain accepts TLS versions older than 1.2, which have known weaknesses.",
+  "references": {
+    "AWS: Security policies for Application Load Balancers": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html",
+    "AWS: Protocols and ciphers between viewers and CloudFront": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-viewer-protocols-ciphers.html",
+    "RFC 8996: Deprecating TLS 1.0 and TLS 1.1": "https://www.rfc-editor.org/rfc/rfc8996",
+    "Terraform: aws_lb_listener": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/lb_listener",
+    "CWE-326: Inadequate Encryption Strength": "https://cwe.mitre.org/data/definitions/326.html"
+  },
+  "title": "AWS entry point accepts outdated TLS versions",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_7"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}

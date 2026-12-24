@@ -33,3 +33,17 @@ The following configurations accept both versions:
 	        HttpEndpoint: enabled
 	        HttpTokens: optional
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.ec2_instance:
+	        name: web
+	        image_id: ami-0123456789abcdef0
+	        instance_type: t3.small
+	        metadata_options:
+	          http_endpoint: enabled
+	          http_tokens: optional
+	```

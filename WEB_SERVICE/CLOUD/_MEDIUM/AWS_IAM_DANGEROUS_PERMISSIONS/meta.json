@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An IAM policy allows a sensitive action on every resource, so its owner can give itself more rights, use the identity of others or read every secret.",
+  "references": {
+    "AWS: Security best practices in IAM": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "AWS: Grant a user permissions to pass a role to an AWS service": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_passrole.html",
+    "AWS: Permissions boundaries for IAM entities": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html",
+    "Terraform: aws_iam_policy": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/iam_policy",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "AWS IAM policy with permissions that lead to more rights",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
