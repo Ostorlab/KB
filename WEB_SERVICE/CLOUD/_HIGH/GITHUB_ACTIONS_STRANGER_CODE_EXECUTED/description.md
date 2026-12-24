@@ -1,16 +1,14 @@
-GitHub protects the workflows that start on `pull_request`: when the pull request comes from a fork, the job receives no secret and a token that can only read. The events `pull_request_target`, `workflow_run` and `issue_comment` are different. They run **with the secrets of the repository and with a token that can write**, because they are expected to run only the code of the main branch.
-
-This workflow uses one of these events, gets the code of the pull request, and then executes it. To build or to test code is to execute it: `npm install`, `make` or `pytest` run scripts and configuration files that the author of the pull request controls.
-
-An attacker only has to open a pull request, or to comment on it. Nobody has to approve or to merge it. The attacker can then:
+This workflow gets the code of a pull request and executes it **with the secrets of the repository and with a token that can write**. An attacker only has to open a pull request, or to comment on it. Nobody has to approve or to merge it. The attacker can then:
 
 - Steal the secrets of the job.
 - Use the token to push code to the repository, or to publish a release.
 - Reach the network of the company, when the job runs on a self-hosted runner.
 
-This problem is known as a "pwn request".
+The cause is the event that starts the workflow. With `pull_request`, a job for a pull request from a fork receives no secret, and its token can only read. The events `pull_request_target`, `workflow_run` and `issue_comment` give the secrets and the token, because they are expected to run only the code of the main branch. To build or to test code is to execute it: `npm install`, `make` or `pytest` run scripts and configuration files that the author of the pull request controls.
 
-Recent versions of `actions/checkout` refuse the code of a fork in two of these events. The protection does not apply when `allow-unsafe-pr-checkout` is set, when an older version is used, or when the code is obtained with `git` or `gh`.
+A workflow that executes the code of a pull request with one of these events is known as a **pwn request**.
+
+Recent versions of `actions/checkout` refuse the code of a fork when the event is `pull_request_target` or `workflow_run`. The protection does not apply when `allow-unsafe-pr-checkout` is set, when an older version is used, or when the code is obtained with `git` or `gh`.
 
 The following workflow tests each pull request with the secrets of the repository:
 

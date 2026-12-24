@@ -1,6 +1,6 @@
 Remove the privileged mode. Both Kubernetes and Docker Compose run containers without it by default.
 
-When the application needs one specific privilege, grant only that one. The example below drops all the capabilities and adds back the single one needed to listen on a port below 1024:
+When the application needs one specific privilege, grant only that one. The example below drops all the capabilities and adds back `NET_BIND_SERVICE`, which allows a port below 1024. Add it only when the port cannot change: an application that listens on a higher port, such as 8080, needs no capability.
 
 === "Kubernetes"
 

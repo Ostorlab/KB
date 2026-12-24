@@ -1,10 +1,10 @@
-A file is downloaded with an address that starts with `http://`. Plain HTTP gives **no proof of the origin of the file and no protection on the way**. Nothing else checks the content, because no checksum is given.
+A file is downloaded over plain HTTP and without a checksum, so **nothing proves that it is the right file**. An attacker on the path between the machine and the server can answer in its place and send another file. This is a machine-in-the-middle attack, and Ansible does not notice it.
 
-An attacker on the path between the machine and the server can answer in the place of the server. This can happen on a shared network, through a compromised DNS server or on a proxy. The attacker can then replace:
+The attacker can be on the same network, control its DNS server or its proxy, or control a mirror. They can then replace:
 
-- A program or an archive, and run code on the machine, often as `root`.
-- A package, with the same result.
-- The key that verifies the packages of a repository. All the packages of the attacker are then accepted.
+- The key that verifies the packages of a repository. The machine then accepts every package that the attacker signs, also after the playbook ends.
+- A script or an archive. The next task runs it or extracts it, often as `root`.
+- A package that is installed from its file. Its installation scripts run as `root`.
 
 The following playbook downloads an archive without encryption:
 

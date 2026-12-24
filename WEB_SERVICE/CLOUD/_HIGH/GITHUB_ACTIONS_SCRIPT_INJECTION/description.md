@@ -1,4 +1,4 @@
-GitHub replaces each expression `${{ }}` of a script **before the script runs**. The value becomes a part of the code. When this value is a text that a stranger can choose, such as the title of an issue, a comment or the name of a branch, the stranger can write commands in it.
+This workflow has a **script injection**: a script contains an expression `${{ }}` whose value an attacker can choose, such as the title of an issue, a comment or the name of a branch. GitHub replaces the expression before the script runs, so the value becomes a part of the code, and the commands that it contains are executed.
 
 To attack such a workflow, it is enough to open an issue or a pull request with a title like this one:
 

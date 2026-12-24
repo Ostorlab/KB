@@ -55,6 +55,7 @@ Remove the settings that share the namespaces of the host. By default, each cont
 	}
 	```
 
+- In the Docker Compose example, the address `127.0.0.1` keeps the port reachable only from the host. When another machine reads the metrics, use an address of the host on a private network instead.
 - When two containers must share memory or see each other's processes, share the namespace between these two containers only. Use `shareProcessNamespace: true` in a Kubernetes Pod, or `ipc: "service:<name>"` and `pid: "service:<name>"` in Docker Compose.
 - Some system components, such as network plugins and node monitoring agents, need a namespace of the host. Share only the one they need, and run them in a dedicated namespace.
 - In Kubernetes, enforce the `baseline` or `restricted` Pod Security Standard on the namespace. Both reject the Pods that share the namespaces of the host.

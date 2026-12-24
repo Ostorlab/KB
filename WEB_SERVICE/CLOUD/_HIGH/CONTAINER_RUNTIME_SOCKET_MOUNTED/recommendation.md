@@ -4,7 +4,7 @@ Remove the mount of the runtime socket. The right replacement depends on why the
 - **Managing workloads in Kubernetes**: call the Kubernetes API with a dedicated service account, and give this account only the permissions it needs.
 - **Collecting logs or metrics**: use the Kubernetes API, or an agent that runs on the host outside of a container.
 
-When a container cannot work without the Docker API, do not mount the socket in it. Place a proxy between the two, and configure the proxy to accept only the required API calls. The application then talks to the proxy on a private network:
+When an application cannot work without the Docker API, move the socket out of its container. Give the socket to a small proxy that accepts only the required API calls. The application then talks to the proxy on a private network:
 
 === "Docker Compose"
 

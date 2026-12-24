@@ -30,8 +30,8 @@ The following examples run a remote script without checking it:
 	spec:
 	  containers:
 	    - name: worker
-	      image: debian:13-slim
-	      command: ["sh", "-c", "curl -sSL https://get.example.com/install.sh | sh"]
+	      image: alpine:3.21
+	      command: ["sh", "-c", "wget -qO- https://get.example.com/install.sh | sh"]
 	```
 
 === "GitHub Actions"

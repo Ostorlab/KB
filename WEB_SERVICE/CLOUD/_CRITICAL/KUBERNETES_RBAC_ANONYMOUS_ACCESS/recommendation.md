@@ -1,4 +1,4 @@
-Delete the binding, then grant the role to a named identity. Use a service account for a workload, and a user or a group of your identity provider for a person:
+Delete the binding, for example with `kubectl delete clusterrolebinding public-view`, then grant the role to a named identity. Use a service account for a workload, and a user or a group of your identity provider for a person:
 
 === "Kubernetes"
 

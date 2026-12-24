@@ -68,4 +68,4 @@ When the container really needs files of the host, reduce what it can reach:
 - Mount the exact file or the smallest directory, never a parent such as `/` or `/etc`.
 - Mount it as read-only, with `readOnly: true` in Kubernetes or `:ro` in Docker Compose.
 - Run the container with a user that is not `root`.
-- In Kubernetes, enforce the `baseline` or `restricted` Pod Security Standard on the other namespaces. Both reject `hostPath` volumes.
+- In Kubernetes, enforce the `baseline` or `restricted` Pod Security Standard on every namespace that does not need the files of the host. Both reject `hostPath` volumes.

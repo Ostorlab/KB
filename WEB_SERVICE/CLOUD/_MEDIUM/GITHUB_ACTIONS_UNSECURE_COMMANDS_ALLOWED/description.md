@@ -1,6 +1,4 @@
-In the past, a step could change the environment of the next steps by printing a command such as `::set-env name=NAME::value`. GitHub turned these commands off, because the runner accepts them **from everything that a step prints**, and not only from the workflow itself.
-
-This workflow turns them on again with `ACTIONS_ALLOW_UNSECURE_COMMANDS`.
+The setting `ACTIONS_ALLOW_UNSECURE_COMMANDS` lets **everything that a step prints** change the environment of the next steps. It turns on two old commands again, `::set-env` and `::add-path`. GitHub turned them off in 2020, because the runner accepts them from any printed text, and not only from the workflow itself.
 
 If an attacker can make a step print a text, they can use these commands. This text can be the title of an issue, the message of a commit, the name of a file or the answer of a server. The attacker can then:
 

@@ -21,5 +21,5 @@ jobs:
       - run: ./release.sh
 ```
 
-- When `permissions` is written, every permission that is not in the list is refused. To find the missing ones, run the workflow and read the errors.
+- When `permissions` is written, every permission that is not in the list is refused. A step without the right permission fails with `Resource not accessible by integration`. This error does not name the permission: look for it in the GitHub documentation of the API call or of the action that failed.
 - In the settings of the organization or of the repository, set the default permissions of the token to read only. This protects the workflows that do not write `permissions`.

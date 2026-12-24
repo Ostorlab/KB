@@ -4,7 +4,7 @@ Install the software from a source that verifies what it downloads. From the bes
 - **Use an image that already contains the tool**, identified by its digest.
 - **Download a fixed version and verify its checksum** before running it. When the content changes, the execution fails.
 
-The following examples download a fixed version of the installer and verify it. Replace the value of the checksum with the one of the version you reviewed:
+Each example uses the best option that its platform has. The Kubernetes one uses an image, identified by its digest, that already contains the tool. The GitLab one also verifies the included file with `integrity`. The others download a fixed version of the installer and verify its checksum. Replace each value between `<` and `>` with the one of the version you reviewed:
 
 === "Dockerfile"
 
