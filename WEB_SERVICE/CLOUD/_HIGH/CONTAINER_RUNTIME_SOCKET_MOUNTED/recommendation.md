@@ -30,6 +30,22 @@ When a container cannot work without the Docker API, do not mount the socket in 
 	    internal: true
 	```
 
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  container_definitions = jsonencode([
+	    {
+	      name   = "agent"
+	      image  = "registry.example.com/agent:5.2.0"
+	      memory = 256
+	    }
+	  ])
+	}
+	```
+
 The proxy still has full access to the host, so it must be treated as a sensitive component: keep it minimal, do not publish its port, and never allow the calls that create containers or run commands in them.
 
 In Kubernetes, enforce the `baseline` or `restricted` Pod Security Standard on the namespace. Both reject `hostPath` volumes, including the ones that expose a socket.

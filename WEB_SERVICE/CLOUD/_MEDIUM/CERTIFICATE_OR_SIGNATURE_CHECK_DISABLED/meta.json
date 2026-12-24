@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A command or a variable turns off the check of certificates or of package signatures, so an attacker on the network can replace what is downloaded or read what is sent.",
+  "references": {
+    "curl: SSL CA certificates": "https://curl.se/docs/sslcerts.html",
+    "Node.js: Command-line options": "https://nodejs.org/api/cli.html",
+    "Debian: apt-secure(8)": "https://manpages.debian.org/stable/apt/apt-secure.8.en.html",
+    "CWE-295: Improper Certificate Validation": "https://cwe.mitre.org/data/definitions/295.html",
+    "CWE-347: Improper Verification of Cryptographic Signature": "https://cwe.mitre.org/data/definitions/347.html"
+  },
+  "title": "Certificate or signature check disabled",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_7",
+      "CC_6_8"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021",
+      "A08_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025",
+      "A08_2025"
+    ]
+  }
+}

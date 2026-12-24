@@ -36,3 +36,27 @@ The following configurations give a container access to a sensitive directory:
 	    volumes:
 	      - /etc:/host/etc
 	```
+
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  volume {
+	    name      = "host"
+	    host_path = "/"
+	  }
+
+	  container_definitions = jsonencode([
+	    {
+	      name   = "agent"
+	      image  = "registry.example.com/agent:5.2.0"
+	      memory = 256
+	      mountPoints = [
+	        { sourceVolume = "host", containerPath = "/host" }
+	      ]
+	    }
+	  ])
+	}
+	```

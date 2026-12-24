@@ -40,6 +40,29 @@ Do not mount the directories of the host in a container. Store the data of the a
 	  backup-data:
 	```
 
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  volume {
+	    name = "data"
+	  }
+
+	  container_definitions = jsonencode([
+	    {
+	      name   = "agent"
+	      image  = "registry.example.com/agent:5.2.0"
+	      memory = 256
+	      mountPoints = [
+	        { sourceVolume = "data", containerPath = "/data" }
+	      ]
+	    }
+	  ])
+	}
+	```
+
 When the container really needs files of the host, reduce what it can reach:
 
 - Mount the exact file or the smallest directory, never a parent such as `/` or `/etc`.

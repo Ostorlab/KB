@@ -32,3 +32,22 @@ The following configurations share the namespaces of the host with a container:
 	    pid: host
 	    ipc: host
 	```
+
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  network_mode = "host"
+	  pid_mode     = "host"
+
+	  container_definitions = jsonencode([
+	    {
+	      name   = "agent"
+	      image  = "registry.example.com/agent:5.2.0"
+	      memory = 256
+	    }
+	  ])
+	}
+	```

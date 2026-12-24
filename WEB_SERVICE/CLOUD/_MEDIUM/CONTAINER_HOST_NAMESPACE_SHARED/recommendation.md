@@ -37,6 +37,24 @@ Remove the settings that share the namespaces of the host. By default, each cont
 	      - "127.0.0.1:9100:9100"
 	```
 
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  network_mode = "awsvpc"
+
+	  container_definitions = jsonencode([
+	    {
+	      name   = "agent"
+	      image  = "registry.example.com/agent:5.2.0"
+	      memory = 256
+	    }
+	  ])
+	}
+	```
+
 - When two containers must share memory or see each other's processes, share the namespace between these two containers only. Use `shareProcessNamespace: true` in a Kubernetes Pod, or `ipc: "service:<name>"` and `pid: "service:<name>"` in Docker Compose.
 - Some system components, such as network plugins and node monitoring agents, need a namespace of the host. Share only the one they need, and run them in a dedicated namespace.
 - In Kubernetes, enforce the `baseline` or `restricted` Pod Security Standard on the namespace. Both reject the Pods that share the namespaces of the host.

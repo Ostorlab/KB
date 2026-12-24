@@ -27,3 +27,20 @@ The following configurations run a container in privileged mode:
 	    image: registry.example.com/web:1.4.2
 	    privileged: true
 	```
+
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  container_definitions = jsonencode([
+	    {
+	      name       = "agent"
+	      image      = "registry.example.com/agent:5.2.0"
+	      memory     = 256
+	      privileged = true
+	    }
+	  ])
+	}
+	```

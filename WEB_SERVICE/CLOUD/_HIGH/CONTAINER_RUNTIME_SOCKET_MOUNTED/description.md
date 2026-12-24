@@ -35,3 +35,27 @@ The following configurations expose the Docker socket to a container:
 	    volumes:
 	      - /var/run/docker.sock:/var/run/docker.sock
 	```
+
+=== "Terraform (Amazon ECS)"
+
+	```hcl
+	resource "aws_ecs_task_definition" "agent" {
+	  family = "agent"
+
+	  volume {
+	    name      = "docker"
+	    host_path = "/var/run/docker.sock"
+	  }
+
+	  container_definitions = jsonencode([
+	    {
+	      name   = "agent"
+	      image  = "registry.example.com/agent:5.2.0"
+	      memory = 256
+	      mountPoints = [
+	        { sourceVolume = "docker", containerPath = "/var/run/docker.sock" }
+	      ]
+	    }
+	  ])
+	}
+	```
