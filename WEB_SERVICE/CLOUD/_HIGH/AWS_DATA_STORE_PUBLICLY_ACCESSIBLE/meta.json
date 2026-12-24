@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "A data warehouse, a database or a message broker has a public address, so its security group and its passwords are the only protection against the internet.",
+  "references": {
+    "AWS: Redshift managed security and public access": "https://docs.aws.amazon.com/redshift/latest/mgmt/rs-security-group-public-private.html",
+    "Terraform: aws_redshift_cluster": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/redshift_cluster",
+    "Terraform: aws_mq_broker": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/mq_broker",
+    "CloudFormation: AWS::Redshift::Cluster": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-redshift-cluster.html",
+    "CWE-668: Exposure of Resource to Wrong Sphere": "https://cwe.mitre.org/data/definitions/668.html"
+  },
+  "title": "AWS data store or message broker publicly accessible",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

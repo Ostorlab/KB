@@ -1,0 +1,30 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Lambda function has a public URL that does not check who calls it, so anyone on the internet can run the function.",
+  "references": {
+    "AWS: Control access to Lambda function URLs": "https://docs.aws.amazon.com/lambda/latest/dg/urls-auth.html",
+    "Terraform: aws_lambda_function_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/lambda_function_url",
+    "CloudFormation: AWS::Lambda::Url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-lambda-url.html",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "AWS Lambda function URL without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

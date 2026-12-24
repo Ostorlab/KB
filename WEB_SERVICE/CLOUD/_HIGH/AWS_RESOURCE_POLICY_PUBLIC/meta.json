@@ -1,0 +1,30 @@
+{
+  "risk_rating": "high",
+  "short_description": "The policy of an AWS resource gives access to the principal `*` without a condition on the caller, so any AWS account can use the resource.",
+  "references": {
+    "AWS: Principal element of a policy": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_principal.html",
+    "AWS: IAM Access Analyzer": "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html",
+    "AWS: The confused deputy problem": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html",
+    "Terraform: aws_sqs_queue_policy": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/sqs_queue_policy",
+    "CloudFormation: AWS::SQS::QueuePolicy": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-sqs-queuepolicy.html",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html"
+  },
+  "title": "AWS resource policy open to everyone",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

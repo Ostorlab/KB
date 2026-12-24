@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Systems Manager document is shared with all AWS accounts, so anyone can read the commands, the names and the secrets that it contains.",
+  "references": {
+    "AWS: Sharing SSM documents": "https://docs.aws.amazon.com/systems-manager/latest/userguide/documents-ssm-sharing.html",
+    "Terraform: aws_ssm_document": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ssm_document",
+    "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor": "https://cwe.mitre.org/data/definitions/200.html"
+  },
+  "title": "AWS Systems Manager document shared with everyone",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
