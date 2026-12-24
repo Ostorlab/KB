@@ -1,0 +1,27 @@
+{
+  "risk_rating": "high",
+  "short_description": "The container runs in privileged mode, which removes most of its isolation and lets an attacker who controls it take over the host.",
+  "references": {
+    "Kubernetes: Configure a Security Context for a Pod or Container": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "Kubernetes: Pod Security Standards": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "Compose specification: services": "https://docs.docker.com/reference/compose-file/services/",
+    "CWE-250: Execution with Unnecessary Privileges": "https://cwe.mitre.org/data/definitions/250.html"
+  },
+  "title": "Container runs in privileged mode",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

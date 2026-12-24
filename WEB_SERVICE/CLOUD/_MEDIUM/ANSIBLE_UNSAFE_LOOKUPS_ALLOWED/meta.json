@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The Ansible configuration lets the data of the lookups contain templates that Ansible runs, so whoever controls this data can run commands on the machine that starts the playbooks.",
+  "references": {
+    "Ansible: Configuration settings": "https://docs.ansible.com/ansible/latest/reference_appendices/config.html",
+    "Ansible: Unsafe or raw strings": "https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_advanced_syntax.html#unsafe-or-raw-strings",
+    "CWE-94: Improper Control of Generation of Code": "https://cwe.mitre.org/data/definitions/94.html"
+  },
+  "title": "Ansible runs the templates found in external data",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_94"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A03_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A05_2025"
+    ]
+  }
+}

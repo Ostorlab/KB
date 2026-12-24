@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The container is explicitly configured to run as the root user, which gives an attacker who controls it more power inside the container and makes an escape easier.",
+  "references": {
+    "Kubernetes: Configure a Security Context for a Pod or Container": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "Kubernetes: Pod Security Standards": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "Compose specification: services": "https://docs.docker.com/reference/compose-file/services/",
+    "Dockerfile reference: USER": "https://docs.docker.com/reference/dockerfile/#user",
+    "CWE-250: Execution with Unnecessary Privileges": "https://cwe.mitre.org/data/definitions/250.html"
+  },
+  "title": "Container configured to run as root",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

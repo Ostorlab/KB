@@ -1,0 +1,30 @@
+{
+  "risk_rating": "low",
+  "short_description": "The Dockerfile gives write access on files to every user, which lets any process of the container modify them.",
+  "references": {
+    "Dockerfile reference: COPY --chown and --chmod": "https://docs.docker.com/reference/dockerfile/#copy---chown---chmod",
+    "Linux manual: chmod(1)": "https://man7.org/linux/man-pages/man1/chmod.1.html",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html",
+    "CWE-276: Incorrect Default Permissions": "https://cwe.mitre.org/data/definitions/276.html"
+  },
+  "title": "World-writable files in the container image",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_276"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
