@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A file, a package or a key is downloaded over plain HTTP without a checksum, so an attacker on the network can replace it.",
+  "references": {
+    "Ansible: ansible.builtin.get_url": "https://docs.ansible.com/ansible/latest/collections/ansible/builtin/get_url_module.html",
+    "CWE-319: Cleartext Transmission of Sensitive Information": "https://cwe.mitre.org/data/definitions/319.html",
+    "CWE-494: Download of Code Without Integrity Check": "https://cwe.mitre.org/data/definitions/494.html"
+  },
+  "title": "File downloaded without encryption",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_4_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_7",
+      "CC_6_8"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021",
+      "A08_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025",
+      "A08_2025"
+    ]
+  }
+}

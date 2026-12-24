@@ -1,0 +1,29 @@
+{
+  "risk_rating": "critical",
+  "short_description": "The trust policy of an IAM role accepts the pipelines of every GitHub or GitLab repository, so anyone can assume the role from a repository of their own.",
+  "references": {
+    "AWS: Create a role for OpenID Connect federation": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-idp_oidc.html",
+    "AWS: Identity-provider controls for shared OIDC providers": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_oidc_secure-by-default.html",
+    "GitHub: Configuring OpenID Connect in Amazon Web Services": "https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws",
+    "GitLab: Configure OpenID Connect in AWS": "https://docs.gitlab.com/ci/cloud_services/aws/",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "AWS IAM role can be assumed by any code repository",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

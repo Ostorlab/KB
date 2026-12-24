@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A database or a disk is created without encryption at rest, so its data can be read by anyone who obtains the storage, a snapshot or a backup.",
+  "references": {
+    "AWS: Encrypting Amazon RDS resources": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html",
+    "AWS: Amazon EBS encryption": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-encryption.html",
+    "Terraform: aws_db_instance": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/db_instance",
+    "Terraform: aws_ebs_volume": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ebs_volume",
+    "CWE-311: Missing Encryption of Sensitive Data": "https://cwe.mitre.org/data/definitions/311.html"
+  },
+  "title": "AWS storage not encrypted at rest",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "GDPR": [
+      "ART_32"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_3_5"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A02_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A04_2025"
+    ]
+  }
+}

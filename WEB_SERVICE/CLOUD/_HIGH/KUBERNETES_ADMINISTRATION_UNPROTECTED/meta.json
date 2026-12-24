@@ -1,0 +1,35 @@
+{
+  "risk_rating": "high",
+  "short_description": "An option turns off the authentication or the authorization of a service that controls the Kubernetes cluster, so whoever reaches it can take control.",
+  "references": {
+    "Kubernetes: Kubelet authentication and authorization": "https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/",
+    "Kubernetes: Authorization": "https://kubernetes.io/docs/reference/access-authn-authz/authorization/",
+    "Kubernetes: Securing a Cluster": "https://kubernetes.io/docs/tasks/administer-cluster/securing-a-cluster/",
+    "etcd: Transport security model": "https://etcd.io/docs/v3.5/op-guide/security/",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Kubernetes administration service without access control",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_2_2",
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021",
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025",
+      "A02_2025"
+    ]
+  }
+}

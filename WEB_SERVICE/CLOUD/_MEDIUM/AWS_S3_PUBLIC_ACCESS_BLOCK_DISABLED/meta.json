@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "One or more protections of S3 Block Public Access are turned off, so a mistake in a policy or an ACL can make the bucket public.",
+  "references": {
+    "AWS: Blocking public access to your S3 storage": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html",
+    "AWS: S3 applies two security best practices to all new buckets by default": "https://aws.amazon.com/about-aws/whats-new/2023/04/amazon-s3-two-security-best-practices-buckets-default/",
+    "Terraform: aws_s3_bucket_public_access_block": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_public_access_block",
+    "CloudFormation: AWS::S3::Bucket PublicAccessBlockConfiguration": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-s3-bucket-publicaccessblockconfiguration.html",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html"
+  },
+  "title": "AWS S3 Block Public Access disabled",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

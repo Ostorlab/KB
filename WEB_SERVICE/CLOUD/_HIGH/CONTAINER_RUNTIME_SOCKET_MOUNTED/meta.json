@@ -1,0 +1,27 @@
+{
+  "risk_rating": "high",
+  "short_description": "The container has access to the socket of the container runtime, which lets an attacker who controls it start new containers and take over the host.",
+  "references": {
+    "Docker: Protect the Docker daemon socket": "https://docs.docker.com/engine/security/protect-access/",
+    "Docker: Docker daemon attack surface": "https://docs.docker.com/engine/security/#docker-daemon-attack-surface",
+    "Kubernetes: hostPath volumes": "https://kubernetes.io/docs/concepts/storage/volumes/#hostpath",
+    "CWE-250: Execution with Unnecessary Privileges": "https://cwe.mitre.org/data/definitions/250.html"
+  },
+  "title": "Container runtime socket mounted in a container",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

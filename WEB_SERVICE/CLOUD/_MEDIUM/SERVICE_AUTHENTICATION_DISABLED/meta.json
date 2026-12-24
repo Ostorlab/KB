@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A setting starts a database or an administration tool without authentication, so everyone who can reach its port can use it.",
+  "references": {
+    "Docker Official Image: postgres": "https://hub.docker.com/_/postgres",
+    "Docker: Packet filtering and firewalls": "https://docs.docker.com/engine/network/packet-filtering-firewalls/",
+    "Kubernetes: Network Policies": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Database or administration tool without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_2_2",
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

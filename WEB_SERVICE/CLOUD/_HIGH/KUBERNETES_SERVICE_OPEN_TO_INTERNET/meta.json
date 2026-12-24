@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "A Kubernetes service of type LoadBalancer gives a database or an administration port to every address, so an attacker can reach it from the internet.",
+  "references": {
+    "Kubernetes: Service of type LoadBalancer": "https://kubernetes.io/docs/concepts/services-networking/service/#loadbalancer",
+    "Kubernetes: Create an External Load Balancer": "https://kubernetes.io/docs/tasks/access-application-cluster/create-external-load-balancer/",
+    "CWE-668: Exposure of Resource to Wrong Sphere": "https://cwe.mitre.org/data/definitions/668.html"
+  },
+  "title": "Database or administration port published by a Kubernetes load balancer",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

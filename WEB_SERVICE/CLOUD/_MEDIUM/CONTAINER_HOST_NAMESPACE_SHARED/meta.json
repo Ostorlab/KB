@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The container shares the network, process or IPC namespace of the host, which exposes host services and processes to an attacker who controls it.",
+  "references": {
+    "Kubernetes: Pod Security Standards": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "Docker: Running containers": "https://docs.docker.com/engine/containers/run/",
+    "Linux manual: namespaces(7)": "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+    "CWE-653: Improper Isolation or Compartmentalization": "https://cwe.mitre.org/data/definitions/653.html"
+  },
+  "title": "Container shares a namespace with the host",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

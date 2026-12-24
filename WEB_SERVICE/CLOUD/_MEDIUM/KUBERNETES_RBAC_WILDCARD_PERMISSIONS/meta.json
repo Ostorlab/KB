@@ -1,0 +1,27 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Kubernetes role uses wildcards to grant its permissions, which gives more access than needed and also covers resources added to the cluster later.",
+  "references": {
+    "Kubernetes: Using RBAC Authorization": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "Kubernetes: RBAC Good Practices": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html"
+  },
+  "title": "Kubernetes role with wildcard permissions",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

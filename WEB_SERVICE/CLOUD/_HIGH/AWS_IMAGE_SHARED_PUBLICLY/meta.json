@@ -1,0 +1,30 @@
+{
+  "risk_rating": "high",
+  "short_description": "A machine image or a database snapshot is shared with all AWS accounts, so anyone can copy it and read everything that it contains.",
+  "references": {
+    "AWS: Make your AMI publicly available": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/sharingamis-intro.html",
+    "AWS: Block public access to your AMIs": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/block-public-access-to-amis.html",
+    "AWS: Sharing a DB snapshot": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ShareSnapshot.html",
+    "Terraform: aws_ami_launch_permission": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ami_launch_permission",
+    "Terraform: aws_db_snapshot": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/db_snapshot",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html"
+  },
+  "title": "AWS machine image or database snapshot shared with everyone",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

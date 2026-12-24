@@ -1,0 +1,28 @@
+{
+  "risk_rating": "low",
+  "short_description": "The instance accepts requests to its metadata service without a session token, which makes it easier to steal its AWS credentials through a vulnerable application.",
+  "references": {
+    "AWS: Use the Instance Metadata Service to access instance metadata": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-service.html",
+    "AWS: Configure the Instance Metadata Service options": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-options.html",
+    "Terraform: aws_instance": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/instance",
+    "CloudFormation: AWS::EC2::Instance MetadataOptions": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-ec2-instance-metadataoptions.html",
+    "CWE-918: Server-Side Request Forgery (SSRF)": "https://cwe.mitre.org/data/definitions/918.html"
+  },
+  "title": "AWS EC2 instance allows version 1 of the metadata service",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

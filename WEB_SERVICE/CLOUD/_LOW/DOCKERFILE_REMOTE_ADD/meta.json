@@ -1,0 +1,24 @@
+{
+  "risk_rating": "low",
+  "short_description": "The Dockerfile adds a file from a remote URL without checking its content, so a change on the remote server can silently modify the image.",
+  "references": {
+    "Dockerfile reference: ADD": "https://docs.docker.com/reference/dockerfile/#add",
+    "Dockerfile reference: ADD --checksum": "https://docs.docker.com/reference/dockerfile/#add---checksum",
+    "Docker: Building best practices": "https://docs.docker.com/build/building/best-practices/",
+    "CWE-494: Download of Code Without Integrity Check": "https://cwe.mitre.org/data/definitions/494.html"
+  },
+  "title": "Remote file added to the image without verification",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "SOC2_CONTROLS": [
+      "CC_6_8"
+    ],
+    "OWASP_TOP_10": [
+      "A08_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A08_2025"
+    ]
+  }
+}
