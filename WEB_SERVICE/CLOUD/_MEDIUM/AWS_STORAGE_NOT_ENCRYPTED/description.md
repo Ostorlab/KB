@@ -46,3 +46,26 @@ The following configurations create a database and a disk without encryption:
 	      Size: 100
 	      Encrypted: false
 	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.rds_instance:
+	        id: orders
+	        engine: postgres
+	        db_instance_class: db.t4g.medium
+	        allocated_storage: 50
+	        username: orders_admin
+	        password: "{{ lookup('amazon.aws.aws_secret', 'orders/database') }}"
+	        storage_encrypted: false
+	        publicly_accessible: false
+
+	    - amazon.aws.ec2_vol:
+	        name: data
+	        availability_zone: eu-west-1a
+	        volume_size: 100
+	        volume_type: gp2
+	        encrypted: false
+	```

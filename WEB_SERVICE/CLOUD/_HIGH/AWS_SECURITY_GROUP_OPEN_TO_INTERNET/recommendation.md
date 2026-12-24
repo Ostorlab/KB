@@ -30,6 +30,22 @@ Allow only the sources that need the service. For a service used by people, use 
 	          ToPort: 22
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.ec2_security_group:
+	        name: bastion
+	        description: Bastion
+	        vpc_id: vpc-0123456789abcdef0
+	        rules:
+	          - proto: tcp
+	            ports: 22
+	            cidr_ip: 203.0.113.0/24
+	            rule_desc: SSH from the company VPN
+	```
+
 For a service used by another resource of the same network, such as a database, allow the security group of this resource instead of an address range:
 
 === "Terraform"
@@ -58,6 +74,21 @@ For a service used by another resource of the same network, such as a database, 
 	          IpProtocol: tcp
 	          FromPort: 5432
 	          ToPort: 5432
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - amazon.aws.ec2_security_group:
+	        name: database
+	        description: Database
+	        vpc_id: vpc-0123456789abcdef0
+	        rules:
+	          - proto: tcp
+	            ports: 5432
+	            group_id: sg-0123456789abcdef0
 	```
 
 - To administer EC2 instances, use Session Manager. It needs no open port at all.
