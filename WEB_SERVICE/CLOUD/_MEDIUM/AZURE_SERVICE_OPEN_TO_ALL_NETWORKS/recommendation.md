@@ -58,6 +58,7 @@ When only applications in your virtual network use the service, turn off its pub
 	```
 
 - Before the change, check where your deployment pipeline runs. It also needs access, for example to create the secrets of the vault.
+- `bypass = "AzureServices"` accepts only a fixed list of Microsoft services, such as Azure Backup. The address `0.0.0.0` in the firewall of a database, such as Cosmos DB, is different: it accepts every machine in Azure, the ones of other customers included.
 - For Azure Cache for Redis, one firewall rule is enough to refuse all the other addresses.
 - A private endpoint does not close the public address by itself. Turn off the public access as well.
 - Use identities instead of access keys, so that there is no key to steal.

@@ -48,7 +48,7 @@ On an Application Gateway, serve the application on a listener with a certificat
 	}
 	```
 
-- On Azure CDN, set `is_http_allowed` to `false`, or add a delivery rule that redirects to HTTPS. On Front Door, keep `https_redirect_enabled` at its default value.
+- On Azure CDN, set `is_http_allowed` to `false`, or add a delivery rule that redirects to HTTPS. On Front Door, set `https_redirect_enabled` to `true` on each route.
 - On Container Apps, keep `allow_insecure_connections` at `false`.
 - Send the header `Strict-Transport-Security` from the application, so that browsers use HTTPS directly after the first visit.
 - Mark the session cookies as `Secure`, so that a browser never sends them in plain HTTP.

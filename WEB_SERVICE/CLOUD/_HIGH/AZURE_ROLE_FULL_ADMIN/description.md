@@ -1,4 +1,4 @@
-Several roles give full control of an Azure subscription:
+Several roles give control of all the resources of an Azure subscription:
 
 - The role `Owner`, which allows every action, the management of the permissions included.
 - The role `Contributor`, which can create, change and delete every resource. It can run commands on the virtual machines and read the keys of the storage accounts, but it cannot manage the permissions.

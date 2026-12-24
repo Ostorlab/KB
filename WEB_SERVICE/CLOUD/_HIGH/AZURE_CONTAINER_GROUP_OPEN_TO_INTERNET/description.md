@@ -36,6 +36,10 @@ The following group gives its database to the internet, next to the web applicat
 	    cpu    = "1"
 	    memory = "2"
 
+	    secure_environment_variables = {
+	      POSTGRES_PASSWORD = var.database_password
+	    }
+
 	    ports {
 	      port     = 5432
 	      protocol = "TCP"

@@ -31,21 +31,25 @@ Then close the SSH port to the internet. Allow the address range of your office 
 === "Terraform"
 
 	```hcl
-	resource "azurerm_network_security_rule" "ssh" {
-	  name                        = "ssh"
-	  resource_group_name         = azurerm_resource_group.shop.name
-	  network_security_group_name = azurerm_network_security_group.tools.name
-	  priority                    = 100
-	  direction                   = "Inbound"
-	  access                      = "Allow"
-	  protocol                    = "Tcp"
-	  source_address_prefix       = "203.0.113.0/24"
-	  source_port_range           = "*"
-	  destination_address_prefix  = "*"
-	  destination_port_range      = "22"
+	resource "azurerm_network_security_group" "tools" {
+	  name                = "tools"
+	  resource_group_name = azurerm_resource_group.shop.name
+	  location            = azurerm_resource_group.shop.location
+
+	  security_rule {
+	    name                       = "ssh"
+	    priority                   = 100
+	    direction                  = "Inbound"
+	    access                     = "Allow"
+	    protocol                   = "Tcp"
+	    source_address_prefix      = "203.0.113.0/24"
+	    source_port_range          = "*"
+	    destination_address_prefix = "*"
+	    destination_port_range     = "22"
+	  }
 	}
 	```
 
 - Azure Bastion gives access to the machines without a public address and without an open port.
-- Terraform replaces the machine when `disable_password_authentication` changes. To keep it, set `PasswordAuthentication no` in the configuration of the SSH server first.
+- Terraform replaces the machine when `disable_password_authentication` changes. If you cannot replace it now, set `PasswordAuthentication no` in the configuration of the SSH server, check the result with `sudo sshd -T`, and plan the replacement for later.
 - Read `/var/log/auth.log` on the machine, and look for successful logins from unknown addresses.

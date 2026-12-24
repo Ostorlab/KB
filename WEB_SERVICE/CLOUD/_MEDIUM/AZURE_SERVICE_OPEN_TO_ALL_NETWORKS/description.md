@@ -1,7 +1,7 @@
-Key Vault, Cosmos DB, Redis, storage accounts and other data services of Azure have a public address, and their own network rules to choose who can connect to it:
+Key Vault, Cosmos DB, Azure Cache for Redis and storage accounts each have a public address by default. Each one also has its own network rules, which choose who can connect:
 
-- Key Vault, Cosmos DB and Redis accept **every network** as long as no rule exists.
-- On all these services, the list of allowed addresses has no effect when `default_action` is `Allow`.
+- All of them accept **every network** as long as no rule exists.
+- On Key Vault and storage accounts, the list of allowed addresses has no effect when `default_action` is `Allow`.
 
 The service still asks for a key or an identity, so it does not give access by itself. But the network protection is missing, and an attacker can:
 
