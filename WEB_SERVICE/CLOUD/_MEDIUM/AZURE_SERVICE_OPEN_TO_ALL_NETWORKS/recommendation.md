@@ -20,6 +20,37 @@ Refuse the networks that you do not name, and allow only the ones that need the 
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.KeyVault/vaults@2023-07-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    tenantId: subscription().tenantId
+	    enableRbacAuthorization: true
+	    sku: {
+	      name: 'standard'
+	      family: 'A'
+	    }
+	    networkAcls: {
+	      defaultAction: 'Deny'
+	      bypass: 'AzureServices'
+	      ipRules: [
+	        {
+	          value: '203.0.113.0/24'
+	        }
+	      ]
+	      virtualNetworkRules: [
+	        {
+	          id: applicationSubnetId
+	        }
+	      ]
+	    }
+	  }
+	}
+	```
+
 When only applications in your virtual network use the service, turn off its public access and connect them through a private endpoint:
 
 === "Terraform"
@@ -53,6 +84,48 @@ When only applications in your virtual network use the service, turn off its pub
 	    private_connection_resource_id = azurerm_cosmosdb_account.orders.id
 	    subresource_names              = ["Sql"]
 	    is_manual_connection           = false
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource orders 'Microsoft.DocumentDB/databaseAccounts@2024-11-15' = {
+	  name: 'example-shop-orders'
+	  location: location
+	  kind: 'GlobalDocumentDB'
+	  properties: {
+	    databaseAccountOfferType: 'Standard'
+	    publicNetworkAccess: 'Disabled'
+	    consistencyPolicy: {
+	      defaultConsistencyLevel: 'Session'
+	    }
+	    locations: [
+	      {
+	        locationName: location
+	        failoverPriority: 0
+	      }
+	    ]
+	  }
+	}
+
+	resource endpoint 'Microsoft.Network/privateEndpoints@2024-05-01' = {
+	  name: 'orders'
+	  location: location
+	  properties: {
+	    subnet: {
+	      id: databaseSubnetId
+	    }
+	    privateLinkServiceConnections: [
+	      {
+	        name: 'orders'
+	        properties: {
+	          privateLinkServiceId: orders.id
+	          groupIds: ['Sql']
+	        }
+	      }
+	    ]
 	  }
 	}
 	```

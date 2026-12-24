@@ -27,3 +27,27 @@ The following cluster has no access control:
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	  name: 'shop'
+	  location: location
+	  identity: {
+	    type: 'SystemAssigned'
+	  }
+	  properties: {
+	    dnsPrefix: 'shop'
+	    enableRBAC: false
+	    agentPoolProfiles: [
+	      {
+	        name: 'default'
+	        mode: 'System'
+	        count: 2
+	        vmSize: 'Standard_D2s_v5'
+	      }
+	    ]
+	  }
+	}
+	```

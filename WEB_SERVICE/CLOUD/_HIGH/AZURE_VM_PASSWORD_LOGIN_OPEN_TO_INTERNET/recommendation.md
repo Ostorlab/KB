@@ -26,6 +26,56 @@ Refuse passwords, and use an SSH key:
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	param adminUsername string = 'operator'
+
+	resource machine 'Microsoft.Compute/virtualMachines@2024-07-01' = {
+	  name: 'tools'
+	  location: location
+	  properties: {
+	    hardwareProfile: {
+	      vmSize: 'Standard_B2s'
+	    }
+	    osProfile: {
+	      computerName: 'tools'
+	      adminUsername: adminUsername
+	      linuxConfiguration: {
+	        disablePasswordAuthentication: true
+	        ssh: {
+	          publicKeys: [
+	            {
+	              path: '/home/${adminUsername}/.ssh/authorized_keys'
+	              keyData: operatorPublicKey
+	            }
+	          ]
+	        }
+	      }
+	    }
+	    storageProfile: {
+	      imageReference: {
+	        id: ubuntuImageId
+	      }
+	      osDisk: {
+	        createOption: 'FromImage'
+	        caching: 'ReadWrite'
+	        managedDisk: {
+	          storageAccountType: 'Standard_LRS'
+	        }
+	      }
+	    }
+	    networkProfile: {
+	      networkInterfaces: [
+	        {
+	          id: network.id
+	        }
+	      ]
+	    }
+	  }
+	}
+	```
+
 Then close the SSH port to the internet. Allow the address range of your office or of your VPN only:
 
 === "Terraform"
@@ -46,6 +96,32 @@ Then close the SSH port to the internet. Allow the address range of your office 
 	    source_port_range          = "*"
 	    destination_address_prefix = "*"
 	    destination_port_range     = "22"
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource tools 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'tools'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'ssh'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 100
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '203.0.113.0/24'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '*'
+	          destinationPortRange: '22'
+	        }
+	      }
+	    ]
 	  }
 	}
 	```

@@ -23,3 +23,48 @@ The following rule opens Remote Desktop to the whole internet:
 	  destination_port_range      = "3389"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource servers 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'servers'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'remote-desktop'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 200
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '*'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '*'
+	          destinationPortRange: '3389'
+	        }
+	      }
+	    ]
+	  }
+	}
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_securitygroup:
+	        resource_group: shop
+	        name: servers
+	        rules:
+	          - name: remote-desktop
+	            priority: 200
+	            direction: Inbound
+	            access: Allow
+	            protocol: Tcp
+	            source_address_prefix: "*"
+	            destination_address_prefix: "*"
+	            destination_port_range: 3389
+	```

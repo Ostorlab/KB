@@ -28,3 +28,32 @@ The following configurations give full control of the subscription:
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	targetScope = 'subscription'
+
+	resource deployment 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
+	  name: guid(subscription().id, deploymentPrincipalId, 'owner')
+	  properties: {
+	    principalId: deploymentPrincipalId
+	    principalType: 'ServicePrincipal'
+	    roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', '8e3af657-a8ff-443c-a75c-2fe8c4bcb635')
+	  }
+	}
+
+	resource operator 'Microsoft.Authorization/roleDefinitions@2022-04-01' = {
+	  name: guid(subscription().id, 'operator')
+	  properties: {
+	    roleName: 'operator'
+	    type: 'CustomRole'
+	    assignableScopes: [subscription().id]
+	    permissions: [
+	      {
+	        actions: ['*']
+	      }
+	    ]
+	  }
+	}
+	```

@@ -21,3 +21,19 @@ The following web application accepts TLS 1.0:
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Web/sites@2024-04-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    serverFarmId: plan.id
+	    httpsOnly: true
+	    siteConfig: {
+	      minTlsVersion: '1.0'
+	    }
+	  }
+	}
+	```

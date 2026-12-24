@@ -63,3 +63,92 @@ The following machine accepts passwords from the whole internet:
 	  source_image_id = data.azurerm_shared_image.ubuntu.id
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	param adminUsername string = 'operator'
+
+	resource tools 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'tools'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'ssh'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 100
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '*'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '*'
+	          destinationPortRange: '22'
+	        }
+	      }
+	    ]
+	  }
+	}
+
+	resource network 'Microsoft.Network/networkInterfaces@2024-05-01' = {
+	  name: 'tools'
+	  location: location
+	  properties: {
+	    networkSecurityGroup: {
+	      id: tools.id
+	    }
+	    ipConfigurations: [
+	      {
+	        name: 'public'
+	        properties: {
+	          privateIPAllocationMethod: 'Dynamic'
+	          publicIPAddress: {
+	            id: publicAddressId
+	          }
+	          subnet: {
+	            id: toolsSubnetId
+	          }
+	        }
+	      }
+	    ]
+	  }
+	}
+
+	resource machine 'Microsoft.Compute/virtualMachines@2024-07-01' = {
+	  name: 'tools'
+	  location: location
+	  properties: {
+	    hardwareProfile: {
+	      vmSize: 'Standard_B2s'
+	    }
+	    osProfile: {
+	      computerName: 'tools'
+	      adminUsername: adminUsername
+	      adminPassword: adminPassword
+	      linuxConfiguration: {
+	        disablePasswordAuthentication: false
+	      }
+	    }
+	    storageProfile: {
+	      imageReference: {
+	        id: ubuntuImageId
+	      }
+	      osDisk: {
+	        createOption: 'FromImage'
+	        caching: 'ReadWrite'
+	        managedDisk: {
+	          storageAccountType: 'Standard_LRS'
+	        }
+	      }
+	    }
+	    networkProfile: {
+	      networkInterfaces: [
+	        {
+	          id: network.id
+	        }
+	      ]
+	    }
+	  }
+	}
+	```

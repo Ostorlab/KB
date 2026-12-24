@@ -27,3 +27,29 @@ The following cluster is open to the internet, because it is not private and has
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	  name: 'shop'
+	  location: location
+	  identity: {
+	    type: 'SystemAssigned'
+	  }
+	  properties: {
+	    dnsPrefix: 'shop'
+	    apiServerAccessProfile: {
+	      enablePrivateCluster: false
+	    }
+	    agentPoolProfiles: [
+	      {
+	        name: 'default'
+	        mode: 'System'
+	        count: 2
+	        vmSize: 'Standard_D2s_v5'
+	      }
+	    ]
+	  }
+	}
+	```

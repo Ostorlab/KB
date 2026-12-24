@@ -38,3 +38,41 @@ The following configuration turns off the encryption of the connections:
 	  value     = "off"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource files 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+	  name: 'exampleshopfiles'
+	  location: location
+	  kind: 'StorageV2'
+	  sku: {
+	    name: 'Standard_ZRS'
+	  }
+	  properties: {
+	    supportsHttpsTrafficOnly: false
+	  }
+	}
+
+	resource sessions 'Microsoft.Cache/redis@2024-11-01' = {
+	  name: 'example-shop-sessions'
+	  location: location
+	  properties: {
+	    enableNonSslPort: true
+	    sku: {
+	      name: 'Standard'
+	      family: 'C'
+	      capacity: 1
+	    }
+	  }
+	}
+
+	resource tls 'Microsoft.DBforPostgreSQL/flexibleServers/configurations@2024-08-01' = {
+	  parent: orders
+	  name: 'require_secure_transport'
+	  properties: {
+	    value: 'off'
+	    source: 'user-override'
+	  }
+	}
+	```

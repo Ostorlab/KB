@@ -27,3 +27,48 @@ The following configuration lets anyone list and read the files of a container:
 	  container_access_type = "container"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+	  name: 'exampleshop'
+	  location: location
+	  kind: 'StorageV2'
+	  sku: {
+	    name: 'Standard_LRS'
+	  }
+	  properties: {
+	    allowBlobPublicAccess: true
+	  }
+
+	  resource blobs 'blobServices' = {
+	    name: 'default'
+
+	    resource exports 'containers' = {
+	      name: 'exports'
+	      properties: {
+	        publicAccess: 'Container'
+	      }
+	    }
+	  }
+	}
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_storageaccount:
+	        resource_group: shop
+	        name: exampleshop
+	        account_type: Standard_LRS
+	        allow_blob_public_access: true
+
+	    - azure.azcollection.azure_rm_storageblob:
+	        resource_group: shop
+	        storage_account_name: exampleshop
+	        container: exports
+	        public_access: container
+	```

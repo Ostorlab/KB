@@ -14,6 +14,19 @@ Refuse plain HTTP on the application. App Service then redirects each request to
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Web/sites@2024-04-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    serverFarmId: plan.id
+	    httpsOnly: true
+	  }
+	}
+	```
+
 On an Application Gateway, serve the application on a listener with a certificate, and keep the plain HTTP listener only to redirect:
 
 === "Terraform"
@@ -44,6 +57,65 @@ On an Application Gateway, serve the application on a listener with a certificat
 	    rule_type                   = "Basic"
 	    http_listener_name          = "http"
 	    redirect_configuration_name = "https"
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource gateway 'Microsoft.Network/applicationGateways@2024-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    // ...
+	    httpListeners: [
+	      // ...
+	      {
+	        name: 'https'
+	        properties: {
+	          frontendIPConfiguration: {
+	            id: resourceId('Microsoft.Network/applicationGateways/frontendIPConfigurations', 'shop', 'public')
+	          }
+	          frontendPort: {
+	            id: resourceId('Microsoft.Network/applicationGateways/frontendPorts', 'shop', 'https')
+	          }
+	          protocol: 'Https'
+	          sslCertificate: {
+	            id: resourceId('Microsoft.Network/applicationGateways/sslCertificates', 'shop', 'shop')
+	          }
+	        }
+	      }
+	    ]
+	    redirectConfigurations: [
+	      {
+	        name: 'https'
+	        properties: {
+	          redirectType: 'Permanent'
+	          targetListener: {
+	            id: resourceId('Microsoft.Network/applicationGateways/httpListeners', 'shop', 'https')
+	          }
+	          includePath: true
+	          includeQueryString: true
+	        }
+	      }
+	    ]
+	    requestRoutingRules: [
+	      // ...
+	      {
+	        name: 'redirect'
+	        properties: {
+	          priority: 100
+	          ruleType: 'Basic'
+	          httpListener: {
+	            id: resourceId('Microsoft.Network/applicationGateways/httpListeners', 'shop', 'http')
+	          }
+	          redirectConfiguration: {
+	            id: resourceId('Microsoft.Network/applicationGateways/redirectConfigurations', 'shop', 'https')
+	          }
+	        }
+	      }
+	    ]
 	  }
 	}
 	```

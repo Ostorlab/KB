@@ -32,6 +32,46 @@ Remove the rule, and connect your applications through your virtual network. Wit
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource server 'Microsoft.Sql/servers@2023-08-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    version: '12.0'
+	    publicNetworkAccess: 'Disabled'
+	    administrators: {
+	      administratorType: 'ActiveDirectory'
+	      principalType: 'Group'
+	      login: 'database-administrators'
+	      sid: administratorsGroupId
+	      tenantId: subscription().tenantId
+	      azureADOnlyAuthentication: true
+	    }
+	  }
+	}
+
+	resource endpoint 'Microsoft.Network/privateEndpoints@2024-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    subnet: {
+	      id: databaseSubnetId
+	    }
+	    privateLinkServiceConnections: [
+	      {
+	        name: 'shop'
+	        properties: {
+	          privateLinkServiceId: server.id
+	          groupIds: ['sqlServer']
+	        }
+	      }
+	    ]
+	  }
+	}
+	```
+
 - Before the change, list the services that connect to the database, such as App Service, Azure Functions or Data Factory, and connect each one to the virtual network.
 - If a service cannot join the network, allow its outbound addresses only.
 - Use Microsoft Entra ID instead of passwords, so that a stolen connection string is not enough to log in.

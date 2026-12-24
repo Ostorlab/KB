@@ -25,3 +25,23 @@ The following cache does not ask for a password:
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource sessions 'Microsoft.Cache/redis@2024-11-01' = {
+	  name: 'example-shop-sessions'
+	  location: location
+	  properties: {
+	    subnetId: cacheSubnetId
+	    sku: {
+	      name: 'Premium'
+	      family: 'P'
+	      capacity: 1
+	    }
+	    redisConfiguration: {
+	      authnotrequired: 'true'
+	    }
+	  }
+	}
+	```

@@ -51,3 +51,57 @@ The following vault, database and storage account accept every network. In the s
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.KeyVault/vaults@2023-07-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    tenantId: subscription().tenantId
+	    enableRbacAuthorization: true
+	    sku: {
+	      name: 'standard'
+	      family: 'A'
+	    }
+	  }
+	}
+
+	resource orders 'Microsoft.DocumentDB/databaseAccounts@2024-11-15' = {
+	  name: 'example-shop-orders'
+	  location: location
+	  kind: 'GlobalDocumentDB'
+	  properties: {
+	    databaseAccountOfferType: 'Standard'
+	    consistencyPolicy: {
+	      defaultConsistencyLevel: 'Session'
+	    }
+	    locations: [
+	      {
+	        locationName: location
+	        failoverPriority: 0
+	      }
+	    ]
+	  }
+	}
+
+	resource files 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+	  name: 'exampleshopfiles'
+	  location: location
+	  kind: 'StorageV2'
+	  sku: {
+	    name: 'Standard_ZRS'
+	  }
+	  properties: {
+	    networkAcls: {
+	      defaultAction: 'Allow'
+	      ipRules: [
+	        {
+	          value: '203.0.113.0/24'
+	        }
+	      ]
+	    }
+	  }
+	}
+	```

@@ -18,6 +18,51 @@ Allow only the sources that need the service. For a service used by people, use 
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource servers 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
+	  name: 'servers'
+	  location: location
+	  properties: {
+	    securityRules: [
+	      {
+	        name: 'remote-desktop'
+	        properties: {
+	          access: 'Allow'
+	          direction: 'Inbound'
+	          priority: 200
+	          protocol: 'Tcp'
+	          sourceAddressPrefix: '203.0.113.0/24'
+	          sourcePortRange: '*'
+	          destinationAddressPrefix: '10.0.1.0/24'
+	          destinationPortRange: '3389'
+	        }
+	      }
+	    ]
+	  }
+	}
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_securitygroup:
+	        resource_group: shop
+	        name: servers
+	        rules:
+	          - name: remote-desktop
+	            priority: 200
+	            direction: Inbound
+	            access: Allow
+	            protocol: Tcp
+	            source_address_prefix: 203.0.113.0/24
+	            destination_address_prefix: 10.0.1.0/24
+	            destination_port_range: 3389
+	```
+
 For a service used by other machines, such as a database, allow their application security group instead of an address range:
 
 === "Terraform"

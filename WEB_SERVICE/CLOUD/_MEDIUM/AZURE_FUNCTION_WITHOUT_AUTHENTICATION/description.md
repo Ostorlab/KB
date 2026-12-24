@@ -36,3 +36,31 @@ The following function can be called by anyone:
 	  })
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource orders 'Microsoft.Web/sites/functions@2024-04-01' = {
+	  parent: shop
+	  name: 'orders'
+	  properties: {
+	    language: 'Python'
+	    config: {
+	      bindings: [
+	        {
+	          type: 'httpTrigger'
+	          direction: 'in'
+	          name: 'request'
+	          authLevel: 'anonymous'
+	          methods: ['post']
+	        }
+	        {
+	          type: 'http'
+	          direction: 'out'
+	          name: '$return'
+	        }
+	      ]
+	    }
+	  }
+	}
+	```

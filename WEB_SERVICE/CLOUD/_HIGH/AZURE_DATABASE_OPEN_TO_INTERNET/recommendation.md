@@ -32,6 +32,46 @@ Turn off the public access of the server, and connect your applications through 
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource server 'Microsoft.Sql/servers@2023-08-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    version: '12.0'
+	    publicNetworkAccess: 'Disabled'
+	    administrators: {
+	      administratorType: 'ActiveDirectory'
+	      principalType: 'Group'
+	      login: 'database-administrators'
+	      sid: administratorsGroupId
+	      tenantId: subscription().tenantId
+	      azureADOnlyAuthentication: true
+	    }
+	  }
+	}
+
+	resource endpoint 'Microsoft.Network/privateEndpoints@2024-05-01' = {
+	  name: 'shop-database'
+	  location: location
+	  properties: {
+	    subnet: {
+	      id: privateSubnetId
+	    }
+	    privateLinkServiceConnections: [
+	      {
+	        name: 'shop-database'
+	        properties: {
+	          privateLinkServiceId: server.id
+	          groupIds: ['sqlServer']
+	        }
+	      }
+	    ]
+	  }
+	}
+	```
+
 When the public access is needed, allow only known addresses, such as the ones of your office or your VPN:
 
 === "Terraform"
@@ -43,6 +83,32 @@ When the public access is needed, allow only known addresses, such as the ones o
 	  start_ip_address = "203.0.113.0"
 	  end_ip_address   = "203.0.113.255"
 	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource office 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
+	  parent: server
+	  name: 'office'
+	  properties: {
+	    startIpAddress: '203.0.113.0'
+	    endIpAddress: '203.0.113.255'
+	  }
+	}
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_sqlfirewallrule:
+	        resource_group: shop
+	        server_name: example-shop
+	        name: office
+	        start_ip_address: 203.0.113.0
+	        end_ip_address: 203.0.113.255
 	```
 
 - Avoid the rule from `0.0.0.0` to `0.0.0.0` as well. It allows every Azure service, the ones of other customers included.

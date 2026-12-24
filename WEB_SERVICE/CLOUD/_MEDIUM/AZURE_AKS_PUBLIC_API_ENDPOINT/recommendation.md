@@ -23,6 +23,33 @@ Create a private cluster. Its API then has only a private address, and the admin
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	  name: 'shop'
+	  location: location
+	  identity: {
+	    type: 'SystemAssigned'
+	  }
+	  properties: {
+	    dnsPrefix: 'shop'
+	    apiServerAccessProfile: {
+	      enablePrivateCluster: true
+	    }
+	    agentPoolProfiles: [
+	      {
+	        name: 'default'
+	        mode: 'System'
+	        count: 2
+	        vmSize: 'Standard_D2s_v5'
+	        vnetSubnetID: nodesSubnetId
+	      }
+	    ]
+	  }
+	}
+	```
+
 This setting cannot be changed on an existing cluster: Terraform replaces the cluster. When this is not possible, limit the public address to known sources, such as your office, your VPN or your deployment tools:
 
 === "Terraform"
@@ -33,6 +60,32 @@ This setting cannot be changed on an existing cluster: Terraform replaces the cl
 
 	  api_server_access_profile {
 	    authorized_ip_ranges = ["203.0.113.0/24"]
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ContainerService/managedClusters@2024-09-01' = {
+	  name: 'shop'
+	  location: location
+	  identity: {
+	    type: 'SystemAssigned'
+	  }
+	  properties: {
+	    dnsPrefix: 'shop'
+	    apiServerAccessProfile: {
+	      authorizedIPRanges: ['203.0.113.0/24']
+	    }
+	    agentPoolProfiles: [
+	      {
+	        name: 'default'
+	        mode: 'System'
+	        count: 2
+	        vmSize: 'Standard_D2s_v5'
+	      }
+	    ]
 	  }
 	}
 	```

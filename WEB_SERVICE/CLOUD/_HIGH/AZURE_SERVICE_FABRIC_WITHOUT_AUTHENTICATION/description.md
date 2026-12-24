@@ -29,3 +29,27 @@ The following cluster has no certificate:
 	  }
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource orders 'Microsoft.ServiceFabric/clusters@2021-06-01' = {
+	  name: 'orders'
+	  location: location
+	  properties: {
+	    reliabilityLevel: 'Bronze'
+	    upgradeMode: 'Automatic'
+	    vmImage: 'Windows'
+	    managementEndpoint: 'http://orders.westeurope.cloudapp.azure.com:19080'
+	    nodeTypes: [
+	      {
+	        name: 'default'
+	        vmInstanceCount: 3
+	        isPrimary: true
+	        clientConnectionEndpointPort: 19000
+	        httpGatewayEndpointPort: 19080
+	      }
+	    ]
+	  }
+	}
+	```

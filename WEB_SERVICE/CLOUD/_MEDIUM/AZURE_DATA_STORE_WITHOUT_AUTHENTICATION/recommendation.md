@@ -26,6 +26,36 @@ Remove the setting, because the authentication is on by default. Accept the iden
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource sessions 'Microsoft.Cache/redis@2024-11-01' = {
+	  name: 'example-shop-sessions'
+	  location: location
+	  properties: {
+	    subnetId: cacheSubnetId
+	    sku: {
+	      name: 'Premium'
+	      family: 'P'
+	      capacity: 1
+	    }
+	    redisConfiguration: {
+	      'aad-enabled': 'true'
+	    }
+	  }
+	}
+
+	resource shop 'Microsoft.Cache/redis/accessPolicyAssignments@2024-11-01' = {
+	  parent: sessions
+	  name: 'shop'
+	  properties: {
+	    accessPolicyName: 'Data Contributor'
+	    objectId: shopPrincipalId
+	    objectIdAlias: 'shop'
+	  }
+	}
+	```
+
 - Update the applications before the change: a client without a password is refused as soon as the authentication is on.
 - If you use access keys, keep them in Key Vault and replace them regularly.
 - Limit the machines that can reach the subnet of the cache with a network security group.

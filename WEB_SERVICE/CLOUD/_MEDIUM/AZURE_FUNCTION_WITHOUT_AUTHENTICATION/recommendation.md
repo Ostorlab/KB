@@ -27,6 +27,34 @@ Require a key at least. With the level `function`, Azure refuses the requests th
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource orders 'Microsoft.Web/sites/functions@2024-04-01' = {
+	  parent: shop
+	  name: 'orders'
+	  properties: {
+	    language: 'Python'
+	    config: {
+	      bindings: [
+	        {
+	          type: 'httpTrigger'
+	          direction: 'in'
+	          name: 'request'
+	          authLevel: 'function'
+	          methods: ['post']
+	        }
+	        {
+	          type: 'http'
+	          direction: 'out'
+	          name: '$return'
+	        }
+	      ]
+	    }
+	  }
+	}
+	```
+
 A key is shared by all the callers and does not tell who they are. When people or other applications call the function, turn on the authentication of the application with Microsoft Entra ID, and refuse the requests without an identity:
 
 === "Terraform"

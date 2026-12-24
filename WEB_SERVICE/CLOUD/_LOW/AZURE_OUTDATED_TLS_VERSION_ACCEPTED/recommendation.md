@@ -17,6 +17,23 @@ Require TLS 1.2 at least, for the application and for its deployment site:
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Web/sites@2024-04-01' = {
+	  name: 'example-shop'
+	  location: location
+	  properties: {
+	    serverFarmId: plan.id
+	    httpsOnly: true
+	    siteConfig: {
+	      minTlsVersion: '1.2'
+	      scmMinTlsVersion: '1.2'
+	    }
+	  }
+	}
+	```
+
 On API Management, turn off the old versions for the clients and for the servers behind the gateway:
 
 === "Terraform"

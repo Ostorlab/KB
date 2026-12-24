@@ -19,6 +19,50 @@ Make the container private, and refuse anonymous access for the whole storage ac
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+	  name: 'exampleshop'
+	  location: location
+	  kind: 'StorageV2'
+	  sku: {
+	    name: 'Standard_LRS'
+	  }
+	  properties: {
+	    allowBlobPublicAccess: false
+	  }
+
+	  resource blobs 'blobServices' = {
+	    name: 'default'
+
+	    resource exports 'containers' = {
+	      name: 'exports'
+	      properties: {
+	        publicAccess: 'None'
+	      }
+	    }
+	  }
+	}
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_storageaccount:
+	        resource_group: shop
+	        name: exampleshop
+	        account_type: Standard_LRS
+	        allow_blob_public_access: false
+
+	    - azure.azcollection.azure_rm_storageblob:
+	        resource_group: shop
+	        storage_account_name: exampleshop
+	        container: exports
+	```
+
 Give access to the applications that need the files with a role on the container:
 
 === "Terraform"

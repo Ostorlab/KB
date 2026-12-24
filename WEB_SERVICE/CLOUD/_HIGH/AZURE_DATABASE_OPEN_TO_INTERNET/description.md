@@ -22,3 +22,29 @@ The following configuration opens a SQL server to the internet:
 	  end_ip_address   = "255.255.255.255"
 	}
 	```
+
+=== "Bicep"
+
+	```bicep
+	resource everyone 'Microsoft.Sql/servers/firewallRules@2023-08-01' = {
+	  parent: server
+	  name: 'everyone'
+	  properties: {
+	    startIpAddress: '0.0.0.0'
+	    endIpAddress: '255.255.255.255'
+	  }
+	}
+	```
+
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - azure.azcollection.azure_rm_sqlfirewallrule:
+	        resource_group: shop
+	        server_name: example-shop
+	        name: everyone
+	        start_ip_address: 0.0.0.0
+	        end_ip_address: 255.255.255.255
+	```

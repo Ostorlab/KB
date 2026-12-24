@@ -35,6 +35,65 @@ Expose only the port of the application. The containers of a group share the sam
 	}
 	```
 
+=== "Bicep"
+
+	```bicep
+	resource shop 'Microsoft.ContainerInstance/containerGroups@2023-05-01' = {
+	  name: 'shop'
+	  location: location
+	  properties: {
+	    osType: 'Linux'
+	    ipAddress: {
+	      type: 'Public'
+	      ports: [
+	        {
+	          port: 443
+	          protocol: 'TCP'
+	        }
+	      ]
+	    }
+	    containers: [
+	      {
+	        name: 'application'
+	        properties: {
+	          image: 'registry.example.com/shop:1.4'
+	          resources: {
+	            requests: {
+	              cpu: 1
+	              memoryInGB: 2
+	            }
+	          }
+	          ports: [
+	            {
+	              port: 443
+	              protocol: 'TCP'
+	            }
+	          ]
+	        }
+	      }
+	      {
+	        name: 'database'
+	        properties: {
+	          image: 'postgres:17'
+	          resources: {
+	            requests: {
+	              cpu: 1
+	              memoryInGB: 2
+	            }
+	          }
+	          environmentVariables: [
+	            {
+	              name: 'POSTGRES_PASSWORD'
+	              secureValue: databasePassword
+	            }
+	          ]
+	        }
+	      }
+	    ]
+	  }
+	}
+	```
+
 When other machines of your network need the service, place the group in a subnet. It then has a private address only:
 
 === "Terraform"
@@ -62,6 +121,58 @@ When other machines of your network need the service, place the group in a subne
 	      port     = 5432
 	      protocol = "TCP"
 	    }
+	  }
+	}
+	```
+
+=== "Bicep"
+
+	```bicep
+	resource database 'Microsoft.ContainerInstance/containerGroups@2023-05-01' = {
+	  name: 'database'
+	  location: location
+	  properties: {
+	    osType: 'Linux'
+	    subnetIds: [
+	      {
+	        id: databaseSubnetId
+	      }
+	    ]
+	    ipAddress: {
+	      type: 'Private'
+	      ports: [
+	        {
+	          port: 5432
+	          protocol: 'TCP'
+	        }
+	      ]
+	    }
+	    containers: [
+	      {
+	        name: 'database'
+	        properties: {
+	          image: 'postgres:17'
+	          resources: {
+	            requests: {
+	              cpu: 1
+	              memoryInGB: 2
+	            }
+	          }
+	          environmentVariables: [
+	            {
+	              name: 'POSTGRES_PASSWORD'
+	              secureValue: databasePassword
+	            }
+	          ]
+	          ports: [
+	            {
+	              port: 5432
+	              protocol: 'TCP'
+	            }
+	          ]
+	        }
+	      }
+	    ]
 	  }
 	}
 	```
