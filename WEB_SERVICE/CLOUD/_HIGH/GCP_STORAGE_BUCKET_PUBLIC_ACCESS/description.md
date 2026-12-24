@@ -31,11 +31,24 @@ The following configuration lets anyone list and read the files of a bucket:
 	```yaml
 	- hosts: localhost
 	  tasks:
+	    - google.cloud.gcp_storage_bucket:
+	        name: example-exports
+	        location: EU
+	        default_object_acl:
+	          - bucket:
+	              name: example-exports
+	            entity: allUsers
+	            role: READER
+	        project: example-shop
+	        auth_kind: application
+	        state: present
+
 	    - google.cloud.gcp_storage_bucket_access_control:
-	        bucket: shop-backups
+	        bucket:
+	          name: example-exports
 	        entity: allUsers
 	        role: READER
-	        project: shop
-	        auth_kind: serviceaccount
+	        project: example-shop
+	        auth_kind: application
 	        state: present
 	```

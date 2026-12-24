@@ -22,14 +22,19 @@ Give the role to the identities that need it. Turn on uniform bucket-level acces
 	```yaml
 	- hosts: localhost
 	  tasks:
-	    - google.cloud.gcp_storage_bucket_access_control:
-	        bucket: shop-backups
-	        entity: user-auditor@example.com
-	        role: READER
-	        project: shop
-	        auth_kind: serviceaccount
+	    - google.cloud.gcp_storage_bucket:
+	        name: example-exports
+	        location: EU
+	        iam_configuration:
+	          uniform_bucket_level_access:
+	            enabled: true
+	          public_access_prevention: enforced
+	        project: example-shop
+	        auth_kind: application
 	        state: present
 	```
+
+Ansible has no module that gives a role on a bucket. The Ansible example closes the public access, and `gcloud storage buckets add-iam-policy-binding` then gives the role to the identities that need it.
 
 - To protect all the buckets of an organization, use the organization policy `constraints/storage.publicAccessPrevention`.
 - To share one file with someone outside, create a signed URL with a short lifetime.

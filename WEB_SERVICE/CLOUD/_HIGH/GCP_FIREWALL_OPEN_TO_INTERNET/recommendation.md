@@ -16,6 +16,25 @@ To administer machines, use Identity-Aware Proxy. It checks the identity of each
 	}
 	```
 
+=== "Ansible"
+
+	```yaml
+	- hosts: localhost
+	  tasks:
+	    - google.cloud.gcp_compute_firewall:
+	        name: ssh-from-identity-aware-proxy
+	        network:
+	          selfLink: global/networks/main
+	        source_ranges: ["35.235.240.0/20"]
+	        target_tags: ["administered"]
+	        allowed:
+	          - ip_protocol: tcp
+	            ports: ["22"]
+	        project: example-shop
+	        auth_kind: application
+	        state: present
+	```
+
 For a service used by other machines, such as a database, allow their service account instead of an address range:
 
 === "Terraform"
@@ -40,13 +59,16 @@ For a service used by other machines, such as a database, allow their service ac
 	- hosts: localhost
 	  tasks:
 	    - google.cloud.gcp_compute_firewall:
-	        name: shop-admin
+	        name: postgres
+	        network:
+	          selfLink: global/networks/main
+	        source_service_accounts: ["application@example-shop.iam.gserviceaccount.com"]
+	        target_service_accounts: ["database@example-shop.iam.gserviceaccount.com"]
 	        allowed:
 	          - ip_protocol: tcp
-	            ports: ["22"]
-	        source_ranges: ["203.0.113.0/24"]
-	        project: shop
-	        auth_kind: serviceaccount
+	            ports: ["5432"]
+	        project: example-shop
+	        auth_kind: application
 	        state: present
 	```
 
