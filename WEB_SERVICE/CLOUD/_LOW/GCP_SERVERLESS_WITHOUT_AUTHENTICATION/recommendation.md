@@ -26,5 +26,5 @@ First decide if the service is made for the public. If it is not, give the role 
 If the service is made for the public:
 
 - Check in the code the identity and the permissions of the user for each operation that is not public.
-- Set a maximum number of instances, to limit the cost of an attack.
+- Set a maximum number of instances with `max_instance_count`, in the `scaling` block of the service, to limit the cost of an attack.
 - Give the service its own service account, with only the permissions it needs, so that a vulnerability in the code has a limited effect.

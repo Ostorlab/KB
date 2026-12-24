@@ -1,4 +1,4 @@
-To administer machines, use Identity-Aware Proxy. It checks the identity of each person before the connection, and the machines need no external address. The firewall then accepts only the addresses of this service:
+To administer machines, use Identity-Aware Proxy. It checks the identity of each person before the connection, and the machines need no external address. Each person needs the role `roles/iap.tunnelResourceAccessor`, and connects with `gcloud compute ssh --tunnel-through-iap`. The firewall then accepts only the addresses of this service:
 
 === "Terraform"
 

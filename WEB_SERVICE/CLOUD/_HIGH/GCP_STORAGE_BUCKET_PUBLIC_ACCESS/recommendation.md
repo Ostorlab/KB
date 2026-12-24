@@ -1,4 +1,4 @@
-Give the role to the identities that need it, and turn on public access prevention, which refuses any later permission for everyone:
+Give the role to the identities that need it. Turn on uniform bucket-level access, which turns off the ACLs, and public access prevention, which refuses any permission for everyone:
 
 === "Terraform"
 
@@ -33,5 +33,5 @@ Give the role to the identities that need it, and turn on public access preventi
 
 - To protect all the buckets of an organization, use the organization policy `constraints/storage.publicAccessPrevention`.
 - To share one file with someone outside, create a signed URL with a short lifetime.
-- To publish a website, use a separate bucket that contains nothing else, with a role that only reads the files.
+- To publish a website, use a separate bucket that contains nothing else, without public access prevention. Give `allUsers` the role `roles/storage.legacyObjectReader` on this bucket. It reads the files, but it does not list them, unlike `roles/storage.objectViewer`.
 - If the bucket was public, check its access logs, and replace the secrets that the files contain.

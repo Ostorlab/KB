@@ -1,8 +1,22 @@
-Give the instance only a private address, and connect your applications through your VPC network:
+Give the instance only a private address, and connect your applications through your VPC network. The network first needs a private connection to the services of Google, with its own range of addresses:
 
 === "Terraform"
 
 	```hcl
+	resource "google_compute_global_address" "databases" {
+	  name          = "databases"
+	  purpose       = "VPC_PEERING"
+	  address_type  = "INTERNAL"
+	  prefix_length = 16
+	  network       = google_compute_network.main.id
+	}
+
+	resource "google_service_networking_connection" "databases" {
+	  network                 = google_compute_network.main.id
+	  service                 = "servicenetworking.googleapis.com"
+	  reserved_peering_ranges = [google_compute_global_address.databases.name]
+	}
+
 	resource "google_sql_database_instance" "shop" {
 	  name             = "shop"
 	  database_version = "POSTGRES_17"

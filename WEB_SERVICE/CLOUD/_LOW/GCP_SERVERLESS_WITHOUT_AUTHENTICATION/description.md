@@ -1,4 +1,4 @@
-By default, Google Cloud checks the identity of the callers of a Cloud Run service or a function. When the role that allows the calls is given to `allUsers`, or when the check is turned off, **anyone on the internet** can send requests to the code.
+By default, Google Cloud checks the identity of the callers of a Cloud Run service or a function. They need the role `roles/run.invoker`, or `roles/cloudfunctions.invoker` for a function of the first generation. When this role is given to `allUsers`, or when `invoker_iam_disabled = true` turns off the check of a Cloud Run service, **anyone on the internet** can send requests to the code.
 
 This is normal for a public website, or for an API that checks its users itself. It is a problem for an internal service, whose code often trusts every request because it expects the platform to filter them. An attacker who finds the address can then:
 
