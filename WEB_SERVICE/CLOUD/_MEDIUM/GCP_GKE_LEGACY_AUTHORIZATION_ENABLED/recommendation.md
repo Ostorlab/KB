@@ -16,7 +16,20 @@ Some applications may depend on the broad permissions. Before the change, find t
 === "Terraform"
 
 	```hcl
-	resource "kubernetes_role_binding" "deployer" {
+	resource "kubernetes_role_v1" "deployer" {
+	  metadata {
+	    name      = "deployer"
+	    namespace = "shop"
+	  }
+
+	  rule {
+	    api_groups = ["apps"]
+	    resources  = ["deployments"]
+	    verbs      = ["get", "list", "watch", "patch"]
+	  }
+	}
+
+	resource "kubernetes_role_binding_v1" "deployer" {
 	  metadata {
 	    name      = "deployer"
 	    namespace = "shop"
@@ -25,7 +38,7 @@ Some applications may depend on the broad permissions. Before the change, find t
 	  role_ref {
 	    api_group = "rbac.authorization.k8s.io"
 	    kind      = "Role"
-	    name      = "deployer"
+	    name      = kubernetes_role_v1.deployer.metadata[0].name
 	  }
 
 	  subject {

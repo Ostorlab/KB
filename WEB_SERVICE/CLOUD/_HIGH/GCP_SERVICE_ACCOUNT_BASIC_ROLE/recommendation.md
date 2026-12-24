@@ -17,6 +17,6 @@ Give the predefined roles that match what the application does, on the smallest 
 	}
 	```
 
-- For an account that already exists, use the recommendations of IAM. They list the permissions that were not used in the last months.
+- For an account that already exists, use the IAM recommender. It looks at the permissions used in the last 90 days, and proposes a smaller role.
 - Do not create keys for service accounts. For a pipeline outside Google Cloud, use Workload Identity Federation.
 - Give each application its own service account, so that their permissions stay separate.

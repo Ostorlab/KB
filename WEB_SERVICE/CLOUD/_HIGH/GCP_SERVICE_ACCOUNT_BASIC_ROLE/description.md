@@ -1,4 +1,4 @@
-The **basic roles** of Google Cloud existed before the detailed ones, and they contain thousands of permissions, on all the services of the project:
+The **basic roles** of Google Cloud existed before the predefined roles, and they contain thousands of permissions, on all the services of the project:
 
 - `roles/owner` allows everything, the management of the permissions included.
 - `roles/editor` allows the creation, the change and the deletion of most resources.

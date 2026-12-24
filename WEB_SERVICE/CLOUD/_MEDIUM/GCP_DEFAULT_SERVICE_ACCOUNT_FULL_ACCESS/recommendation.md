@@ -37,4 +37,4 @@ Create a service account for each kind of machine, and give it only the roles it
 
 - For a GKE node pool, set `service_account` in `node_config`, and give the account the role `roles/container.defaultNodeServiceAccount`.
 - If a machine does not use the Google Cloud APIs, create it without the `service_account` block.
-- Remove the `Editor` role from the default account when no machine depends on it, and use the organization policy `iam.automaticIamGrantsForDefaultServiceAccounts` so that new projects do not receive it.
+- Remove the `Editor` role from the default account when no machine depends on it, and use the organization policy `constraints/iam.automaticIamGrantsForDefaultServiceAccounts` so that new projects do not receive it.
