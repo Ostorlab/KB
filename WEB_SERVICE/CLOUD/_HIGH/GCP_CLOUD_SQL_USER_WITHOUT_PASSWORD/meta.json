@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "A MySQL user of Cloud SQL has no password, so anyone who can reach the database logs in with the name of the user only.",
+  "references": {
+    "Google Cloud: About MySQL users": "https://cloud.google.com/sql/docs/mysql/users",
+    "Google Cloud: IAM authentication for Cloud SQL": "https://cloud.google.com/sql/docs/mysql/iam-authentication",
+    "Terraform: google_sql_user": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/sql_user",
+    "CWE-258: Empty Password in Configuration File": "https://cwe.mitre.org/data/definitions/258.html"
+  },
+  "title": "Cloud SQL user without a password",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

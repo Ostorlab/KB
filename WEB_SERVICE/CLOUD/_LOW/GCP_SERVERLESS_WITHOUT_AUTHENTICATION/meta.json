@@ -1,0 +1,28 @@
+{
+  "risk_rating": "low",
+  "short_description": "A Cloud Run service or a Cloud Run function answers requests from anyone, without checking the identity of the caller.",
+  "references": {
+    "Google Cloud: Allowing public (unauthenticated) access": "https://docs.cloud.google.com/run/docs/authenticating/public",
+    "Google Cloud: Restrict network ingress for Cloud Run": "https://docs.cloud.google.com/run/docs/securing/ingress",
+    "Terraform: google_cloud_run_v2_service_iam": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/cloud_run_v2_service_iam",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Google Cloud service callable without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

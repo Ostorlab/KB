@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A GKE cluster uses the legacy authorization, which gives broad permissions to every service account of the cluster.",
+  "references": {
+    "Google Cloud: Harden your cluster's security": "https://docs.cloud.google.com/kubernetes-engine/docs/how-to/hardening-your-cluster",
+    "Google Cloud: Configure role-based access control": "https://docs.cloud.google.com/kubernetes-engine/docs/how-to/role-based-access-control",
+    "Terraform: google_container_cluster": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/container_cluster",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "Google Kubernetes Engine legacy authorization enabled",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

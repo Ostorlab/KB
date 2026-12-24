@@ -1,0 +1,29 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Redis or Valkey store of Memorystore accepts connections without a password, so any machine of the network can read and change its data.",
+  "references": {
+    "Google Cloud: About Redis AUTH": "https://cloud.google.com/memorystore/docs/redis/about-redis-auth",
+    "Google Cloud: About IAM authentication for Memorystore for Redis Cluster": "https://cloud.google.com/memorystore/docs/cluster/about-iam-auth",
+    "Terraform: google_redis_instance": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/redis_instance",
+    "Terraform: google_redis_cluster": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/redis_cluster",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Google Cloud Memorystore without authentication",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

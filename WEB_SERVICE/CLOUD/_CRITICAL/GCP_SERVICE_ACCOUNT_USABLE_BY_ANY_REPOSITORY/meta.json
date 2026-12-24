@@ -1,0 +1,29 @@
+{
+  "risk_rating": "critical",
+  "short_description": "A workload identity pool accepts the pipelines of every GitHub or GitLab repository and gives them a permission, so anyone can use it from a repository of their own.",
+  "references": {
+    "Google Cloud: Configure Workload Identity Federation with deployment pipelines": "https://cloud.google.com/iam/docs/workload-identity-federation-with-deployment-pipelines",
+    "Google Cloud: Best practices for using Workload Identity Federation": "https://cloud.google.com/iam/docs/best-practices-for-using-workload-identity-federation",
+    "GitHub: Configuring OpenID Connect in Google Cloud Platform": "https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-google-cloud-platform",
+    "Terraform: google_iam_workload_identity_pool_provider": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/iam_workload_identity_pool_provider",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Google Cloud permission can be used by any code repository",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

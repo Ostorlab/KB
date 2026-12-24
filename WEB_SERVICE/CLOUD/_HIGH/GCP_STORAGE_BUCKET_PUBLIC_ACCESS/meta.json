@@ -1,0 +1,28 @@
+{
+  "risk_rating": "high",
+  "short_description": "The permissions of a Cloud Storage bucket include everyone, which can expose its content or let anyone modify it.",
+  "references": {
+    "Google Cloud: Public access prevention": "https://docs.cloud.google.com/storage/docs/public-access-prevention",
+    "Google Cloud: Overview of access control": "https://docs.cloud.google.com/storage/docs/access-control",
+    "Terraform: google_storage_bucket_iam": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/storage_bucket_iam",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html"
+  },
+  "title": "Google Cloud Storage bucket open to public access",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

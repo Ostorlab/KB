@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The metadata server of the GKE nodes answers to the containers, so any of them can get the credentials of the node.",
+  "references": {
+    "Google Cloud: About Workload Identity Federation for GKE": "https://cloud.google.com/kubernetes-engine/docs/concepts/workload-identity",
+    "Google Cloud: Harden your cluster's security": "https://cloud.google.com/kubernetes-engine/docs/how-to/hardening-your-cluster",
+    "Terraform: google_container_node_pool": "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/container_node_pool",
+    "CWE-668: Exposure of Resource to Wrong Sphere": "https://cwe.mitre.org/data/definitions/668.html"
+  },
+  "title": "Google Cloud GKE nodes give their credentials to every container",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
