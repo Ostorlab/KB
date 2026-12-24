@@ -1,0 +1,32 @@
+{
+  "risk_rating": "high",
+  "short_description": "A password, a token or a private key is written as plain text in the infrastructure code, so anyone who can read the repository can use it.",
+  "references": {
+    "OWASP: Secrets Management Cheat Sheet": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html",
+    "Kubernetes: Good practices for Kubernetes Secrets": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/",
+    "Docker: Build secrets": "https://docs.docker.com/build/building/secrets/",
+    "Terraform: Manage sensitive data": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data",
+    "Bicep: Use Azure Key Vault to pass a secret as a parameter": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/key-vault-parameter",
+    "CWE-798: Use of Hard-coded Credentials": "https://cwe.mitre.org/data/definitions/798.html"
+  },
+  "title": "Credential written in the infrastructure code",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_798"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_8_6"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "risk_rating": "critical",
+  "short_description": "A Kubernetes binding grants permissions to unauthenticated requests, so anyone who can reach the API server can use them without credentials.",
+  "references": {
+    "Kubernetes: Using RBAC Authorization": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "Kubernetes: RBAC Good Practices": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
+    "Kubernetes: Anonymous requests": "https://kubernetes.io/docs/reference/access-authn-authz/authentication/#anonymous-requests",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Kubernetes permissions granted to anonymous users",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

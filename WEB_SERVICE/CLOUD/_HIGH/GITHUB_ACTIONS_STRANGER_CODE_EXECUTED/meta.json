@@ -1,0 +1,30 @@
+{
+  "risk_rating": "high",
+  "short_description": "A workflow gets the code of a pull request and executes it in a job that has secrets or a token that can write, so anyone who can open a pull request can take them.",
+  "references": {
+    "GitHub: Securely using pull_request_target": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target",
+    "GitHub Security Lab: Preventing pwn requests": "https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/",
+    "OWASP: Poisoned Pipeline Execution": "https://owasp.org/www-project-top-10-ci-cd-security-risks/CICD-SEC-04-Poisoned-Pipeline-Execution",
+    "CWE-829: Inclusion of Functionality from Untrusted Control Sphere": "https://cwe.mitre.org/data/definitions/829.html"
+  },
+  "title": "Code of a pull request executed with the secrets of the repository",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_6_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_8",
+      "CC_8_1"
+    ],
+    "OWASP_TOP_10": [
+      "A08_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A03_2025",
+      "A08_2025"
+    ]
+  }
+}

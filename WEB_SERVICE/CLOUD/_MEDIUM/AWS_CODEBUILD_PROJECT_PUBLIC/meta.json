@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The builds of a CodeBuild project are public, so anyone can read their logs and download their artifacts.",
+  "references": {
+    "AWS: Public build projects in CodeBuild": "https://docs.aws.amazon.com/codebuild/latest/userguide/public-builds.html",
+    "Terraform: aws_codebuild_project": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/codebuild_project",
+    "CloudFormation: AWS::CodeBuild::Project": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-codebuild-project.html",
+    "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor": "https://cwe.mitre.org/data/definitions/200.html"
+  },
+  "title": "AWS CodeBuild project with public builds",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}

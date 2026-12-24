@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The configuration turns off a kernel protection of the container, such as seccomp or AppArmor, so an attacker who controls the container has more ways to reach the host.",
+  "references": {
+    "Kubernetes: Seccomp and Kubernetes": "https://kubernetes.io/docs/reference/node/seccomp/",
+    "Kubernetes: Pod Security Standards": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "Docker: Seccomp security profiles": "https://docs.docker.com/engine/security/seccomp/",
+    "Docker: AppArmor security profiles": "https://docs.docker.com/engine/security/apparmor/",
+    "CWE-693: Protection Mechanism Failure": "https://cwe.mitre.org/data/definitions/693.html"
+  },
+  "title": "Container isolation disabled",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

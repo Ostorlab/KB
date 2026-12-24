@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The container is granted powerful Linux capabilities that can help an attacker who controls it to reach the host or its network.",
+  "references": {
+    "Kubernetes: Configure a Security Context for a Pod or Container": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "Kubernetes: Pod Security Standards": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "Linux manual: capabilities(7)": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "Compose specification: services": "https://docs.docker.com/reference/compose-file/services/",
+    "CWE-250: Execution with Unnecessary Privileges": "https://cwe.mitre.org/data/definitions/250.html"
+  },
+  "title": "Container granted dangerous Linux capabilities",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "risk_rating": "high",
+  "short_description": "A workflow puts a text that anyone can choose, such as the title of an issue, directly in a script, so a stranger can run commands with the secrets of the repository.",
+  "references": {
+    "GitHub: Script injections": "https://docs.github.com/en/actions/concepts/security/script-injections",
+    "GitHub: Secure use reference": "https://docs.github.com/en/actions/reference/security/secure-use",
+    "GitHub Security Lab: Untrusted input": "https://securitylab.github.com/resources/github-actions-untrusted-input/",
+    "CWE-94: Improper Control of Generation of Code": "https://cwe.mitre.org/data/definitions/94.html"
+  },
+  "title": "Script injection in a GitHub Actions workflow",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_94"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_6_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_8_1"
+    ],
+    "OWASP_TOP_10": [
+      "A03_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A05_2025"
+    ]
+  }
+}
