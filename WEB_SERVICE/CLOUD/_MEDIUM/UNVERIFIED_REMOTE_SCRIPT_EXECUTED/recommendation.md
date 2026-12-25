@@ -57,6 +57,67 @@ Each example uses the best option that its platform has. The Kubernetes one uses
 	    - bash install.sh
 	```
 
+=== "Azure Pipelines"
+
+	```yaml
+	pool:
+	  vmImage: ubuntu-latest
+	steps:
+	  - bash: |
+	      set -e
+	      curl -fsSLo install.sh https://downloads.example.com/tool/1.4.2/install.sh
+	      echo "<SHA256_OF_THE_REVIEWED_FILE>  install.sh" | sha256sum -c -
+	      bash install.sh
+	```
+
+=== "CircleCI"
+
+	```yaml
+	version: 2.1
+	jobs:
+	  build:
+	    docker:
+	      - image: cimg/base:2026.10
+	    steps:
+	      - checkout
+	      - run: |
+	          curl -fsSLo install.sh https://downloads.example.com/tool/1.4.2/install.sh
+	          echo "<SHA256_OF_THE_REVIEWED_FILE>  install.sh" | sha256sum -c -
+	          bash install.sh
+	```
+
+=== "Jenkins"
+
+	```groovy
+	pipeline {
+	    agent any
+	    stages {
+	        stage('Build') {
+	            steps {
+	                sh '''
+	                    curl -fsSLo install.sh https://downloads.example.com/tool/1.4.2/install.sh
+	                    echo "<SHA256_OF_THE_REVIEWED_FILE>  install.sh" | sha256sum -c -
+	                    bash install.sh
+	                '''
+	            }
+	        }
+	    }
+	}
+	```
+
+=== "Bitbucket Pipelines"
+
+	```yaml
+	image: node:24
+	pipelines:
+	  default:
+	    - step:
+	        script:
+	          - curl -fsSLo install.sh https://downloads.example.com/tool/1.4.2/install.sh
+	          - echo "<SHA256_OF_THE_REVIEWED_FILE>  install.sh" | sha256sum -c -
+	          - bash install.sh
+	```
+
 === "Ansible"
 
 	```yaml

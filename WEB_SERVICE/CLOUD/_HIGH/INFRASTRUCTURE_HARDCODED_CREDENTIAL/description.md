@@ -98,6 +98,63 @@ The value is not shown in this report. The following examples have the same prob
 	  DEPLOY_TOKEN: <THE_REAL_TOKEN>
 	```
 
+=== "Azure Pipelines"
+
+	```yaml
+	variables:
+	  deployToken: <THE_REAL_TOKEN>
+	steps:
+	  - script: ./deploy.sh
+	```
+
+=== "CircleCI"
+
+	```yaml
+	version: 2.1
+	jobs:
+	  build:
+	    docker:
+	      - image: cimg/base:2026.10
+	    environment:
+	      DEPLOY_TOKEN: <THE_REAL_TOKEN>
+	    steps:
+	      - checkout
+	      - run: ./deploy.sh
+	```
+
+=== "Jenkins"
+
+	```groovy
+	pipeline {
+	    agent any
+	    environment {
+	        DEPLOY_TOKEN = '<THE_REAL_TOKEN>'
+	    }
+	    stages {
+	        stage('Deploy') {
+	            steps {
+	                sh './deploy.sh'
+	            }
+	        }
+	    }
+	}
+	```
+
+=== "Bitbucket Pipelines"
+
+	```yaml
+	pipelines:
+	  default:
+	    - step:
+	        script:
+	          - pipe: atlassian/ftp-deploy:0.7.1
+	            variables:
+	              USER: shop
+	              PASSWORD: <THE_REAL_PASSWORD>
+	              SERVER: ftp.example.com
+	              REMOTE_PATH: /var/www/shop
+	```
+
 === "Ansible"
 
 	```yaml
