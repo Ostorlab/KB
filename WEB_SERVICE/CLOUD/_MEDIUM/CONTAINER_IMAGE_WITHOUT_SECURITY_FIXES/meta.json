@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A container image holds a version of an operating system, a language or a database that gets no security fixes any more, so its new vulnerabilities stay open.",
+  "references": {
+    "Docker: Building best practices": "https://docs.docker.com/build/building/best-practices/",
+    "Docker: Official images": "https://docs.docker.com/docker-hub/image-library/trusted-content/",
+    "NIST SP 800-190: Application Container Security Guide": "https://csrc.nist.gov/pubs/sp/800/190/final",
+    "OWASP Top 10: Vulnerable and Outdated Components": "https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/",
+    "CWE-1104: Use of Unmaintained Third Party Components": "https://cwe.mitre.org/data/definitions/1104.html"
+  },
+  "title": "Container image with a version that gets no security fixes",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_6_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_7_1"
+    ],
+    "OWASP_TOP_10": [
+      "A06_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A03_2025"
+    ]
+  }
+}
