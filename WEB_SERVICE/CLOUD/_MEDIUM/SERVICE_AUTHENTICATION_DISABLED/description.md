@@ -8,7 +8,7 @@ An attacker who reaches the service can:
 - Run commands on the machine, when the service allows it. A Docker daemon and a Jupyter server give this directly, and most databases have a function that leads to it.
 - Use the credentials that an administration tool keeps for other systems.
 
-The following configurations start PostgreSQL without a password:
+The following configurations start PostgreSQL without a password, or let every client into Redis, PostgreSQL and Docker by the configuration file of the server:
 
 === "Kubernetes"
 
@@ -45,4 +45,31 @@ The following configurations start PostgreSQL without a password:
 	      POSTGRES_HOST_AUTH_METHOD: trust
 	    ports:
 	      - "5432:5432"
+	```
+
+=== "redis.conf"
+
+	```text
+	bind 0.0.0.0
+	port 6379
+	protected-mode no
+	```
+
+=== "pg_hba.conf"
+
+	```text
+	# TYPE  DATABASE  USER  ADDRESS      METHOD
+	local   all       all                peer
+	host    all       all   0.0.0.0/0    trust
+	```
+
+=== "daemon.json"
+
+	```json
+	{
+	  "hosts": [
+	    "unix:///var/run/docker.sock",
+	    "tcp://0.0.0.0:2375"
+	  ]
+	}
 	```
