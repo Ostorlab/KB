@@ -1,0 +1,34 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An ingress or a route gives an administration or monitoring tool that asks for no login to clients outside of the Kubernetes cluster, so everyone who reaches the ingress controller can use it.",
+  "references": {
+    "Kubernetes: Ingress": "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+    "Traefik: API and dashboard, Security": "https://doc.traefik.io/traefik/reference/install-configuration/api-dashboard/",
+    "Prometheus: Security model": "https://prometheus.io/docs/operating/security/",
+    "Apache Flink: Security": "https://flink.apache.org/what-is-flink/security/",
+    "Envoy Gateway: Basic Authentication": "https://gateway.envoyproxy.io/docs/tasks/security/basic-auth/",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html"
+  },
+  "title": "Administration tool without a login published by a Kubernetes ingress",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_1_4",
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A07_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A07_2025"
+    ]
+  }
+}
