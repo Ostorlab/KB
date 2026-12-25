@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "An Azure Container App gives the port of a database, a message queue or a remote access service to the whole internet.",
+  "references": {
+    "Azure: Ingress in Azure Container Apps": "https://learn.microsoft.com/en-us/azure/container-apps/ingress-overview",
+    "Azure: Networking in Azure Container Apps environment": "https://learn.microsoft.com/en-us/azure/container-apps/networking",
+    "Terraform: azurerm_container_app": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/container_app",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Azure Container App exposes a sensitive port to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
