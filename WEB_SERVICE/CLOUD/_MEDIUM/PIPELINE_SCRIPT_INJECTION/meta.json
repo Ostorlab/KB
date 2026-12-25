@@ -1,0 +1,31 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A pipeline writes a text that the author of a change chooses, such as the message of a commit or the name of a branch, directly in a script, so this person can run commands with the secrets of the job.",
+  "references": {
+    "Azure Pipelines: Define variables": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables",
+    "Azure Pipelines: Securely use variables and parameters": "https://learn.microsoft.com/en-us/azure/devops/pipelines/security/inputs",
+    "Jenkins: Injection via interpolation": "https://www.jenkins.io/doc/book/pipeline/jenkinsfile/#injection-via-interpolation",
+    "CWE-94: Improper Control of Generation of Code": "https://cwe.mitre.org/data/definitions/94.html"
+  },
+  "title": "Script injection in a CI pipeline",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_94"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_6_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_8_1"
+    ],
+    "OWASP_TOP_10": [
+      "A03_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A05_2025"
+    ]
+  }
+}
