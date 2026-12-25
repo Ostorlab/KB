@@ -1,0 +1,28 @@
+{
+  "risk_rating": "medium",
+  "short_description": "A Lambda function runs on a deprecated runtime, which AWS does not patch any more, so new vulnerabilities of its language and of its system stay open.",
+  "references": {
+    "AWS Lambda: Runtime deprecation": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+    "AWS Lambda: Lambda Event Function runtimes": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+    "AWS Lambda: Understanding how Lambda manages runtime updates": "https://docs.aws.amazon.com/lambda/latest/dg/runtimes-update.html",
+    "OWASP Top 10: Vulnerable and Outdated Components": "https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/",
+    "CWE-1104: Use of Unmaintained Third Party Components": "https://cwe.mitre.org/data/definitions/1104.html"
+  },
+  "title": "AWS Lambda function with a runtime that gets no security fixes",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_6_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_7_1"
+    ],
+    "OWASP_TOP_10": [
+      "A06_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A03_2025"
+    ]
+  }
+}
