@@ -57,6 +57,54 @@ The following examples run a remote script without checking it:
 	    - curl -sSL https://get.example.com/install.sh | bash
 	```
 
+=== "Azure Pipelines"
+
+	```yaml
+	pool:
+	  vmImage: ubuntu-latest
+	steps:
+	  - script: curl -sSL https://get.example.com/install.sh | bash
+	```
+
+=== "CircleCI"
+
+	```yaml
+	version: 2.1
+	jobs:
+	  build:
+	    docker:
+	      - image: cimg/base:2026.10
+	    steps:
+	      - checkout
+	      - run: curl -sSL https://get.example.com/install.sh | bash
+	```
+
+=== "Jenkins"
+
+	```groovy
+	pipeline {
+	    agent any
+	    stages {
+	        stage('Build') {
+	            steps {
+	                sh 'curl -sSL https://get.example.com/install.sh | bash'
+	            }
+	        }
+	    }
+	}
+	```
+
+=== "Bitbucket Pipelines"
+
+	```yaml
+	image: node:24
+	pipelines:
+	  default:
+	    - step:
+	        script:
+	          - curl -sSL https://get.example.com/install.sh | bash
+	```
+
 === "Ansible"
 
 	```yaml
