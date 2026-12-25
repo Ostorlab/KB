@@ -1,0 +1,29 @@
+{
+  "risk_rating": "high",
+  "short_description": "An OpenShift security context constraint lets every account of the cluster run privileged containers, so each user or compromised application can take control of the nodes.",
+  "references": {
+    "OKD: Managing security context constraints": "https://docs.okd.io/latest/authentication/managing-security-context-constraints.html",
+    "OKD: Configuring project creation": "https://docs.okd.io/latest/applications/projects/configuring-project-creation.html",
+    "Kubernetes: Pod Security Standards": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "CWE-250: Execution with Unnecessary Privileges": "https://cwe.mitre.org/data/definitions/250.html",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "OpenShift constraint that lets every account run privileged containers",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
