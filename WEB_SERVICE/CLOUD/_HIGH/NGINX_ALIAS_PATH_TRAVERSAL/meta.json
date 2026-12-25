@@ -1,0 +1,31 @@
+{
+  "risk_rating": "high",
+  "short_description": "A location of nginx has no slash at its end while its alias has one, so everyone can read the files of the parent directory, such as the code and the passwords of the application.",
+  "references": {
+    "nginx: Directive alias": "https://nginx.org/en/docs/http/ngx_http_core_module.html#alias",
+    "OWASP: Path Traversal": "https://owasp.org/www-community/attacks/Path_Traversal",
+    "CWE-22: Improper Limitation of a Pathname to a Restricted Directory": "https://cwe.mitre.org/data/definitions/22.html"
+  },
+  "title": "nginx alias that gives the files of the parent directory",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_22"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_2_2",
+      "REQ_6_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
