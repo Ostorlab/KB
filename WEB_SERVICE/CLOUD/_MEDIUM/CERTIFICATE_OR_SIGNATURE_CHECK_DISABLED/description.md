@@ -64,6 +64,54 @@ The following examples accept any certificate or any package:
 	  GIT_SSL_NO_VERIFY: "1"
 	```
 
+=== "Azure Pipelines"
+
+	```yaml
+	pool:
+	  vmImage: ubuntu-latest
+	steps:
+	  - script: git -c http.sslVerify=false clone https://git.example.com/shop/lib.git
+	```
+
+=== "CircleCI"
+
+	```yaml
+	version: 2.1
+	jobs:
+	  build:
+	    docker:
+	      - image: cimg/base:2026.10
+	    steps:
+	      - checkout
+	      - run: git -c http.sslVerify=false clone https://git.example.com/shop/lib.git
+	```
+
+=== "Jenkins"
+
+	```groovy
+	pipeline {
+	    agent any
+	    stages {
+	        stage('Build') {
+	            steps {
+	                sh 'git -c http.sslVerify=false clone https://git.example.com/shop/lib.git'
+	            }
+	        }
+	    }
+	}
+	```
+
+=== "Bitbucket Pipelines"
+
+	```yaml
+	image: node:24
+	pipelines:
+	  default:
+	    - step:
+	        script:
+	          - git -c http.sslVerify=false clone https://git.example.com/shop/lib.git
+	```
+
 === "Ansible"
 
 	```yaml

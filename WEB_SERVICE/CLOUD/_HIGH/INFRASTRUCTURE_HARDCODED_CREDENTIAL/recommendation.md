@@ -105,6 +105,69 @@ Then keep the new value in a secret store, and give only its name to the code:
 	    - ./deploy.sh --token "$DEPLOY_TOKEN"
 	```
 
+=== "Azure Pipelines"
+
+	```yaml
+	# DEPLOY_TOKEN is a secret variable of the pipeline. A script gets it only through `env`.
+	steps:
+	  - script: ./deploy.sh
+	    env:
+	      DEPLOY_TOKEN: $(DEPLOY_TOKEN)
+	```
+
+=== "CircleCI"
+
+	```yaml
+	# DEPLOY_TOKEN is a variable of the context `production`.
+	version: 2.1
+	jobs:
+	  deploy:
+	    docker:
+	      - image: cimg/base:2026.10
+	    steps:
+	      - checkout
+	      - run: ./deploy.sh
+	workflows:
+	  release:
+	    jobs:
+	      - deploy:
+	          context: production
+	```
+
+=== "Jenkins"
+
+	```groovy
+	pipeline {
+	    agent any
+	    environment {
+	        DEPLOY_TOKEN = credentials('deploy-token')
+	    }
+	    stages {
+	        stage('Deploy') {
+	            steps {
+	                sh './deploy.sh'
+	            }
+	        }
+	    }
+	}
+	```
+
+=== "Bitbucket Pipelines"
+
+	```yaml
+	# FTP_PASSWORD is a secured variable of the repository.
+	pipelines:
+	  default:
+	    - step:
+	        script:
+	          - pipe: atlassian/ftp-deploy:0.7.1
+	            variables:
+	              USER: shop
+	              PASSWORD: $FTP_PASSWORD
+	              SERVER: ftp.example.com
+	              REMOTE_PATH: /var/www/shop
+	```
+
 === "Ansible"
 
 	```yaml
