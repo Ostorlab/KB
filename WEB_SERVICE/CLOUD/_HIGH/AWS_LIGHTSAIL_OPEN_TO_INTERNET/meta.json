@@ -1,0 +1,30 @@
+{
+  "risk_rating": "high",
+  "short_description": "A Lightsail instance or database accepts connections from the whole internet on a port that is only for administrators or for the application.",
+  "references": {
+    "Amazon Lightsail: Control instance traffic with firewalls": "https://docs.aws.amazon.com/lightsail/latest/userguide/understanding-firewall-and-port-mappings-in-amazon-lightsail.html",
+    "Amazon Lightsail: Configure public mode for databases": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-configuring-database-public-mode.html",
+    "Terraform: aws_lightsail_instance_public_ports": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/lightsail_instance_public_ports",
+    "CloudFormation: AWS::Lightsail::Instance Port": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-lightsail-instance-port.html",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Lightsail instance or database open to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}

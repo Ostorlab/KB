@@ -1,0 +1,30 @@
+{
+  "risk_rating": "medium",
+  "short_description": "The web server of an Amazon MWAA environment is on the internet, so stolen AWS credentials or a vulnerability of Airflow can be used from anywhere.",
+  "references": {
+    "Amazon MWAA: Apache Airflow access modes": "https://docs.aws.amazon.com/mwaa/latest/userguide/configuring-networking.html",
+    "Amazon MWAA: Accessing the Apache Airflow UI": "https://docs.aws.amazon.com/mwaa/latest/userguide/access-airflow-ui.html",
+    "Amazon MWAA: CreateEnvironment": "https://docs.aws.amazon.com/mwaa/latest/API/API_CreateEnvironment.html",
+    "Terraform: aws_mwaa_environment": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/mwaa_environment",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Airflow web server of Amazon MWAA open to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
