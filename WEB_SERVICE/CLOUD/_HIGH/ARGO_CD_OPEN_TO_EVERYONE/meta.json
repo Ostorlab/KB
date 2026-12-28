@@ -1,0 +1,34 @@
+{
+  "risk_rating": "high",
+  "short_description": "Argo CD asks for no login, or gives the role of its administrators to every account, so everyone who reaches it can change or read what runs in the Kubernetes clusters.",
+  "references": {
+    "Argo CD: RBAC Configuration": "https://argo-cd.readthedocs.io/en/stable/operator-manual/rbac/",
+    "Argo CD: Security": "https://argo-cd.readthedocs.io/en/stable/operator-manual/security/",
+    "Argo CD: Options of the server": "https://argo-cd.readthedocs.io/en/stable/operator-manual/server-commands/argocd-server/",
+    "Argo CD Operator: Reference of the ArgoCD object": "https://argocd-operator.readthedocs.io/en/latest/reference/argocd/",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html",
+    "CWE-269: Improper Privilege Management": "https://cwe.mitre.org/data/definitions/269.html"
+  },
+  "title": "Argo CD gives its rights to everyone",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2",
+      "REQ_8_3"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
