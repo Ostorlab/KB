@@ -67,6 +67,54 @@ Remove the option or the variable. When a certificate of your company is the rea
 	    - cp company-ca.crt /usr/local/share/ca-certificates/ && update-ca-certificates
 	```
 
+=== "Azure Pipelines"
+
+	```yaml
+	pool:
+	  vmImage: ubuntu-latest
+	steps:
+	  - script: git -c http.sslCAInfo="$PWD/company-ca.crt" clone https://git.example.com/shop/lib.git
+	```
+
+=== "CircleCI"
+
+	```yaml
+	version: 2.1
+	jobs:
+	  build:
+	    docker:
+	      - image: cimg/base:2026.10
+	    steps:
+	      - checkout
+	      - run: git -c http.sslCAInfo="$PWD/company-ca.crt" clone https://git.example.com/shop/lib.git
+	```
+
+=== "Jenkins"
+
+	```groovy
+	pipeline {
+	    agent any
+	    stages {
+	        stage('Build') {
+	            steps {
+	                sh 'git -c http.sslCAInfo="$PWD/company-ca.crt" clone https://git.example.com/shop/lib.git'
+	            }
+	        }
+	    }
+	}
+	```
+
+=== "Bitbucket Pipelines"
+
+	```yaml
+	image: node:24
+	pipelines:
+	  default:
+	    - step:
+	        script:
+	          - git -c http.sslCAInfo="$PWD/company-ca.crt" clone https://git.example.com/shop/lib.git
+	```
+
 === "Ansible"
 
 	```yaml
