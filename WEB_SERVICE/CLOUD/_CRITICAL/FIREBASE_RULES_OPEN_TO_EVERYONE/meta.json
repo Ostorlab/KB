@@ -1,0 +1,36 @@
+{
+  "risk_rating": "critical",
+  "short_description": "The security rules of Cloud Firestore, Cloud Storage or the Realtime Database accept requests without a login, so everyone on the internet can read, change or delete the data of the application.",
+  "references": {
+    "Firebase: Avoid insecure rules": "https://firebase.google.com/docs/rules/insecure-rules",
+    "Firebase: How Security Rules work": "https://firebase.google.com/docs/rules/rules-behavior",
+    "Firebase: Structuring Cloud Firestore Security Rules": "https://firebase.google.com/docs/firestore/security/rules-structure",
+    "Firebase: Core syntax of the rules of Cloud Storage": "https://firebase.google.com/docs/storage/security/core-syntax",
+    "Firebase: Core syntax of the rules of the Realtime Database": "https://firebase.google.com/docs/database/security/core-syntax",
+    "Firebase: API keys": "https://firebase.google.com/docs/projects/api-keys",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html",
+    "CWE-862: Missing Authorization": "https://cwe.mitre.org/data/definitions/862.html"
+  },
+  "title": "Firebase rules give the data to everyone",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306",
+      "CWE_862"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
