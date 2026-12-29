@@ -1,0 +1,34 @@
+{
+  "risk_rating": "high",
+  "short_description": "A firewall rule of a cloud provider accepts connections from any address on a sensitive port, which exposes the service to attacks from the whole internet.",
+  "references": {
+    "Hetzner Cloud: Firewalls": "https://docs.hetzner.com/cloud/firewalls/overview/",
+    "DigitalOcean: How to configure firewall rules": "https://docs.digitalocean.com/products/networking/firewalls/how-to/configure-rules/",
+    "Oracle Cloud: Security rules": "https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/securityrules.htm",
+    "OpenStack: Security group rules": "https://docs.openstack.org/python-openstackclient/latest/cli/command-objects/security-group-rule.html",
+    "Linode: Manage firewall rules": "https://techdocs.akamai.com/cloud-computing/docs/manage-firewall-rules",
+    "Linode: Settings of a firewall in Terraform": "https://github.com/linode/terraform-provider-linode/blob/dev/docs/resources/firewall.md",
+    "Alibaba Cloud: Security group rules": "https://www.alibabacloud.com/help/en/ecs/user-guide/security-group-rules",
+    "Yandex Cloud: Security groups": "https://yandex.cloud/en/docs/vpc/concepts/security-groups",
+    "CWE-284: Improper Access Control": "https://cwe.mitre.org/data/definitions/284.html"
+  },
+  "title": "Cloud firewall exposes a sensitive port to the internet",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_1_3",
+      "REQ_1_4"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_6"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
