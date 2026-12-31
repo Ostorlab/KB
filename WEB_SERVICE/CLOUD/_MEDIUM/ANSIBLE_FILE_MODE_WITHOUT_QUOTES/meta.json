@@ -1,0 +1,33 @@
+{
+  "risk_rating": "medium",
+  "short_description": "An Ansible task has a file mode without quotes and without a zero at its start, such as 755. YAML reads it as a decimal number, so the file gets another mode, which can let other users of the server change it.",
+  "references": {
+    "Ansible: The option mode of the file module": "https://docs.ansible.com/ansible/latest/collections/ansible/builtin/file_module.html#parameter-mode",
+    "Ansible Lint: risky-octal": "https://docs.ansible.com/projects/lint/rules/risky-octal/",
+    "Ansible: Porting guide of ansible-core 2.19": "https://docs.ansible.com/ansible/latest/porting_guides/porting_guide_core_2.19.html",
+    "YAML 1.1: Integer numbers": "https://yaml.org/type/int.html",
+    "Linux manual: chmod(1)": "https://man7.org/linux/man-pages/man1/chmod.1.html",
+    "CWE-732: Incorrect Permission Assignment for Critical Resource": "https://cwe.mitre.org/data/definitions/732.html",
+    "CWE-276: Incorrect Default Permissions": "https://cwe.mitre.org/data/definitions/276.html"
+  },
+  "title": "Ansible file mode without quotes and leading zero can let other users change the file",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_276"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_2_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
