@@ -1,0 +1,39 @@
+{
+  "risk_rating": "high",
+  "short_description": "The outputs of a CloudFormation stack show a secret access key, a password or another secret as plain text, so everyone with the permission `cloudformation:DescribeStacks`, which the read-only policies of AWS give, can use it.",
+  "references": {
+    "AWS CloudFormation: Outputs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/outputs-section-structure.html",
+    "AWS CloudFormation: DescribeStacks": "https://docs.aws.amazon.com/AWSCloudFormation/latest/APIReference/API_DescribeStacks.html",
+    "AWS CloudFormation: ListExports": "https://docs.aws.amazon.com/AWSCloudFormation/latest/APIReference/API_ListExports.html",
+    "AWS CloudFormation: DescribeStackResource": "https://docs.aws.amazon.com/AWSCloudFormation/latest/APIReference/API_DescribeStackResource.html",
+    "AWS CloudFormation: Parameters and NoEcho": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/parameters-section-structure.html",
+    "AWS CloudFormation: AWS::IAM::AccessKey": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-iam-accesskey.html",
+    "AWS CloudFormation: Get a secret from Secrets Manager": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/dynamic-references-secretsmanager.html",
+    "AWS Secrets Manager: GetSecretValue": "https://docs.aws.amazon.com/secretsmanager/latest/apireference/API_GetSecretValue.html",
+    "AWS CloudTrail: LookupEvents": "https://docs.aws.amazon.com/awscloudtrail/latest/APIReference/API_LookupEvents.html",
+    "AWS managed policies: ViewOnlyAccess": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/ViewOnlyAccess.html",
+    "AWS managed policies: SecurityAudit": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/SecurityAudit.html",
+    "AWS managed policies: ReadOnlyAccess": "https://docs.aws.amazon.com/aws-managed-policy/latest/reference/ReadOnlyAccess.html",
+    "AWS IAM: Alternatives to long-term access keys": "https://docs.aws.amazon.com/IAM/latest/UserGuide/security-creds-programmatic-access.html",
+    "CWE-522: Insufficiently Protected Credentials": "https://cwe.mitre.org/data/definitions/522.html"
+  },
+  "title": "Secret in the outputs of a CloudFormation stack",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "PCI_STANDARDS": [
+      "REQ_7_2",
+      "REQ_8_6"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A05_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A02_2025"
+    ]
+  }
+}
