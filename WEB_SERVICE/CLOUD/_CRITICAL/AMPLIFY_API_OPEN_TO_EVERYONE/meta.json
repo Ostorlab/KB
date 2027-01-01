@@ -1,0 +1,34 @@
+{
+  "risk_rating": "critical",
+  "short_description": "The rules of the schema accept requests with only what every copy of the application contains, such as the API key, so everyone on the internet can read, change or delete the records without a login.",
+  "references": {
+    "AWS Amplify Gen 1: Customize authorization rules": "https://docs.amplify.aws/gen1/react/build-a-backend/graphqlapi/customize-authorization-rules/",
+    "AWS Amplify Gen 2: Customize your auth rules": "https://docs.amplify.aws/react/build-a-backend/data/customize-authz/",
+    "AWS AppSync: Configuring authorization and authentication": "https://docs.aws.amazon.com/appsync/latest/devguide/security-authz.html",
+    "AWS AppSync: Using AWS WAF to protect your APIs": "https://docs.aws.amazon.com/appsync/latest/devguide/WAF-Integration.html",
+    "CWE-306: Missing Authentication for Critical Function": "https://cwe.mitre.org/data/definitions/306.html",
+    "CWE-862: Missing Authorization": "https://cwe.mitre.org/data/definitions/862.html"
+  },
+  "title": "AWS Amplify API lets everyone change the data",
+  "privacy_issue": false,
+  "security_issue": true,
+  "categories": {
+    "CWE_TOP_25": [
+      "CWE_306",
+      "CWE_862"
+    ],
+    "PCI_STANDARDS": [
+      "REQ_7_2"
+    ],
+    "SOC2_CONTROLS": [
+      "CC_6_1",
+      "CC_6_3"
+    ],
+    "OWASP_TOP_10": [
+      "A01_2021"
+    ],
+    "OWASP_TOP_10_2025": [
+      "A01_2025"
+    ]
+  }
+}
